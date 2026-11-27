@@ -1,0 +1,138 @@
+# Allen - Right Hand Fork - PSME - ITRDB UT593
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43758
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43758.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut593-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut593.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut593.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-06
+#--------------------
+# Title
+#   Study_Name: Allen - Right Hand Fork - PSME - ITRDB UT593
+#--------------------
+# Investigators
+#   Investigators: Allen, Eric; Britton, Justin; Jess, Ryan; DeRose, Justin
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: DeRose, R. Justin; Ryan Jess; Matthew F Bekker; James A Lutz; Joseph D Birch
+#   Published_Date_or_Year: 2025
+#   Published_Title: Dendrochronology of curl-leaf mountain mahogany (Cercocarpus ledifolius Nutt.)
+#   Journal_Name: Dendrochronologia
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.dendro.2025.126434
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Bureau of Reclamation WaterSmart Grant
+#   Grant: R13AC80039
+#--------------------
+# Site_Information
+#   Site_Name: Right Hand Fork
+#   Location: Utah
+#   Northernmost_Latitude: 41.75
+#   Southernmost_Latitude: 41.75
+#   Easternmost_Longitude: -111.59
+#   Westernmost_Longitude: -111.59
+#   Elevation_m: 2000
+#--------------------
+# Data_Collection
+#   Collection_Name: UT593
+#   First_Year: 1535
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RFD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD21D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD21D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD30B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD30B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD31B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD31B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD35A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD35A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD35B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD35B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD39A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD39A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD39B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD39B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD41A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD41A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RFD41B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RFD41B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	RFD12A_raw	RFD12B_raw	RFD15A_raw	RFD15B_raw	RFD21B_raw	RFD21D_raw	RFD30A_raw	RFD30B_raw	RFD31A_raw	RFD31B_raw	RFD32A_raw	RFD35A_raw	RFD35B_raw	RFD39A_raw	RFD39B_raw	RFD41A_raw	RFD41B_raw
+1535	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.782	NA	NA	NA	NA
+1536	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.965	NA	NA	NA	NA
+1537	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.204	NA	NA	NA	NA
+1538	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.017	NA	NA	NA	NA
+1539	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.212	NA	NA	NA	NA
+1540	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.253	NA	NA	NA	NA
+1541	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.66	NA	NA	NA	NA
+1542	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.386	NA	NA	NA	NA
+1543	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.937	NA	NA	NA	NA
+1544	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.212	NA	NA	NA	NA
+1545	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.902	NA	NA	NA	NA
+1546	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.273	NA	NA	NA	NA
+1547	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.896	NA	NA	NA	NA
+1548	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.239	NA	NA	NA	NA
+1549	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.407	NA	NA	NA	NA
+1550	NA	NA	NA	NA	

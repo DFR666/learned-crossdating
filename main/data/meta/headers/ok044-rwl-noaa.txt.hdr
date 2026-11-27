@@ -1,0 +1,117 @@
+# King - South Arcadia Lake - QUST - ITRDB OK044
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/20771
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-20771.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok044-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok044-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok044.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok044.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2016-11-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2016-11-14
+#--------------------
+# Title
+#   Study_Name: King - South Arcadia Lake - QUST - ITRDB OK044
+#--------------------
+# Investigators
+#   Investigators: King, C.; Cheek, J.; LaMere, K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Age structure and radial growth patterns of post oak on the south side of Arcadia Lake, Oklahoma. Data set includes ring-width measurements of pre-1930 increment core samples from the study site. Some measurements arise from remnant post oak at the study site. An additional set of increment cores were collected in 2015. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Chad B. King
+#   Journal_Name: Oklahoma Native Plant Record
+#   Published_Title: Forest structure and fire history at Lake Arcadia, Oklahoma County, Oklahoma (1820-2014)
+#   Published_Date_or_Year: 2015
+#   Volume: 15
+#   Pages: 19-30
+#   Issue: 1
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: Evidence indicates that the structure of Oklahoma Cross Timbers forests are in transition due to changing climate, land-use patterns, and fire suppression efforts. However, only a handful of studies have addressed the history of fire across the Oklahoma Cross Timbers landscape. This research adds to the body of literature by studying the contemporary forest structure and fire history at Lake Arcadia in Oklahoma County, Oklahoma. Results demonstrate that post oak (Quercus stellata Wangenh.) and blackjack oak (Q. marilandica Münchh.), two common species in Oklahoma Cross Timbers, dominate the forest. However, several mesophytic tree species are found in the overstory as well as the sapling layer of the forest. A total of 25 fire events (mean fire interval = 4.14 years) were documented during the 20th century using fire-scar analysis of Q. stellata trees and remnant wood (stumps, snags, recently dead trees). High fire frequencies in the early to mid-20th century corresponded to the recruitment of Q. stellata and Q. marilandica. Wet conditions (PDSI > 0) during the late 20th century and no fires after 1985 corresponded to the recruitment of non-oak, mesophytic species at the study site. The results of this study suggest that changes in fire frequency and moisture availability are contributing to changes in tree density and species composition at the study site.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: South Arcadia Lake
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.6227
+#   Southernmost_Latitude: 35.6227
+#   Easternmost_Longitude: -97.3846
+#   Westernmost_Longitude: -97.3846
+#   Elevation_m: 323
+#--------------------
+# Data_Collection
+#   Collection_Name: OK044
+#   First_Year: 1826
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## sal001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal067_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal067; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal068_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal068; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal069_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal069; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sal012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sal016_raw	total ring width,,,m

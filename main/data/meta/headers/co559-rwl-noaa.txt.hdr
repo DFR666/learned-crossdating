@@ -1,0 +1,129 @@
+# Ryerson - Terrace Lake Pines - PIPO - ITRDB CO559
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4281
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4281.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co559-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co559-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co559.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co559.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Ryerson - Terrace Lake Pines - PIPO - ITRDB CO559
+#--------------------
+# Investigators
+#   Investigators: Ryerson, D.E.; Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184); Lynch, A.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Terrace Lake Pines
+#   Location: Colorado
+#   Northernmost_Latitude: 37.38
+#   Southernmost_Latitude: 37.38
+#   Easternmost_Longitude: -106.28
+#   Westernmost_Longitude: -106.28
+#   Elevation_m: 2658
+#--------------------
+# Data_Collection
+#   Collection_Name: CO559
+#   First_Year: 1599
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TLP01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP04C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP04C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLP18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLP18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	TLP01A_raw	TLP01B_raw	TLP03A_raw	TLP03B_raw	TLP04A_raw	TLP04B_raw	TLP04C_raw	TLP05A_raw	TLP05B_raw	TLP06A_raw	TLP06B_raw	TLP09A_raw	TLP09B_raw	TLP10A_ra

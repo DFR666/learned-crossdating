@@ -1,0 +1,114 @@
+# Ackerman - Kuparuk Upland - SAPC - ITRDB AK152
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/22054
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-22054.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak152-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak152-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak152.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak152.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2017-04-04
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2017-04-04
+#--------------------
+# Title
+#   Study_Name: Ackerman - Kuparuk Upland - SAPC - ITRDB AK152
+#--------------------
+# Investigators
+#   Investigators: Ackerman, D.; Griffin, D.(https://orcid.org/0000-0002-1547-3615); Hobbie, S.E.; Finlay, J.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Each sample represents mean of 4 radii measured throughout the stem of the individual.  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Daniel Ackerman, Daniel Griffin, Sarah E. Hobbie and Jacques C. Finlay
+#   Journal_Name: Global Change Biology
+#   Published_Title: Arctic shrub growth trajectories differ across soil moisture levels
+#   Published_Date_or_Year: 2017
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/gcb.13677
+#   Full_Citation: None
+#   Abstract: The circumpolar expansion of woody deciduous shrubs in arctic tundra alters key ecosystem properties including carbon balance and hydrology. However, landscape-scale patterns and drivers of shrub expansion remain poorly understood, inhibiting accurate incorporation of shrub effects into climate models. Here, we use dendroecology to elucidate the role of soil moisture in modifying the relationship between climate and growth for a dominant deciduous shrub, Salix pulchra, on the North Slope of Alaska, USA. We improve upon previous modeling approaches by using ecological theory to guide model selection for the relationship between climate and shrub growth. Finally, we present novel dendroecology-based estimates of shrub biomass change under a future climate regime, made possible by recently developed shrub allometry models. We find that S. pulchra growth has responded positively to mean June temperature over the past 2.5 decades at both a dry upland tundra site and an adjacent mesic riparian site. For the upland site, including a negative second-order term in the climate-growth model significantly improved explanatory power, matching theoretical predictions of diminishing growth returns to increasing temperature. A first-order linear model fit best at the riparian site, indicating consistent growth increases in response to sustained warming, possibly due to lack of temperature-induced moisture limitation in mesic habitats. These contrasting results indicate that S. pulchra in mesic habitats may respond positively to a wider range of temperature increase than S. pulchra in dry habitats. Lastly, we estimate that a 2C increase in current mean June temperature will yield a 19% increase in aboveground S. pulchra biomass at the upland site and a 36% increase at the riparian site. Our method of biomass estimation provides an important link toward incorporating dendroecology data into coupled vegetation and climate models.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 455541, 1048361, 00039202
+#--------------------
+# Site_Information
+#   Site_Name: Kuparuk Upland
+#   Location: Alaska
+#   Northernmost_Latitude: 68.662
+#   Southernmost_Latitude: 68.662
+#   Easternmost_Longitude: -149.428
+#   Westernmost_Longitude: -149.428
+#   Elevation_m: 720
+#--------------------
+# Data_Collection
+#   Collection_Name: AK152
+#   First_Year: 1965
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Salix pulchra Cham.
+#   Common_Name: Tealeaf Willow
+#   Tree_Species_Code: SAPC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## kup35_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup35; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup21_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup21; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## kup23_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: kup23; units are 0.01 mm 

@@ -1,0 +1,140 @@
+# O'Neill - Dog Canyon - PIPO - ITRDB AZ619
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38241
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38241.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az619-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az619.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az619.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-19
+#--------------------
+# Title
+#   Study_Name: O'Neill - Dog Canyon - PIPO - ITRDB AZ619
+#--------------------
+# Investigators
+#   Investigators: O'Neill, Leo; Fulé, Peter
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Wu, Weiguang; Ying Zhu; Yifei Wang
+#   Published_Date_or_Year: 2023
+#   Published_Title: Spatio-Temporal Pattern, Evolution and Influencing Factors of Forest Carbon Sinks in Zhejiang Province, China
+#   Journal_Name: Forests
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.3390/f14030445
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Dog Canyon
+#   Location: Arizona
+#   Northernmost_Latitude: 36.437
+#   Southernmost_Latitude: 36.437
+#   Easternmost_Longitude: -112.092
+#   Westernmost_Longitude: -112.092
+#   Elevation_m: 2675
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ619
+#   First_Year: 1663
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DG-002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-015_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-015; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-018_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-018; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-019_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-019; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DG-020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DG-020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	DG-002_raw	DG-003_raw	DG-005_raw	DG-006_raw	DG-007_raw	DG-008_raw	DG-009_raw	DG-010_raw	DG-012_raw	DG-013_raw	DG-014_raw	DG-015_raw	DG-016_raw	DG-017_raw	DG-018_raw	DG-019_raw	DG-020_raw
+1663	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.58	NA	NA	NA	NA	NA	NA
+1664	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.58	NA	NA	NA	NA	NA	NA
+1665	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.94	NA	NA	NA	NA	NA	NA
+1666	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.67	NA	NA	NA	NA	NA	NA
+1667	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.19	NA	NA	NA	NA	NA	NA
+1668	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.17	NA	NA	NA	NA	NA	NA
+1669	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.19	NA	NA	NA	NA	NA	NA
+1670	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.22	NA	NA	NA	NA	NA	NA
+1671	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.42	NA	NA	NA	NA	NA	NA
+1672	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.53	NA	NA	NA	NA	NA	NA
+1673	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.25	NA	NA	NA	NA	NA	NA
+1674	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.38	NA	NA	NA	NA	NA	NA
+1675	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.38	NA	NA	NA	NA	NA	NA
+1676	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.45	NA	NA	NA	NA	NA	NA
+1677	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.67	NA	NA	NA	NA	NA	NA
+1678	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.86	NA	NA	NA	NA	NA	NA
+1679	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.35	NA	NA	NA	NA	NA	NA
+1680	NA	NA	NA	NA	NA	NA	NA	NA	

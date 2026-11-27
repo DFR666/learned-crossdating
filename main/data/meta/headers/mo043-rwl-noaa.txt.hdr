@@ -1,0 +1,127 @@
+# Stahle - Leatherwood Creek - JUVI - ITRDB MO043
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4882
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4882.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: PAGES NAmerica 2k, PAGES 2k Network
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo043-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo043-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo043.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo043.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-11
+#--------------------
+# Title
+#   Study_Name: Stahle - Leatherwood Creek - JUVI - ITRDB MO043
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Guyette, R.P.; Therrell, M.D.; Cleaveland, M.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Leatherwood Creek
+#   Location: Missouri
+#   Northernmost_Latitude: 37.1
+#   Southernmost_Latitude: 37.1
+#   Easternmost_Longitude: -91.53
+#   Westernmost_Longitude: -91.53
+#   Elevation_m: 274
+#--------------------
+# Data_Collection
+#   Collection_Name: MO043
+#   First_Year: 1138
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juniperus virginiana L.
+#   Common_Name: eastern red-cedar
+#   Tree_Species_Code: JUVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LTDO1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTDO1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD13C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD13C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD20C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD20C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD32B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD32B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD33A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD33B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD33B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD33C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD33C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD34A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD34A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD34B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD34B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD39A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD39A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD39B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTD39B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTD39C_raw	total ring width,,,millimeter,,t

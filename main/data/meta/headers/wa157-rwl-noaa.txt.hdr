@@ -1,0 +1,131 @@
+# Black - Hamma Hamma - PSME - ITRDB WA157
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38205
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38205.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa157-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa157.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa157.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-12
+#--------------------
+# Title
+#   Study_Name: Black - Hamma Hamma - PSME - ITRDB WA157
+#--------------------
+# Investigators
+#   Investigators: Black, Bryan A.; Pringle, Patrick T.; Contreras, Trevor A.; Carson, Emily L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Geological Survey
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Hamma Hamma
+#   Location: Washington
+#   Northernmost_Latitude: 47.537
+#   Southernmost_Latitude: 47.537
+#   Easternmost_Longitude: -123.066
+#   Westernmost_Longitude: -123.066
+#   Elevation_m: 8
+#--------------------
+# Data_Collection
+#   Collection_Name: WA157
+#   First_Year: 585
+#   Last_Year: 923
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## Ham01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham01c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham01d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham01e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham01f_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham01f; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham02c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham02c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham03c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham03c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham05d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham05d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham05e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham05e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham05f_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham05f; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ham08c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ham08c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	Ham01a_raw	Ham01b_raw	Ham01c_raw	Ham01d_raw	Ham01e_raw	Ham01f_raw	Ham02a_raw	Ham02b_raw	Ham02c_raw	Ham03a_raw	Ham03b_raw	Ham03c_raw	Ham04a_raw	Ham04b_raw	Ham05a_raw	Ham05b_raw	Ham05d_raw	Ham05e_raw	Ham05f_raw	Ham07a_raw	Ham08b_raw	Ham08c_raw
+585	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+586	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.57	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+587	NA	NA	NA	NA	NA	NA	NA	NA	NA	6.47	6.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+588	NA	

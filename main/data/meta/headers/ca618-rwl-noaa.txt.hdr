@@ -1,0 +1,127 @@
+# Stahle - Feather River Lake Oroville - QUDG - ITRDB CA618
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4853
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4853.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca618-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca618-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca618.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca618.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2009-10-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2009-10-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Feather River Lake Oroville - QUDG - ITRDB CA618
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Feather River Lake Oroville
+#   Location: California
+#   Northernmost_Latitude: 39.52
+#   Southernmost_Latitude: 39.52
+#   Easternmost_Longitude: -121.43
+#   Westernmost_Longitude: -121.43
+#   Elevation_m: 305
+#--------------------
+# Data_Collection
+#   Collection_Name: CA618
+#   First_Year: 1637
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FEA01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA01C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA01C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA12C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA12C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA12D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA12D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FEA14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FEA14B; un

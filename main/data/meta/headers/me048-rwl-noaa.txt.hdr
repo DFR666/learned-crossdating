@@ -1,0 +1,119 @@
+# Larson - Acadia National Park - PIST - ITRDB ME048
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33693
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33693.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me048-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; me048-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me048.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/me048.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-01
+#--------------------
+# Title
+#   Study_Name: Larson - Acadia National Park - PIST - ITRDB ME048
+#--------------------
+# Investigators
+#   Investigators: Larson, E.R.(https://orcid.org/0000-0001-6628-1659); Allen, S.A.; Flinner, N.L.; Labarge, S.G.; Wilding, T.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Larson, E.R. Allen, S., Flinner, N.L., Labarge, S.G., Wilding, T.C.
+#   Journal_Name: Tree-Ring Research
+#   Published_Title: The need and means to update chronologies in a dynamic environment
+#   Published_Date_or_Year: 2013
+#   Volume: 69
+#   Pages: 21-27
+#   Issue: 1
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: The International Tree-Ring Data Bank (ITRDB) provides public access to over 3000 tree-ring data sets collected over the past century, yet 809 of these sites have end dates between AD 1950 and 1980. These data cannot be calibrated with at least the past 30-40 years of instrumental data when used in climate reconstructions. We developed new tree-ring data sets at five sites in Maine, USA, to update earlier collections. Four of the five collections were successfully updated, with environmental changes at the fifth site limiting our success. Our results highlight the limits to tree longevity in a dynamic world and the need to increase and formalize efforts toward updating chronologies. We initiate a discussion to set forth explicit guidelines that help create consistent efforts to updating chronologies and provide a guide to beginning dendrochronologists who are particularly well suited to contribute to this area of work. The research was carried out through an introductory dendrochronology course taught at the University of Wisconsin-Platteville and offers a model to help direct the increasing availability of human resources to the rapidly growing field of dendrochronology.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Acadia National Park
+#   Location: Maine
+#   Northernmost_Latitude: 44.338974
+#   Southernmost_Latitude: 44.338974
+#   Easternmost_Longitude: -68.27343
+#   Westernmost_Longitude: -68.27343
+#   Elevation_m: 70
+#--------------------
+# Data_Collection
+#   Collection_Name: ME048
+#   First_Year: 1824
+#   Last_Year: 2009
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus strobus L.
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ENO001a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO001a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO001b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO001b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO002b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO002b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO003a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO003a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO003b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO003b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO004a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO004a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO004b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO004b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO005a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO005a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO005b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO005b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ENO006a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ENO006a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN001a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PIN001a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN001b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PIN001b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PIN002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PIN002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN003a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PIN003a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PIN003b_raw	total ring width,,,millimeter,,tree r

@@ -1,0 +1,127 @@
+# Stevenson - Mount Ida - PIEC - ITRDB AR083
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/20690
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-20690.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar083-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar083-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar083.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar083.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2016-09-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2016-09-13
+#--------------------
+# Title
+#   Study_Name: Stevenson - Mount Ida - PIEC - ITRDB AR083
+#--------------------
+# Investigators
+#   Investigators: Stevenson, D.; Tauer, C.; Lynch, T.B.; Caterina, G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-31. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Ida
+#   Location: Arkansas
+#   Northernmost_Latitude: 34.55
+#   Southernmost_Latitude: 34.55
+#   Easternmost_Longitude: -93.6333
+#   Westernmost_Longitude: -93.6333
+#   Elevation_m: 203
+#--------------------
+# Data_Collection
+#   Collection_Name: AR083
+#   First_Year: 1905
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ttn09t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn09t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn09t2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn09t2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn09t3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn09t3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn09t5B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn09t5B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn13t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn13t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn13t2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn13t2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttn13t4B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttn13t4B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttnNID1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttnNID1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttnNID2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttnNID2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ttnNID2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ttnNID2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts01t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts01t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts01t1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts01t1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts03t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts03t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts03t1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts03t1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts03t2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts03t2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts03t3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts03t3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts03t4A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts03t4A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts04t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts04t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts04t2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts04t2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts04t3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts04t3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts04t3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts04t3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts04t4B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts04t4B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts05t1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts05t1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts05t1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tts05t1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tts05t5A_raw	t

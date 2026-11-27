@@ -1,0 +1,129 @@
+# Warner - Huron Mountain Club - PIST - ITRDB MI035
+#----------------------------------------------------------------------- 
+#                World Data Service for Paleoclimatology, Boulder 
+#                                  and 
+#                     NOAA Paleoclimatology Program 
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------------------------- 
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed. 
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37723
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37723.json 
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree ring
+#
+# Dataset_DOI: 
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#   
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi035-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi035.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi035.txt
+#   Supplemental_Description: Text File; Correlation Stats 
+#--------------------
+# Contribution_Date
+#    Date: 2023-03-10
+#--------------------
+# File_Last_Modified_Date
+#     Date: 2023-03-10
+#--------------------
+# Title
+#   Study_Name: Warner - Huron Mountain Club - PIST - ITRDB MI035
+#--------------------
+# Investigators
+#   Investigators: Warner, Scott M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description:  
+#--------------------
+# Publication 
+#   Authors: Scott M. Warner
+#   Published_Date_or_Year: 2021 
+#   Published_Title: TREE RINGS AND CLIMATE IN THE GREAT LAKES REGION—PAST, PRESENT, AND FUTURE
+#   Journal_Name: 
+#   Volume: 
+#   Edition: 
+#   Issue: 
+#   Pages:
+#   Report_Number: 
+#   DOI: 
+#   Publication_Place: 
+#   Publisher: A DISSERTATION Submitted to Michigan State University in partial fulfillment of the requirements for the degree of Plant Biology – Doctor of Philosophy Ecology, Evolution, and Behavior Program – Dual Major
+#   ISBN: 
+#   Online_Resource: 
+#   Other_Reference_Details: 
+#   Full_Citation: Warner, Scott M. 2021. TREE RINGS AND CLIMATE IN THE GREAT LAKES REGION—PAST, PRESENT, AND FUTURE. A DISSERTATION Submitted to Michigan State University in partial fulfillment of the requirements for the degree of Plant Biology – Doctor of Philosophy Ecology, Evolution, and Behavior Program – Dual Major
+#   Abstract:
+#--------------------
+# Funding_Agency 
+#   Funding_Agency_Name: Michigan State University
+#   Grant: Plant Science Fellowship, Alfred H. and Jean Goldner Endowment, W.J. Beal Botanical Garden, Huron Mountain Wildlife Foundation,James E. Rodman Endowment, UAW Cal Rapson Endowment,William A. Lovis Endowment for Environmental Archaeology, Dept of Geography, Environment and Spatial Sciences, Department of Plant Biology, Ecology, Evolution, and Behavior Program, Paul A. Taylor Endowment, Dissertation Completion Fellowship, MSU Herbarium, Natural Science Collections Internship
+#--------------------
+# Site_Information 
+#   Site_Name: Huron Mountain Club 2
+#   Location: Michigan
+#   Northernmost_Latitude: 46.895333
+#   Southernmost_Latitude: 46.825383
+#   Easternmost_Longitude: -87.80975
+#   Westernmost_Longitude: -87.922417
+#   Elevation_m: 
+#--------------------
+# Data_Collection  
+#   Collection_Name: MI035
+#   Earliest_Year: 1890
+#   Most_Recent_Year: 2017
+#   Time_Unit: year CE
+#   Core_Length_m: 
+#   Parameter_Keywords: width
+#   Notes: first three characters = site code (HMC = Huron Mountain Club), fourth and fifth characters = species code (WP = white pine = Pinus strobus), sixth and seventh characters = tree number, eigth character = core code
+#--------------------
+# Species - this section is used only for the tree ring and fire history data types.
+# Tree_Species_Download_Resource:  https://www.ncei.noaa.gov/pub/data/paleo/templates/tree-species-code.csv
+#   Tree_Species_Download_Description:  List of accepted tree species names and codes. 
+#
+#   Species_Name: Pinus strobus
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#          
+#--------------------
+# Chronology_Information
+#   Chronology: 
+#--------------------
+# Variables  
+#
+# PaST_Thesaurus_Download_Resource:  https://www.ncei.noaa.gov/pub/data/paleo/PaST-thesaurus/SKOS/past-thesaurus-v1.0.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Variables format: Short_name <tab> what,material,error,units,seasonality,data_type,detail,method,data_format,additional_information
+#  Note: the Short_name does not require a PaST term.
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HMCWP01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMCWP10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMCWP10B_raw	total ring width,,,millimet

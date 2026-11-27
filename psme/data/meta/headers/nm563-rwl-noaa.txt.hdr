@@ -1,0 +1,129 @@
+# Swetnam - Burned Mountain - PIPO - ITRDB NM563
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5070
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5070.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm563-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm563-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm563.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm563.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Swetnam - Burned Mountain - PIPO - ITRDB NM563
+#--------------------
+# Investigators
+#   Investigators: Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184); Harlan, T.P.; Sutherland, E.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Burned Mountain
+#   Location: New Mexico
+#   Northernmost_Latitude: 36.67
+#   Southernmost_Latitude: 36.67
+#   Easternmost_Longitude: -106.2
+#   Westernmost_Longitude: -106.2
+#   Elevation_m: 2755
+#--------------------
+# Data_Collection
+#   Collection_Name: NM563
+#   First_Year: 1786
+#   Last_Year: 1983
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BMT011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMT231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMT231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missin

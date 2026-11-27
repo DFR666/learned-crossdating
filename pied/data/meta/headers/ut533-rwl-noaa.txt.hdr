@@ -1,0 +1,119 @@
+# Bekker - Tanner Ridge - PIED - ITRDB UT533
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16810
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16810.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut533-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut533-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut533.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut533.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-05-07
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-05-07
+#--------------------
+# Title
+#   Study_Name: Bekker - Tanner Ridge - PIED - ITRDB UT533
+#--------------------
+# Investigators
+#   Investigators: Bekker, M.F.; Collier, M.W.; Decker, C.; Naylor, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Matthew F. Bekker, R. Justin DeRose, Brendan M. Buckley, Roger K. Kjelgren, and Nathan S. Gill 
+#   Journal_Name: Journal of the American Water Resources Association
+#   Published_Title: A 576-Year Weber River Streamflow Reconstruction from Tree Rings for Water Resource Risk Assessment in the Wasatch Front, Utah
+#   Published_Date_or_Year: 2014
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jawr.12191
+#   Full_Citation: None
+#   Abstract: We present a 576-year tree-ring-based reconstruction of streamflow for northern Utah's Weber River that exhibits considerable interannual and decadal-scale variability. While the 20th Century instrumental period includes several extreme individual dry years, it was the century with the fewest such years of the entire reconstruction. Extended droughts were more severe in duration, magnitude, and intensity prior to the instrumental record, including the most protracted drought of the record, which spanned 16 years from 1703 to 1718. Extreme wet years and periods are also a regular feature of the reconstruction. A strong early 17th Century pluvial exceeds the early 20th Century pluvial in magnitude, duration, and intensity, and dwarfs the 1980s wet period that caused significant flooding along the Wasatch Front. The long-term hydroclimatology of northern Utah is marked by considerable uncertainty; hence, our reconstruction provides water managers with a more complete record of water resource variability for assessment of the risk of droughts and floods for one of the largest and most rapidly growing population centers in the Intermountain West.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tanner Ridge
+#   Location: Utah
+#   Northernmost_Latitude: 40.1417
+#   Southernmost_Latitude: 40.1417
+#   Easternmost_Longitude: -111.3333
+#   Westernmost_Longitude: -111.3333
+#   Elevation_m: 1960
+#--------------------
+# Data_Collection
+#   Collection_Name: UT533
+#   First_Year: 1313
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## tnr14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr14b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr14b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr15b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr15b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr16a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr16a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr18a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr18a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr19a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr19a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr22a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr22a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr23b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr23b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr24b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr24b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr26a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr26a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr26b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr26b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr28a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr28a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr28b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr28b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr27b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr27b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tnr34a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tnr34a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DFC3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DFC3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DFC4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DFC4; units are 0.

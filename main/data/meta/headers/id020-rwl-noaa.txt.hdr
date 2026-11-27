@@ -1,0 +1,127 @@
+# Brown - Craters of the Moon - PIFL - ITRDB ID020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27495
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27495.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id020-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; id020-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/id020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Brown - Craters of the Moon - PIFL - ITRDB ID020
+#--------------------
+# Investigators
+#   Investigators: Brown, P.M.; Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Missouri River Basin Streamflow project NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Craters of the Moon
+#   Location: Idaho
+#   Northernmost_Latitude: 43.45
+#   Southernmost_Latitude: 43.45
+#   Easternmost_Longitude: -113.5667
+#   Westernmost_Longitude: -113.5667
+#   Elevation_m: 1860
+#--------------------
+# Data_Collection
+#   Collection_Name: ID020
+#   First_Year: 212
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus flexilis E. James
+#   Common_Name: limber pine
+#   Tree_Species_Code: PIFL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## crm32c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm32c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm21a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm21a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm28a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm28a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm57b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm57b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm20a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm20a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm20b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm20b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm34a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm34a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm35a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm35a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm34b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm34b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm14b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm14b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm28b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm28b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm56b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm56b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm32b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm32b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm32a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm32a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crn6a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crn6a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm16a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm16a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm6b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm6b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm26a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm26a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm9_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm9; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm42_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm42; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm29b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm29b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## crm49a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: crm49a; units ar

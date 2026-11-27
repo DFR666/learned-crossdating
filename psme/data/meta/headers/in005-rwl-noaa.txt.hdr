@@ -1,0 +1,115 @@
+# Harley - Pioneer Mothers Memorial Forest - QUAL - ITRDB IN005
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30294
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30294.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in005-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in005-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in005.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in005.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-06-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-06-23
+#--------------------
+# Title
+#   Study_Name: Harley - Pioneer Mothers Memorial Forest - QUAL - ITRDB IN005
+#--------------------
+# Investigators
+#   Investigators: Harley, G.L.(https://orcid.org/0000-0003-1557-8465); Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Matheus, T.J.; Holt, D.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: multiple co-occurring species. NOAA Template Raw Measurements file added 2020-07-07.
+#--------------------
+# Publication
+#   Authors: Justin T. Maxwell, Grant L. Harley, Trevis J. Matheus
+#   Journal_Name: International Journal of Climatology
+#   Published_Title: Dendroclimatic reconstructions from multiple co-occurring species: a case study from an old-growth deciduous forest in Indiana, USA
+#   Published_Date_or_Year: 2015
+#   Volume: 35
+#   Pages: 860-870
+#   Issue: 6
+#   Report_Number: 
+#   DOI: 10.1002/joc.4021
+#   Full_Citation: None
+#   Abstract: Tree-ring-based climate reconstructions are typically derived from either (1) a single species from one or multiple locations or (2) multiple species from multiple locations. Here, we investigate the ability of using multiple co-occurring canopy-dominant species from a single location for climate reconstructions based in the eastern United States. Using a variety of techniques, we first compare the climate signals of three canopy-dominant species (Quercus rubra, Quercus alba, Liriodendron tulipifera ) at an old-growth forest in southern Indiana. We then determine if a composite time series of these co-occurring species increases or decreases the reconstruction model skill. Climate-growth correlation analysis of the species reveals strong and consistent relationships with summer [June-August (JJA)] Palmer Drought Severity Index (PDSI ) during the period 1895-2012. We first use a split-sample reconstruction technique to compare the performance of species reconstruction models. We then use a nested technique to build a composite chronology against which to compare the individual species chronologies. The composite chronology of all three species accounts for up to 38% of the mean variation in JJA PDSI, and verification statistics indicate robust statistical skill from 1870 to 2012. The composite chronology reconstruction also outperforms each individual species model, indicating that using multiple co-occurring species increases reconstruction skill, at least from a single study site. Furthermore, model performance is improved by using nested reconstruction techniques, and implicates the potential ability to use multiple co-occurring species across multiple locations in the eastern United States.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pioneer Mothers Memorial Forest
+#   Location: Indiana
+#   Northernmost_Latitude: 38.536
+#   Southernmost_Latitude: 38.536
+#   Easternmost_Longitude: -86.455
+#   Westernmost_Longitude: -86.455
+#   Elevation_m: 221
+#--------------------
+# Data_Collection
+#   Collection_Name: IN005
+#   First_Year: 1817
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PMW01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMW20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMW20B; units 

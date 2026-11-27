@@ -1,0 +1,127 @@
+# Wiles - Petrof Lateral Moraine - PCSI - ITRDB AK023
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5247
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5247.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak023-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak023-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak023.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak023.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Wiles - Petrof Lateral Moraine - PCSI - ITRDB AK023
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Calkin, P.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Petrof Lateral Moraine
+#   Location: Alaska
+#   Northernmost_Latitude: 59.37
+#   Southernmost_Latitude: 59.37
+#   Easternmost_Longitude: -150.83
+#   Westernmost_Longitude: -150.83
+#   Elevation_m: 300
+#--------------------
+# Data_Collection
+#   Collection_Name: AK023
+#   First_Year: 1615
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea sitchensis (Bong.) Carrière
+#   Common_Name: Sitka spruce
+#   Tree_Species_Code: PCSI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PL01SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL01SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL01NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL01NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL03NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL03NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL04NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL04NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL04SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL04SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL08NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL08NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL05NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL05NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL05SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL05SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL06NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL06NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL06SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL06SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL08SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL08SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL09SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL09SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLB9SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLB9SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL10SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL10SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL10B5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL10B5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL12NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL12NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL12SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL12SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL13NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL13NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL14SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL14SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL14NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL14NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL15B5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL15B5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL15SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL15SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL17NE_raw	total ring width,,,millimeter,,tree ring,,,N,

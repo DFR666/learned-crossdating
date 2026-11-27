@@ -1,0 +1,115 @@
+# Copenheaver - Brush Mountain - QUAL - ITRDB VA036
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/18966
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-18966.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va036-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va036-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va036.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va036.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-04-29
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-04-29
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Brush Mountain - QUAL - ITRDB VA036
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Cores are stored at:
+# # Virginia Tech, Forest Ecology Laboratory, Blacksburg, VA 24060 NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Carolyn A. Copenheaver, R. Travis Belote, Jason K. Steele, John A. Peterson, Lawton E. Grinter
+#   Journal_Name: Journal of the Torrey Botanical Society
+#   Published_Title: A dendroclimatic assessment of habitat specificity: Use of a functional trait to classify white oak
+#   Published_Date_or_Year: 2013
+#   Volume: 140
+#   Pages: 41-51
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.3159/TORREY-D-12-00037.1 
+#   Full_Citation: None
+#   Abstract: Habitat specificity of tree species has traditionally been determined by identifying synchronous abiotic characteristics and species presence on the landscape. On a local scale this identifies many species as specialists; however, on a regional scale, most tree species are classified as generalists because individual species are present across a wide-range of edaphic and topographic conditions. To improve our ecological understanding of habitat specificity in trees, we classified white oak (Quercus alba) based on two performance currencies: responsiveness to climate and maximum tree age. We sampled tree rings from both ridge and valley stands in the southern Appalachian Mountains to contrast the dendroclimatic response at these topographic positions. White oak had radial growth responses to Palmer Drought Severity Index, temperature, and precipitation that was not dependent upon topographic position (ridge vs. valley), suggesting that white oak is a generalist species. A dendroclimatic response that is not dependent upon topographic position should allow white oak to adapt readily to climatic shifts that span a range of environmental conditions. Tree age has served as a successful performance currency in relatively undisturbed forests; however, in the southern Appalachian Mountains where there is a long history of human disturbance, maximum tree age revealed more about regional logging history than about white oak habitat specificity. Understanding habitat specificity of plant species improves predictions of species' response to environmental change. Traditionally trees have been classified based on occurrence on the landscape; however, in heavily-impacted forests occurrence is a reflection of land-use history. Dendroclimatology offers a more accurate tool to assess a tree's habitat specificity and was successfully applied in several ridge and valley sites in the Appalachian Mountains to identify white oak as a generalist species.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Brush Mountain
+#   Location: Virginia
+#   Northernmost_Latitude: 37.2667
+#   Southernmost_Latitude: 37.2667
+#   Easternmost_Longitude: -80.4333
+#   Westernmost_Longitude: -80.4333
+#   Elevation_m: 800
+#--------------------
+# Data_Collection
+#   Collection_Name: VA036
+#   First_Year: 1918
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## brwo02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo19a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo19a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo18a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo18a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo24b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo24b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo22a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo22a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo14b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo14b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: brwo13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## brwo12b_raw	total ring

@@ -1,0 +1,134 @@
+# Peterson - Mount Adams Low - ABLA - ITRDB WA107
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4153
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4153.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa107-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa107-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa107.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa107.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-08-25
+#--------------------
+# Title
+#   Study_Name: Peterson - Mount Adams Low - ABLA - ITRDB WA107
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Adams Low
+#   Location: Washington
+#   Northernmost_Latitude: 46.17
+#   Southernmost_Latitude: 46.17
+#   Easternmost_Longitude: -121.5
+#   Westernmost_Longitude: -121.5
+#   Elevation_m: 1495
+#--------------------
+# Data_Collection
+#   Collection_Name: WA107
+#   First_Year: 1853
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FLMA01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLMA20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLMA20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	FLMA01B_raw	FLMA02A_raw	FLMA03A_raw	FLMA04B_raw	FLMA05B_raw	FLMA06B_raw	FLMA07A_raw	FLMA08B_raw	FLMA09B_raw	FLMA10B_raw	FLMA11B_raw	FLMA12A_raw	FLMA13A_raw	FLMA14A_raw	FLMA15B_raw	FLMA16B_raw	FLMA17B_raw	FLMA18A_raw	FLMA19A_raw	FLMA20A_raw
+1853	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.01	NA	NA	NA	NA
+1854	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.6	NA	NA	NA	NA
+1855	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.32	NA	NA	NA	NA
+1856	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.58	NA	NA	NA	NA
+1857	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.08	NA	NA	NA	NA
+1858	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.93	NA	NA	NA	NA
+1859	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.19	NA	NA	NA	NA
+1860	NA	NA	NA	NA	NA	NA	N

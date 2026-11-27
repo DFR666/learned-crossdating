@@ -1,0 +1,122 @@
+# Woodhouse - Eagle 11 - PSME - ITRDB CO644
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12618
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12618.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology, drought
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co644-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co644-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co644.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co644.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-06-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-06-09
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Eagle 11 - PSME - ITRDB CO644
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.; Lukas, J.J.; Chowanski, K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection: 
+# # Climatology - Snowpack reconstruction
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Gregory T. Pederson, Stephen T. Gray, Connie A. Woodhouse, Julio L. Betancourt, Daniel B. Fagre, Jeremy S. Littell, Emma Watson, Brian H. Luckman, Lisa J. Graumlich
+#   Journal_Name: Science
+#   Published_Title: The unusual nature of recent snowpack declines in the North American Cordillera
+#   Published_Date_or_Year: 2011
+#   Volume: 333
+#   Pages: 332-335
+#   Issue: 6040
+#   Report_Number: 
+#   DOI: 10.1126/science.1201570
+#   Full_Citation: None
+#   Abstract: In western North America, snowpack has declined in recent decades, and further losses are projected through the 21st century. Here, we evaluate the uniqueness of recent declines using snowpack reconstructions from 66 tree-ring chronologies in key runoff-generating areas of the Colorado, Columbia, and Missouri River drainages. Over the past millennium, late 20th century snowpack reductions are almost unprecedented in magnitude across the northern Rocky Mountains and in their north-south synchrony across the cordillera. Both the snowpack declines and their synchrony result from unparalleled springtime warming that is due to positive reinforcement of the anthropogenic warming by decadal variability. The increasing role of warming on large-scale snowpack variability and trends foreshadows fundamental impacts on streamflow and water supplies across the western United States.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Eagle 11
+#   Location: Colorado
+#   Northernmost_Latitude: 39.65
+#   Southernmost_Latitude: 39.65
+#   Easternmost_Longitude: -106.8667
+#   Westernmost_Longitude: -106.8667
+#   Elevation_m: 1950
+#--------------------
+# Data_Collection
+#   Collection_Name: CO644
+#   First_Year: 379
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## egl121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl262_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl262; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl241_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl241; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl242_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl242; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl251_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl251; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: egl131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## egl132_raw	total ring width,,,mil

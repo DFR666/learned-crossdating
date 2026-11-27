@@ -1,0 +1,139 @@
+# Wager - Ferguson Canyon - PSME - ITRDB UT567
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37963
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37963.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut567-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut567.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut567.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-04-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-04-17
+#--------------------
+# Title
+#   Study_Name: Wager - Ferguson Canyon - PSME - ITRDB UT567
+#--------------------
+# Investigators
+#   Investigators: Wager, David J.; DeRose, R. Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Wager, David J; F A Baker
+#   Published_Date_or_Year: 2003
+#   Published_Title: Potential effects of ozone, climate, and spruce budworm on Douglas-fir growth in the Wasatch Mountains
+#   Journal_Name: Can. J. For. Res.
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1139/x02-211
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Ferguson Canyon
+#   Location: Utah
+#   Northernmost_Latitude: 40.612
+#   Southernmost_Latitude: 40.612
+#   Easternmost_Longitude: -111.776
+#   Westernmost_Longitude: -111.776
+#   Elevation_m: 1830
+#--------------------
+# Data_Collection
+#   Collection_Name: UT567
+#   First_Year: 1898
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FGC01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC01W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC01W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC02E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC02E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC02W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC02W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC03E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC03E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC03W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC03W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC04E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC04E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC04W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC04W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC05E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC05E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC05W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC05W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC06E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC06E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC07W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC07W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC08E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC08E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FGC08W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FGC08W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	FGC01E_raw	FGC01W_raw	FGC02E_raw	FGC02W_raw	FGC03E_raw	FGC03W_raw	FGC04E_raw	FGC04W_raw	FGC05E_raw	FGC05W_raw	FGC06E_raw	FGC06W_raw	FGC07E_raw	FGC07W_raw	FGC08E_raw	FGC08W_raw
+1898	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.754	NA	NA
+1899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.998	NA	1.101
+1900	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.199	NA	1.653
+1901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.537	NA	1.476
+1902	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.667	NA	1.021
+1903	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.117	NA	1.929
+1904	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.959	1.848	3.482	1.803
+1905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.923	1.873	2.597	1.746
+1906	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.426	3.136	4.735	2.753
+1907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.502	4.266	4.143	4.932	3.586
+1908	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.587	4.193	3.144	3.827	3.196
+1909	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.573	4.28	3.486	3.782	3.564
+1910	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.043	3.911	2.841	2.981	3.617
+1911	6.389	1.618	NA	NA	NA	NA	2.91	3.258	NA	NA	NA	6.118	4.039	2.261	2.625	3.659
+1912	3.466	2.336	NA	NA	NA	NA	2.456	2.511	NA	NA	NA	4.954	3.109	2.614	2.991	3.101
+1913	5.264	3.931	NA	NA	NA	3.253	2.674	2.985	NA	NA	NA	4.894	3.451	2.998	3.48	3.797
+1914	6.57	4.749	NA	NA	NA	3.552	3.012	3.234	NA	NA	NA	5.743	5.582	5.099	5.095	4.908
+1915	4.617	3.854	NA	NA	NA	2.344	2.025	

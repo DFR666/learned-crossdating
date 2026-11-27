@@ -1,0 +1,130 @@
+# Brubaker - Colville Indian Reservation B - PSME - ITRDB WA007
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2886
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2886.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa007-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa007-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa007.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa007.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Brubaker - Colville Indian Reservation B - PSME - ITRDB WA007
+#--------------------
+# Investigators
+#   Investigators: Brubaker, L.B.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Colville Indian Reservation B
+#   Location: Washington
+#   Northernmost_Latitude: 48.25
+#   Southernmost_Latitude: 48.25
+#   Easternmost_Longitude: -118.75
+#   Westernmost_Longitude: -118.75
+#   Elevation_m: 988
+#--------------------
+# Data_Collection
+#   Collection_Name: WA007
+#   First_Year: 1794
+#   Last_Year: 1975
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 331091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331182_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	331091_raw	331092_raw	331101_raw	331102_raw	331111_raw	331112_raw	331121_raw	331122_raw	331131_raw	331132_raw	331141_raw	331142_raw	331151_raw	331152_raw	331171_raw	331172_raw	331181_raw	331182_raw	331191_raw	331192_raw	331201_raw	331202_raw
+1794	NA	NA	NA	NA	NA	NA	NA	1.24	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1795	NA	NA	NA	NA	NA	NA	NA	1.4	NA	NA	NA	N

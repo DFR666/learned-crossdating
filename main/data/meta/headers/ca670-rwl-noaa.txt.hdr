@@ -1,0 +1,127 @@
+# Hughes - Methuselah Walk Update - PILO - ITRDB CA670
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8518
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8518.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca670-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca670-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca670.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca670.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Hughes - Methuselah Walk Update - PILO - ITRDB CA670
+#--------------------
+# Investigators
+#   Investigators: Hughes, M.K.(https://orcid.org/0000-0003-1062-3167); Salzer, M.W.(https://orcid.org/0000-0001-5353-7459)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Methuselah Walk Update
+#   Location: California
+#   Northernmost_Latitude: 37.38
+#   Southernmost_Latitude: 37.38
+#   Easternmost_Longitude: -118.17
+#   Westernmost_Longitude: -118.17
+#   Elevation_m: 2805
+#--------------------
+# Data_Collection
+#   Collection_Name: CA670
+#   First_Year: 1400
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva
+#   Common_Name: Intermountain bristlecone pine
+#   Tree_Species_Code: PILO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 93007A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93007A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93024A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93024A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93026A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93026A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93191A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93191A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93191B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93191B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93192A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93192A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93192B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93192B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93193A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93193A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93193B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93193B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93194A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93194A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93194B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93194B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93195A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93195A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93195B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93195B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93196A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93196A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93196B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93196B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93197A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93197A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93197B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93197B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93198A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93198A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93198B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93198B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93199A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93199A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93199B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93199B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93200A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93200A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 93200B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 93200B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 95232A_raw	tot

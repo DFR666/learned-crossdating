@@ -1,0 +1,127 @@
+# Earle - Annette Lake Trail - PSME - ITRDB WA085
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3187
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3187.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa085-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa085-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa085.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa085.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-12
+#--------------------
+# Title
+#   Study_Name: Earle - Annette Lake Trail - PSME - ITRDB WA085
+#--------------------
+# Investigators
+#   Investigators: Earle, C.J.; Brubaker, L.B.; Segura, G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Annette Lake Trail
+#   Location: Washington
+#   Northernmost_Latitude: 47.37
+#   Southernmost_Latitude: 47.37
+#   Easternmost_Longitude: -121.33
+#   Westernmost_Longitude: -121.33
+#   Elevation_m: 798
+#--------------------
+# Data_Collection
+#   Collection_Name: WA085
+#   First_Year: 1515
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ALT53A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT53A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT53B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT53B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT54A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT54A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT54B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT54B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT55A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT55A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT55B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT55B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT56A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT56A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT56B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT56B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT57A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT57A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT57B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT57B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT58A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT58A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT58B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT58B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT59A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT59A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT59B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT59B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT60A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT60A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT60B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT60B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT61A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT61A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT61B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT61B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT62A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT62A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT62B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT62B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT63A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT63A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT63B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT63B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT64A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT64A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT64B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT64B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ALT65A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ALT65A; units are 0.0

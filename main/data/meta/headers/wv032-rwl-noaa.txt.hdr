@@ -1,0 +1,127 @@
+# Saladyga - Meadow River Wetlands - QUPA - ITRDB WV032
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/29414
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-29414.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv032-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv032-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv032.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv032.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-04-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-04-08
+#--------------------
+# Title
+#   Study_Name: Saladyga - Meadow River Wetlands - QUPA - ITRDB WV032
+#--------------------
+# Investigators
+#   Investigators: Saladyga, T.(https://orcid.org/0000-0002-6304-4428); Cline, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Successional dynamics study NOAA Template Raw Measurements file added 2020-05-11.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: Journal of the Torrey Botanical Society
+#   Published_Title: Successional dynamics of an Appalachian pin oak (Quercus palustris Munchh.) swamp forest
+#   Published_Date_or_Year: 2020
+#   Volume: 147
+#   Pages: 22-37
+#   Issue: 1
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Meadow River Wetlands
+#   Location: West Virginia
+#   Northernmost_Latitude: 37.94
+#   Southernmost_Latitude: 37.94
+#   Easternmost_Longitude: -80.67
+#   Westernmost_Longitude: -80.67
+#   Elevation_m: 730
+#--------------------
+# Data_Collection
+#   Collection_Name: WV032
+#   First_Year: 1876
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus palustris Muenchh.
+#   Common_Name: pin oak
+#   Tree_Species_Code: QUPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 0101a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0101a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0101b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0101b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0108a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0108a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0108c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0108c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0201a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0201a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0201b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0201b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0208a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0208a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0208b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0208b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0501a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0501a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0501b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0501b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0503a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0503a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0503b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0503b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0601a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0601a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0608a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0608a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0608b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0608b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X04c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X04c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X04d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X04d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## X05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: X05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#

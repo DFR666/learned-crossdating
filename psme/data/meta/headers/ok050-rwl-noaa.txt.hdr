@@ -1,0 +1,117 @@
+# Stahle - Canadian River Ranch - QUST - ITRDB OK050
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/41297
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-41297.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok050-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok050.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok050.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-05-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-05-02
+#--------------------
+# Title
+#   Study_Name: Stahle - Canadian River Ranch - QUST - ITRDB OK050
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.(https://orcid.org/0000-0002-8943-2541); Patton, David; Naumec, Melinda; Webb, Jon; Edmondson, J.R.; Griffin, D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Ancient post oak trees from 200- to 400-years old dominate the ecosystem and eastern red cedar over 500-years old are also found on rocky fire-protected sites.  The ancient Cross Timbers are a crucial link in the oak archipelago that extends from Central America across the eastern United States and into southern Canada.  They provide critical wildlife habitat, particularly for neotropical migratory birds.  The old trees also record detailed climate and environmental information in the annual growth rings that extend centuries before settlement.  
+#--------------------
+# Publication
+#   Authors: David W. Stahle
+#   Published_Date_or_Year: 
+#   Published_Title: The Ancient Cross Timbers
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: David W. Stahle. The Ancient Cross Timbers. University of Oklahoma Press (book), in press
+#   Abstract: The Cross Timbers form the broad ecological transition zone between the forests of the eastern United States and the grasslands of the southern Great Plains.  Despite heavy clearing and other human disturbances, the Cross Timbers still preserve many areas of uncut old-growth forest, among the most numerous and pristine tracts of ancient forest left in the East.  The Cross Timbers located on steep rocky terrain were unsuitable for agriculture and the trees did not grow large enough nor fast enough to justify commercial lumber production.  As a result, thousands of acres of original ancient forest still remain in this crowded and rapidly developing region of the Southern Plains.  They are most often found along escarpments, ridgelines, and rocky slopes that constitute the western edge of the eastern deciduous forest from central Texas, across eastern Oklahoma, and into southeastern Kansas.  
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: AGS-2201243
+#--------------------
+# Site_Information
+#   Site_Name: Canadian River Ranch
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.407778
+#   Southernmost_Latitude: 35.407778
+#   Easternmost_Longitude: -95.805556
+#   Westernmost_Longitude: -95.805556
+#   Elevation_m: 235
+#--------------------
+# Data_Collection
+#   Collection_Name: OK050
+#   First_Year: 1571
+#   Last_Year: 2024
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CRR22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR22C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR22C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR22D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR22D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR31B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR31B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR32B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRR32B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRR34A_raw	total ring width,,,millimeter,,tree ring,,

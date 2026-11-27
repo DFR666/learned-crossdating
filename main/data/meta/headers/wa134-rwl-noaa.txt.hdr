@@ -1,0 +1,146 @@
+# Bunn - Heather Meadows, Mt Baker - TSME - ITRDB WA134
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5542
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5542.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa134-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa134-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa134.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa134.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-11-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-11-30
+#--------------------
+# Title
+#   Study_Name: Bunn - Heather Meadows, Mt Baker - TSME - ITRDB WA134
+#--------------------
+# Investigators
+#   Investigators: Bunn, A.G.(https://orcid.org/0000-0001-9027-2162)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Heather Meadows, Mt Baker
+#   Location: Washington
+#   Northernmost_Latitude: 48.87
+#   Southernmost_Latitude: 48.87
+#   Easternmost_Longitude: -121.68
+#   Westernmost_Longitude: -121.68
+#   Elevation_m: 1310
+#--------------------
+# Data_Collection
+#   Collection_Name: WA134
+#   First_Year: 1600
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## bkr01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## bkr14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: bkr14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	bkr01_raw	bkr02_raw	bkr03_raw	bkr04_raw	bkr05_raw	bkr06_raw	bkr07_raw	bkr08_raw	bkr09_raw	bkr10_raw	bkr11_raw	bkr12_raw	bkr13_raw	bkr14_raw
+1600	NA	NA	NA	NA	0.669	0.985	NA	0.882	NA	0.586	NA	0.239	1.386	NA
+1601	NA	NA	NA	NA	0.436	0.769	NA	0.577	NA	0.495	NA	0.246	0.412	NA
+1602	NA	NA	NA	NA	0.472	0.706	NA	0.54	NA	0.49	NA	0.294	0.632	NA
+1603	NA	NA	NA	NA	0.303	0.917	NA	0.61	NA	0.629	NA	0.193	0.927	NA
+1604	NA	NA	NA	NA	0.276	0.816	NA	0.892	NA	0.516	NA	0.166	0.997	NA
+1605	NA	NA	NA	NA	0.316	0.745	NA	0.521	NA	0.48	NA	0.264	0.558	NA
+1606	NA	NA	NA	NA	0.306	0.951	NA	0.491	NA	0.467	NA	0.31	0.869	NA
+1607	NA	NA	NA	NA	0.366	0.985	NA	0.526	NA	0.579	NA	0.372	0.743	NA
+1608	NA	NA	NA	NA	0.267	0.807	NA	0.574	NA	0.592	NA	0.293	0.961	NA
+1609	NA	NA	NA	NA	0.298	0.726	NA	0.59	NA	0.599	NA	0.328	0.839	NA
+1610	NA	NA	NA	NA	0.213	0.917	NA	0.748	NA	0.404	NA	0.275	1.011	NA
+1611	NA	NA	NA	NA	0.254	0.96	NA	0.295	NA	0.469	NA	0.154	0.35	NA
+1612	NA	NA	NA	NA	0.153	0.79	NA	0.265	NA	0.489	NA	0.211	0.393	NA
+1613	NA	NA	NA	NA	0.307	1.072	NA	0.331	NA	0.577	NA	0.223	0.378	NA
+1614	NA	NA	NA	NA	0.336	1.125	NA	0.286	NA	0.622	NA	0.165	0.53	NA
+1615	NA	NA	NA	NA	0.455	0.779	NA	0.275	NA	0.584	NA	0.175	0.569	NA
+1616	NA	NA	NA	NA	0.367	1.242	NA	0.317	NA	0.57	NA	0.233	0.637	NA
+1617	NA	NA	NA	NA	0.381	1.476	NA	0.329	NA	0.623	NA	0.157	0.61	NA
+1618	NA	NA	NA	NA	0.436	1.07	NA	0.259	NA	0.554	NA	0.29	0.752	NA
+1619	NA	NA	NA	NA	0.308	1.199	NA	0.406	NA	0.619	NA	0.197	0.887	NA
+1620	NA	NA	NA	NA	0.288	0.906	NA	0.31	NA	0.526	NA	0.136	0.654	NA
+1621	NA	NA	NA	NA	0.333	0.884	NA	0.247	NA	0.567	NA	0.21	0.739	NA
+1622	NA	NA	NA	NA	0.438	0.863	NA	0.258	NA	0.522	NA	0.221	0.585	NA
+1623	NA	NA	NA	NA	0.414	0.905	NA	0.251	NA	0.811	NA	0.241	0.686	NA
+1624	NA	NA	NA	NA	0.491	0.777	NA	0.172	NA	0.324	NA	0.193	0.537	NA
+1625	NA	NA	NA	

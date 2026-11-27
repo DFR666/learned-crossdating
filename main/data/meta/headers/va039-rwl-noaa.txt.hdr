@@ -1,0 +1,143 @@
+# Speer - Ellett Valley - PISP - ITRDB VA039
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26212
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26212.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va039-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va039-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va039.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va039.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-02-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-02-15
+#--------------------
+# Title
+#   Study_Name: Speer - Ellett Valley - PISP - ITRDB VA039
+#--------------------
+# Investigators
+#   Investigators: Speer, J.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collected during the 2011 North American Dendroecological Fieldweek (NADEF) NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Ellett Valley
+#   Location: Virginia
+#   Northernmost_Latitude: 37.184
+#   Southernmost_Latitude: 37.184
+#   Easternmost_Longitude: -80.378
+#   Westernmost_Longitude: -80.378
+#   Elevation_m: 634
+#--------------------
+# Data_Collection
+#   Collection_Name: VA039
+#   First_Year: 1949
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus spp. L.
+#   Common_Name: pine
+#   Tree_Species_Code: PISP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ET63LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET63LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET53UA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET53UA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET44AL_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET44AL; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET43BL_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET43BL; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET63_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET63; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET57LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET57LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET46LB_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET46LB; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET50LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET50LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET50UC_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET50UC; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET59LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET59LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET33LB_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET33LB; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET62LB_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET62LB; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET62LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET62LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET46LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET46LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ET33LA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ET33LA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ET63LA_raw	ET53UA_raw	ET44AL_raw	ET43BL_raw	ET63_raw	ET57LA_raw	ET46LB_raw	ET50LA_raw	ET50UC_raw	ET59LA_raw	ET33LB_raw	ET62LB_raw	ET62LA_raw	ET46LA_raw	ET33LA_raw
+1949	1.615	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1950	1.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1951	5.305	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1952	5.865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.775	2.771	NA	NA
+1953	5.185	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.372	4.252	NA	NA
+1954	5.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	7.203	5.305	NA	NA
+1955	6.265	NA	NA	NA	NA	NA	NA	NA	NA	5.618	NA	6.722	6.474	NA	NA
+1956	3.685	NA	NA	NA	NA	NA	NA	4.795	NA	3.011	NA	4.633	4.298	NA	NA
+1957	4.78	NA	NA	NA	NA	NA	NA	5.76	NA	2.938	NA	4.667	4.317	NA	NA
+1958	4.61	NA	NA	NA	NA	NA	NA	7.57	NA	3.053	NA	4.958	4.199	NA	NA
+1959	5.71	NA	NA	NA	NA	NA	11.05	7.715	8.695	2.991	NA	7.546	6.984	12.605	NA
+1960	3.405	NA	NA	NA	NA	NA	7.075	5.105	6.155	2.327	NA	4.169	3.038	6.77	NA
+1961	3.8	NA	NA	NA	6.38	NA	9.715	5.555	8.095	2.593	NA	5.3	4.335	8.57	NA
+1962	3.05	NA	NA	NA	4.945	NA	8.655	4.43	4.91	2.407	NA	5.403	5.994	7.015	NA
+1963	2.73	NA	NA	0.46	4.295	NA	7.125	3.73	5.785	1.883	NA	5.493	3.709	6.515	NA
+1964	2.97	NA	NA	0.975	4.04	NA	7.36	4.33	4.94	2.576	NA	4.557	3.01	6.147	NA
+1965	3.2	NA	NA	2.425	5.45	NA	10.05	5.29	5.165	3.664	NA	6.553	5.002	7.816	NA
+1966	1.905	2.595	NA	3.02	2.815	3.72	2.095	3.5	3.065	2.474	NA	2.858	2.282	0.987	NA
+1967	1.575	4.235	NA	4.47	3.65	4.51	3.67	4.175	4.005	2.992	NA	5.12	3.7	3.799	NA
+1968	2.22	5.9	5.26	5.84	5.23	5.55	3.665	4.525	4.795	2.795	NA	6.06	4.022	5.301	NA
+1969	1.78	4.76	3.81	5.295	2.91	4.874	8.19	3.085	3.135	1.982	4.086	3.2	2.464	5.936	NA
+1970	

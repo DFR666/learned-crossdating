@@ -1,0 +1,115 @@
+# McPartland - Marcell Experimental Forest Eastern Spruce bog - PCMA - ITRDB MN037
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37860
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37860.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn037-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn037.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn037.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-03-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-03-31
+#--------------------
+# Title
+#   Study_Name: McPartland - Marcell Experimental Forest Eastern Spruce bog - PCMA - ITRDB MN037
+#--------------------
+# Investigators
+#   Investigators: McPartland, Mara
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Entire file multiplied by 10 (mean DBH was too small,  1.9 cm) collected Sept 2020, 2020 included in chronology
+#--------------------
+# Publication
+#   Authors: McPartland, M.Y.
+#   Published_Date_or_Year: 2024
+#   Published_Title: Decadal-scale variability and warming affect spring timing and forest growth across the western Great Lakes region. International Journal of Biometeorology
+#   Journal_Name: International Journal of Biometeorology
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI: 10.1007/s00484-023-02616-y
+#   Full_Citation:
+#   Abstract: The Great Lakes region of North America has warmed by 1–2 °C on average since pre-industrial times, with the most pronounced changes observable during winter and spring. Interannual variability in temperatures remains high, however, due to the influence of ocean-atmosphere circulation patterns that modulate the warming trend across years. Variations in spring temperatures determine growing season length and plant phenology, with implications for whole ecosystem function. Studying how both internal climate variability and the “secular” warming trend interact to produce trends in temperature is necessary to estimate potential ecological responses to future warming scenarios. This study examines how external anthropogenic forcing and decadal-scale variability influence spring temperatures across the western Great Lakes region and estimates the sensitivity of regional forests to temperature using long-term growth records from tree-rings and satellite data. Using a modeling approach designed to test for regime shifts in dynamic time series, this work shows that mid-continent spring climatology was strongly influenced by the 1976/1977 phase change in North Pacific atmospheric circulation, and that regional forests show a strengthening response to spring temperatures during the last half-century.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: University of Minnesota
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Marcell Experimental Forest Eastern Spruce bog
+#   Location: Minnesota
+#   Northernmost_Latitude: 47.52942
+#   Southernmost_Latitude: 47.52942
+#   Easternmost_Longitude: -93.4528
+#   Westernmost_Longitude: -93.4528
+#   Elevation_m: 426.2
+#--------------------
+# Data_Collection
+#   Collection_Name: MN037
+#   First_Year: 1878
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MPM01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPM08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPM08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of

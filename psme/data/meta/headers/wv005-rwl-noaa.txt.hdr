@@ -1,0 +1,127 @@
+# Cook - Cedar/Moser/Bible Knobs - JUVI - ITRDB WV005
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12719
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12719.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv005-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv005-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv005.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv005.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-09-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-09-01
+#--------------------
+# Title
+#   Study_Name: Cook - Cedar/Moser/Bible Knobs - JUVI - ITRDB WV005
+#--------------------
+# Investigators
+#   Investigators: Cook, E.R.(https://orcid.org/0000-0001-7478-4176); Buckley, B.M.; Krusic, P.J.; Grissino-Mayer, H.D.; Pederson, N.(https://orcid.org/0000-0003-3830-263X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:  
+# # US National Science Foundation Eastnet Project  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: Eastnet Project
+#--------------------
+# Site_Information
+#   Site_Name: Cedar/Moser/Bible Knobs
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.65
+#   Southernmost_Latitude: 38.65
+#   Easternmost_Longitude: -79.3667
+#   Westernmost_Longitude: -79.3667
+#   Elevation_m: 140
+#--------------------
+# Data_Collection
+#   Collection_Name: WV005
+#   First_Year: 481
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Juniperus virginiana L.
+#   Common_Name: eastern red-cedar
+#   Tree_Species_Code: JUVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CKD215A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKD215A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKD215B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKD215B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065143_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065143; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065144_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065144; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065145_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065145; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065163_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065163; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 065233_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 065233; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ15N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ15N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CKJ27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CKJ28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tre

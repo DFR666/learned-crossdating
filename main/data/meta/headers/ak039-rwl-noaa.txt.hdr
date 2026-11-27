@@ -1,0 +1,127 @@
+# Lloyd - Monahan Flats - PCGL - ITRDB AK039
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3891
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3891.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak039-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak039-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak039.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak039.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-07-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-07-23
+#--------------------
+# Title
+#   Study_Name: Lloyd - Monahan Flats - PCGL - ITRDB AK039
+#--------------------
+# Investigators
+#   Investigators: Lloyd, A.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Monahan Flats
+#   Location: Alaska
+#   Northernmost_Latitude: 63.27
+#   Southernmost_Latitude: 63.27
+#   Easternmost_Longitude: -147.92
+#   Westernmost_Longitude: -147.92
+#   Elevation_m: 884
+#--------------------
+# Data_Collection
+#   Collection_Name: AK039
+#   First_Year: 1697
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MD478_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD478; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT331A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT331A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT331B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT331B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT333A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT333A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT333B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT333B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT334A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT334A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT334B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT334B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT340D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT340D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT341B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT341B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT343A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT343A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT344C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT344C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT345C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT345C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT371A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT371A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT371B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT371B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT380A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT380A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT391B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT391B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT392_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT392; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT398_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT398; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT411_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT411; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT412B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT412B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT413A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT413A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT418B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT418B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT428_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT428; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT440_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT440; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MT441_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MT441; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series mark

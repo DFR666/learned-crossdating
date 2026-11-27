@@ -1,0 +1,116 @@
+# Guiterman - Narbona Pass, Chuska Mountains - PIPO - ITRDB NM589
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/19280
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-19280.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm589-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm589-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm589.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm589.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-09-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-09-03
+#--------------------
+# Title
+#   Study_Name: Guiterman - Narbona Pass, Chuska Mountains - PIPO - ITRDB NM589
+#--------------------
+# Investigators
+#   Investigators: Guiterman, C.H.(https://orcid.org/0000-0002-9706-9332); Baisan, C.H.(https://orcid.org/0000-0002-7362-1591); Dean, J.S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Christopher H. Guiterman, Thomas W. Swetnam, and Jeffrey S. Dean
+#   Journal_Name: Proceedings of the National Academy of Sciences
+#   Published_Title: Eleventh-century shift in timber procurement areas for the great houses of Chaco Canyon
+#   Published_Date_or_Year: 2016
+#   Volume: 113
+#   Pages: 1186-1190
+#   Issue: 5
+#   Report_Number: 
+#   DOI: 10.1073/pnas.1514272112
+#   Full_Citation: None
+#   Abstract: An enduring mystery from the great houses of Chaco Canyon is the origin of more than 240,000 construction timbers. We evaluate probable timber procurement areas for seven great houses by applying tree-ring width-based sourcing to a set of 170 timbers. To our knowledge, this is the first use of tree rings to assess timber origins in the southwestern United States. We found that the Chuska and Zuni Mountains (>75 km distant) were the most likely sources, accounting for 70% of timbers. Most notably, procurement areas changed through time. Before 1020 Common Era (CE) nearly all timbers originated from the Zunis (a previously unrecognized source), but by 1060 CE the Chuskas eclipsed the Zuni area in total wood imports. This shift occurred at the onset of Chaco florescence in the 11th century, a time with substantial expansion of existing great houses and the addition of seven new great houses in the Chaco Core area. It also coincides with the proliferation of Chuskan stone tools and pottery in the archaeological record of Chaco Canyon, further underscoring the link between land use and occupation in the Chuska area and the peak of great house construction. Our findings, based on the most temporally specific and replicated evidence of Chacoan resource procurement obtained to date, corroborate the long-standing but recently challenged interpretation that large numbers of timbers were harvested and transported from distant mountain ranges to build the great houses at Chaco Canyon. 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Narbona Pass, Chuska Mountains
+#   Location: New Mexico
+#   Northernmost_Latitude: 36.094
+#   Southernmost_Latitude: 36.094
+#   Easternmost_Longitude: -108.866
+#   Westernmost_Longitude: -108.866
+#   Elevation_m: 2650
+#--------------------
+# Data_Collection
+#   Collection_Name: NM589
+#   First_Year: 842
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CER108A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CER108A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NNR100_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NNR100; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NNR106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NNR106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NNR106B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NNR106B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NNR110B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NNR110B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NNR120_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NNR120; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPS006A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPS006A; units 

@@ -1,0 +1,130 @@
+# Graybill - Mimbres Junction Recollection - PIED - ITRDB NM568
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3379
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3379.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm568-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm568-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm568.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm568.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Graybill - Mimbres Junction Recollection - PIED - ITRDB NM568
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mimbres Junction Recollection
+#   Location: New Mexico
+#   Northernmost_Latitude: 32.95
+#   Southernmost_Latitude: 32.95
+#   Easternmost_Longitude: -108.02
+#   Westernmost_Longitude: -108.02
+#   Elevation_m: 1950
+#--------------------
+# Data_Collection
+#   Collection_Name: NM568
+#   First_Year: 1670
+#   Last_Year: 1986
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MJN011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MJN122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MJN122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MJN011_raw	MJN012_raw	MJN02

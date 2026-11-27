@@ -1,0 +1,239 @@
+# Stokes - Wofford Lookout Tower - PSME - ITRDB NM097
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5055
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5055.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm097-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm097-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm097.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm097.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stokes - Wofford Lookout Tower - PSME - ITRDB NM097
+#--------------------
+# Investigators
+#   Investigators: Stokes, M.A.; Harlan, T.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wofford Lookout Tower
+#   Location: New Mexico
+#   Northernmost_Latitude: 32.98
+#   Southernmost_Latitude: 32.98
+#   Easternmost_Longitude: -105.7
+#   Westernmost_Longitude: -105.7
+#   Elevation_m: 2791
+#--------------------
+# Data_Collection
+#   Collection_Name: NM097
+#   First_Year: 1663
+#   Last_Year: 1965
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 150011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 150011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 150021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 150021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 150031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 150031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 150041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 150041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 150051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 150051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	150011_raw	150021_raw	150031_raw	150041_raw	150051_raw
+1663	NA	0.93	NA	NA	NA
+1664	NA	0.62	NA	NA	NA
+1665	NA	1.02	NA	NA	NA
+1666	NA	0.5	NA	NA	NA
+1667	NA	0.14	NA	NA	NA
+1668	NA	0.33	NA	NA	NA
+1669	NA	0.37	NA	NA	NA
+1670	NA	0.36	NA	NA	NA
+1671	NA	0.62	NA	NA	NA
+1672	NA	0.41	NA	NA	NA
+1673	NA	0.49	NA	NA	NA
+1674	NA	0.24	NA	NA	NA
+1675	NA	0.48	NA	NA	NA
+1676	NA	0.48	NA	NA	NA
+1677	NA	0.39	NA	NA	NA
+1678	NA	0.3	NA	NA	NA
+1679	NA	0.3	NA	NA	NA
+1680	NA	0.47	NA	NA	NA
+1681	NA	0.39	NA	NA	NA
+1682	NA	0.61	NA	NA	NA
+1683	NA	0.7	NA	NA	NA
+1684	NA	0.18	NA	NA	NA
+1685	NA	0.13	NA	NA	NA
+1686	NA	0.82	NA	NA	NA
+1687	NA	0.55	NA	NA	NA
+1688	NA	0.56	NA	NA	NA
+1689	NA	1.13	NA	NA	NA
+1690	NA	1.46	NA	NA	NA
+1691	NA	0.91	NA	NA	NA
+1692	NA	1.31	NA	NA	NA
+1693	NA	1.04	NA	NA	NA
+1694	NA	0.4	NA	NA	NA
+1695	NA	0.51	NA	NA	NA
+1696	NA	0.1	NA	NA	NA
+1697	NA	0.58	NA	NA	NA
+1698	NA	0.42	NA	NA	NA
+1699	NA	0.48	NA	NA	NA
+1700	NA	0.28	NA	NA	NA
+1701	NA	0.37	NA	NA	NA
+1702	NA	0.32	NA	NA	NA
+1703	NA	0.26	NA	NA	NA
+1704	NA	0.29	NA	NA	NA
+1705	NA	0.15	NA	NA	NA
+1706	NA	0.36	NA	NA	NA
+1707	NA	0.47	NA	NA	NA
+1708	NA	0.87	NA	NA	NA
+1709	NA	1.27	1.67	NA	NA
+1710	NA	2.13	1.84	NA	NA
+1711	NA	1.93	1.61	NA	NA
+1712	NA	2.13	1.54	NA	NA
+1713	NA	1.73	1.51	NA	NA
+1714	NA	1.27	1.06	NA	NA
+1715	NA	1.15	1.13	NA	NA
+1716	NA	0.87	0.53	NA	NA
+1717	NA	2.4	1.05	NA	NA
+1718	NA	3.12	0.98	NA	NA
+1719	NA	1.67	1.07	NA	NA
+1720	NA	2.64	1.11	NA	NA
+1721	NA	3.49	1.22	NA	NA
+1722	NA	3.63	1.37	NA	NA
+1723	NA	1.7	1.22	NA	NA
+1724	NA	1.84	1.14	NA	NA
+1725	NA	2.02	1.57	NA	NA
+1726	NA	2.93	1.62	NA	NA
+1727	NA	2.03	1.43	NA	NA
+1728	NA	2.27	1.39	NA	NA
+1729	NA	0.45	1.36	NA	NA
+1730	NA	1.24	0.72	NA	NA
+1731	NA	1.07	1.25	NA	NA
+1732	NA	0.96	1.59	NA	NA
+1733	NA	0.3	0.76	NA	NA
+1734	NA	0.96	1.13	NA	NA
+1735	NA	0.92	1.25	NA	NA
+1736	NA	0.81	1.49	NA	NA
+1737	NA	0.77	1.71	NA	NA
+1738	NA	0.59	1.87	NA	NA
+1739	NA	0.48	1.31	NA	NA
+1740	NA	0.54	1.04	NA	NA
+1741	NA	0.73	2.62	NA	NA
+1742	3.03	0.7	2.85	NA	NA
+1743	4.71	0.88	2.36	NA	NA
+1744	4.44	0.97	2.86	NA	NA
+1745	3.15	0.98	1.64	NA	NA
+1746	4.02	1.41	1.79	NA	NA
+1747	3.77	1.84	2	NA	NA
+1748	2.07	0.75	1.84	NA	NA
+1749	2.8	1.21	1.54	NA	NA
+1750	2.86	1.02	0.83	NA	NA
+1751	3.65	1.74	1.54	NA	NA
+1752	1.81	0.8	0.8	NA	NA
+1753	2.65	1.29	0.87	NA	NA
+1754	2.54	1.47	1.22	NA	NA
+1755	2.56	1.33	1.26	NA	NA
+1756	2.62	1.09	1.32	NA	NA
+1757	2.03	0.62	0.99	NA	NA
+1758	3.1	1.41	1.53	NA	NA
+1759	3.1	1.5	1.66	NA	2.45
+1760	2.64	1.42	1.32	NA	1.91
+1761	2.4	1.63	1.34	NA	2.08
+1762	2.87	2.02	1.46	NA	2.19
+1763	1.42	0.84	0.79	NA	1.63
+1764	1.84	0.96	1.69	NA	2.71
+1765	1.7	0.92	1.96	NA	2.22
+1766	2.6	1.81	1.61	NA	2.61
+1767	2.59	2.34	2.14	NA	2.87
+1768	2.04	2.02	1.42	NA	1.69
+1769	2.26	2.54	1.4	NA	2.05
+1770	1.43	2.28	1.19	NA	1.61
+1771	2.43	3.18	1.43	NA	2.49
+1772	1.58	1.82	1.08	NA	1.86
+1773	1.06	1.08	0.74	NA	1.54
+1774	1.36	1.45	0.89	NA	1.25
+1775	1.79	1.79	1.02	NA	2
+1776	1.63	1.66	0.96	NA	2.11
+1777	0.96	1.1	0.69	NA	1.47
+1778	1.72	1.26	0.72	NA	1.72
+1779	1.94	1.96	1.08	NA	2.16
+1780	1.28	1.04	0.83	NA	1.35
+1781	1.64	2.44	1.07	NA	1.94
+1782	1.03	1.15	0.63	NA	1.07
+1783	1.85	3.21	1.16	NA	1.68
+1784	2.38	4.03	1.56	NA	2.22
+1785	1.83	2.51	1.35	NA	1.63
+1786	1.55	2.04	0.96	NA	1.59
+1787	1.58	1.67	1.15	NA	1.79
+1788	2.14	1.84	1.18	NA	2.36
+1789	1.17	0.83	0.58	NA	1.69
+1790	1.74	1.01	0.61	NA

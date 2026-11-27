@@ -1,0 +1,131 @@
+# Patterson - Lower Truckee River Site R - PPFR - ITRDB NV527
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38303
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38303.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv527-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv527.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nv527.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-07-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-07-13
+#--------------------
+# Title
+#   Study_Name: Patterson - Lower Truckee River Site R - PPFR - ITRDB NV527
+#--------------------
+# Investigators
+#   Investigators: Patterson, Noelle(https://orcid.org/0000-0002-6418-5548); Dong, Xiaoli(https://orcid.org/0000-0003-3303-0735); Lane, Belize(https://orcid.org/0000-0003-2331-7038); Csank, Adam(https://orcid.org/0000-0002-7001-4470); Rood, Stewart(https://orcid.org/0000-0003-1340-1172); Sandoval-Solis, Samuel (https://orcid.org/0000-0003-0329-3243)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: UC Davis College of Agricultural and Environmental Sciences
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Lower Truckee River
+#   Location: Nevada
+#   Northernmost_Latitude: 39.7262
+#   Southernmost_Latitude: 39.5255
+#   Easternmost_Longitude: -119.3043
+#   Westernmost_Longitude: -119.6133
+#   Elevation_m: 1250
+#--------------------
+# Data_Collection
+#   Collection_Name: NV527
+#   First_Year: 1953
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Populus fremontii Wats.
+#   Common_Name: Fremont cottonwood
+#   Tree_Species_Code: PPFR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## R22_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R22; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R62_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R62; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R61_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R61; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R21_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R21; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	R22_raw	R162_raw	R161_raw	R12_raw	R18_raw	R19_raw	R62_raw	R61_raw	R171_raw	R172_raw	R131_raw	R132_raw	R201_raw	R202_raw	R1_raw	R14_raw	R7_raw	R15_raw	R10_raw	R21_raw
+1953	NA	13.4	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.39
+1954	NA	15.56	14.93	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.93
+1955	NA	14.92	14.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	12.32
+1956	NA	14.07	12.92	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.51
+1957	5.66	13.58	11.83	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.32
+1958	5.55	17.14	15.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	N

@@ -1,0 +1,127 @@
+# Woodhouse - Turkey Creek Update - PIPO - ITRDB CO675
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27469
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27469.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co675-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co675-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co675.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co675.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Turkey Creek Update - PIPO - ITRDB CO675
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.; Chowanski, K.; Lukas, J.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Missouri River Basin Streamflow project NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Turkey Creek Bluff
+#   Location: Colorado
+#   Northernmost_Latitude: 38.6
+#   Southernmost_Latitude: 38.6
+#   Easternmost_Longitude: -104.87
+#   Westernmost_Longitude: -104.87
+#   Elevation_m: 1938
+#--------------------
+# Data_Collection
+#   Collection_Name: CO675
+#   First_Year: 1634
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## tcu011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcu121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcu121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TCP011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TCP012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TCP021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TCP022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TCP031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TCP032_raw	total 

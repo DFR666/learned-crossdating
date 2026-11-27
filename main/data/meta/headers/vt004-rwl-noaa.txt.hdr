@@ -1,0 +1,127 @@
+# Gavin - Bolton Mountain Middle - ACSH - ITRDB VT004
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8514
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8514.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt004-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; vt004-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt004.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/vt004.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-05-20
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-05-20
+#--------------------
+# Title
+#   Study_Name: Gavin - Bolton Mountain Middle - ACSH - ITRDB VT004
+#--------------------
+# Investigators
+#   Investigators: Gavin, D.G.(https://orcid.org/0000-0001-8743-3949)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Bolton Mountain Middle
+#   Location: Vermont
+#   Northernmost_Latitude: 44.45
+#   Southernmost_Latitude: 44.45
+#   Easternmost_Longitude: -72.85
+#   Westernmost_Longitude: -72.85
+#   Elevation_m: 725
+#--------------------
+# Data_Collection
+#   Collection_Name: VT004
+#   First_Year: 1865
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Acer saccharum Marsh.
+#   Common_Name: sugar maple
+#   Tree_Species_Code: ACSH
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BM-S01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S04C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S04C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S09C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S09C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S13C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S13C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S14C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S14C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S15C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S15C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S23C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S23C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BM-S26C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BM-S26C; units ar

@@ -1,0 +1,111 @@
+# Kichas - Gallatin Crest - PIAL - ITRDB MT180
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44202
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44202.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt180-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt180.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt180.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-02-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-02-11
+#--------------------
+# Title
+#   Study_Name: Kichas - Gallatin Crest - PIAL - ITRDB MT180
+#--------------------
+# Investigators
+#   Investigators: Kichas, Nickolas E.; Shanahan, Erin K.; Hood, Sharon M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Whitebark pine increment cores were collected at five sites (GTL, NHL, PCR, SCR, SHL) along the Gallatin Crest in the Custer-Gallatin National Forest, southwest Montana. Within each site, trees were grouped by mountain pine beetle outbreak impact. The "A" designation (e.g., GLTA) indicates trees located in portions of the site that were not impacted by the outbreak, whereas the "B" designation (e.g., GLTB) indicates trees located in portions of the site that were impacted by the outbreak. In addition, a second letter following the tree number (e.g., GTLA7A and GTLA7B) denotes multiple increment cores taken from the same tree, where "A" and "B" identify separate cores extracted from that individual tree.
+#--------------------
+# Publication
+#   Authors: Kichas, N.E., E.K. Shanahan, and S.M. Hood
+#   Published_Date_or_Year: 2026
+#   Published_Title: Mountain pine beetle (Dendroctonus ponderosae) outbreak triggers growth release in small whitebark pine (Pinus albicaulis)
+#   Journal_Name: Ecosystems
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract: Whitebark pine (Pinus albicaulis, WBP) is an important high-elevation conifer in the Western US that was listed as “threatened” under the Endangered Species Act in 2023. Consequently, land managers are tasked with ensuring the long-term viability of WBP populations through conservation and restoration efforts. The effects of mountain pine beetle (Dendroctonus ponderosae, MPB) outbreaks on WBP dynamics are poorly understood, especially for smaller diameter trees that typically escape attack due to their small size, allowing for persistence in the understory through outbreak events. Here, we assess growth responses for 10-25 cm diameter WBP trees growing in areas within the Greater Yellowstone Ecosystem that experienced significant overstory mortality (impacted by MPB) and locations that experienced little to no mortality (unimpacted by MPB) during a MPB outbreak spanning from the 1970s through the early 1980s (peaking in 1981). In the 31 years following the outbreak, surviving WBP in the impacted units experienced a significant growth release (61% increase in basal area increment; cm2 year-1) compared to WBP in the unimpacted units (8% increase in basal area increment). Additionally, in the post-outbreak period we found strong, positive relationships between WBP growth and minimum temperature in the impacted units only, suggesting that the outbreak may have altered canopy structure in ways that increased growth potential for surviving WBP. Collectively, our findings suggest that the presence of smaller diameter trees in WBP forests can offer resilience to beetle impacts and emphasizes the importance of maintaining multi-aged forest structures to buffer outbreak effects. 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: USDA Forest Service
+#   Grant: Whitebark Pine Restoration Project
+#--------------------
+# Site_Information
+#   Site_Name: Gallatin Crest
+#   Location: Montana
+#   Northernmost_Latitude: 45.34395
+#   Southernmost_Latitude: 45.34395
+#   Easternmost_Longitude: -111.107727777777
+#   Westernmost_Longitude: -111.107727777777
+#   Elevation_m: 2741
+#--------------------
+# Data_Collection
+#   Collection_Name: MT180
+#   First_Year: 1652
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus albicaulis Engelm.
+#   Common_Name: whitebark pine
+#   Tree_Species_Code: PIAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GTLA2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GTLA4A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GTLA4A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if en

@@ -1,0 +1,125 @@
+# DeRose - Hartley Canyon - PSME - ITRDB ID042
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43743
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43743.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id042-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id042.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/id042.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-06
+#--------------------
+# Title
+#   Study_Name: DeRose - Hartley Canyon - PSME - ITRDB ID042
+#--------------------
+# Investigators
+#   Investigators: DeRose, Justin; Allen, Eric; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: DeRose, R. Justin; Ryan Jess; Matthew F Bekker; James A Lutz; Joseph D Birch
+#   Published_Date_or_Year: 2025
+#   Published_Title: Dendrochronology of curl-leaf mountain mahogany (Cercocarpus ledifolius Nutt.)
+#   Journal_Name: Dendrochronologia
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.dendro.2025.126434
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Bureau of Reclamation WaterSmart Grant
+#   Grant: R13AC80039
+#--------------------
+# Site_Information
+#   Site_Name: Hartley Canyon
+#   Location: Idaho
+#   Northernmost_Latitude: 42.41
+#   Southernmost_Latitude: 42.41
+#   Easternmost_Longitude: -112.98
+#   Westernmost_Longitude: -112.98
+#   Elevation_m: 2235
+#--------------------
+# Data_Collection
+#   Collection_Name: ID042
+#   First_Year: 1666
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HCD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HCD15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HCD15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-ser

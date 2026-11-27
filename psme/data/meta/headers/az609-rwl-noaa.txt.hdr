@@ -1,0 +1,116 @@
+# Brice - San Francisco Peaks Update - PSME - ITRDB AZ609
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33796
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33796.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az609-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az609-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az609.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az609.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-23
+#--------------------
+# Title
+#   Study_Name: Brice - San Francisco Peaks Update - PSME - ITRDB AZ609
+#--------------------
+# Investigators
+#   Investigators: Brice, B.L.(https://orcid.org/0000-0003-0023-5988); Sheppard, P.R.; Arizpe, A.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Update to San Francisco Peaks B collection, ITRDB Site Code AZ535.
+#  Cores with IDs SPUxxx are 2016 update, measurement precision .001mm, series end flag -9999.
+#  Cores with IDs PDFxxx are original 1987 collection, measurement precision .001mm, series end flag -9999. NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Becky Brice, Christopher H. Guiterman, Connie Woodhouse, Carlee McClellan, Paul Sheppard
+#   Journal_Name: Climate Services
+#   Published_Title: Comparing tree-ring based reconstructions of snowpack variability at different scales for the Navajo Nation
+#   Published_Date_or_Year: 2021
+#   Volume: 22
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.cliser.2021.100213
+#   Full_Citation: None
+#   Abstract: Snowpack in the western U.S. is on the decline, largely attributed to increasing temperatures in the region. This is a critical issue for many Native American communities who disproportionately rely on local snow-fed water supplies. In light of a combined ongoing drought and limited climate information for the Navajo Nation, Navajo water managers face decision-making challenges complicated by past and future climate uncertainty. Developed in partnership with the Navajo Nation Water Management Branch, this study documents two snowpack reconstruction options to address Navajo concerns about the amount and variability of snowpack in the Chuska Mountains. We used two separate snowpack datasets with tree rings collected in northern Arizona to develop and evaluate reconstructions of Chuska snowpack and their potential relevance and usefulness to Navajo water managers' decision-making. We found that both reconstructions skillfully estimated snowpack, though there were differences that may have meaningful implications for water managers. Major snow droughts occurred roughly once per century over the last 300 years, with droughts in 1728-1744, 1818-1834, 1950-1977, and 1999-2006. Extremely dry individual years in each reconstruction punctuate multi-year drought periods in a way that has not been recognized from instrumental data alone and that can have a large influence on the overall intensity of a given drought. The reconstruction that is most representative of Chuska snowpack has less explanatory power than the regionally representative reconstruction, but the Chuska reconstruction effectively captures snowpack extremes and snow drought timing unique to the Chuska Mountains, and may hold greater relevance to Navajo water management.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: San Francisco Peaks B
+#   Location: Arizona
+#   Northernmost_Latitude: 35.32
+#   Southernmost_Latitude: 35.32
+#   Easternmost_Longitude: -111.72
+#   Westernmost_Longitude: -111.72
+#   Elevation_m: 2682
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ609
+#   First_Year: 1763
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SPU01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPU06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPU07A_raw	total ring width,,,mil

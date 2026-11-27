@@ -1,0 +1,127 @@
+# Stevenson - Eagletown - PITA - ITRDB OK039
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/18204
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-18204.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok039-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok039-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok039.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok039.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-02-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-02-11
+#--------------------
+# Title
+#   Study_Name: Stevenson - Eagletown - PITA - ITRDB OK039
+#--------------------
+# Investigators
+#   Investigators: Stevenson, D.; Hennessey, T.; Lynch, T.B.; Caterina, G.; Mota, R.; Heineman, R.; Holeman, R.; Wilson, D.; Anderson, K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Eagletown
+#   Location: Oklahoma
+#   Northernmost_Latitude: 34.0333
+#   Southernmost_Latitude: 34.0333
+#   Easternmost_Longitude: -94.5667
+#   Westernmost_Longitude: -94.5667
+#   Elevation_m: 121
+#--------------------
+# Data_Collection
+#   Collection_Name: OK039
+#   First_Year: 1977
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus taeda L.
+#   Common_Name: loblolly pine
+#   Tree_Species_Code: PITA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## Unknown_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Unknown; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t702_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t702; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t704_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t704; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t705_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t705; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t706_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t706; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t708_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t708; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B01t709_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B01t709; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t118_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t118; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t128_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t128; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t129_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t129; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t136_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t136; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t150_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t150; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## A02t154_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: A02t154; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t154_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t154; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t158_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t158; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t159_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t159; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t160_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t160; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B02t164_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B02t164; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## A02t173_raw	total ring width,,,millimeter,,t

@@ -1,0 +1,136 @@
+# Black - Marys Peak - PSME - ITRDB OR107
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38210
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38210.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or107-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or107.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or107.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-14
+#--------------------
+# Title
+#   Study_Name: Black - Marys Peak - PSME - ITRDB OR107
+#--------------------
+# Investigators
+#   Investigators: Black, Bryan A.; Tepley, Alan J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: 10.1111/gcb.12756
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: Dziak, Robert P.; Bryan A. Black; Yong Wei; Susan G. Merle
+#   Published_Date_or_Year: 2021
+#   Published_Title: Assessing local impacts of the 1700 CE Cascadia  earthquake and tsunami using tree-ring growth  histories: a case study in South Beach, Oregon, USA
+#   Journal_Name: Nat. Hazards Earth Syst. Sci.
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.5194/nhess-21-1971-2021
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: DEB-0823380 Long Term Environmental Research (LTER) at the Andrews Experimental Forest
+#--------------------
+# Site_Information
+#   Site_Name: Marys Peak
+#   Location: Oregon
+#   Northernmost_Latitude: 44.504
+#   Southernmost_Latitude: 44.504
+#   Easternmost_Longitude: -123.565
+#   Westernmost_Longitude: -123.565
+#   Elevation_m: 900
+#--------------------
+# Data_Collection
+#   Collection_Name: OR107
+#   First_Year: 1569
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MP01A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP01A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP01B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP01B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP02A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP02A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP02B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP02B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP03A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP03A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP04A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP04A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP04B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP04B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP05A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP05A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP05B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP05B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP06A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP06A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP07A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP07A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP07B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP07B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP08A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP08A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP08B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP08B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP09A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP09A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP10A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP10A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP10B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP10B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP11A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP11A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP11B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP11B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP12A11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP12A11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP12B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP12B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MP13B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MP13B11; units are 0.01 mm if end-of-se

@@ -1,0 +1,126 @@
+# Wager - Logan Canyon - PSME - ITRDB UT570
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37966
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37966.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut570-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut570.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut570.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-04-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-04-17
+#--------------------
+# Title
+#   Study_Name: Wager - Logan Canyon - PSME - ITRDB UT570
+#--------------------
+# Investigators
+#   Investigators: Wager, David J.; DeRose, R. Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Wager, David J; F A Baker
+#   Published_Date_or_Year: 2003
+#   Published_Title: Potential effects of ozone, climate, and spruce budworm on Douglas-fir growth in the Wasatch Mountains
+#   Journal_Name: Can. J. For. Res.
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1139/x02-211
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Logan Canyon
+#   Location: Utah
+#   Northernmost_Latitude: 41.765
+#   Southernmost_Latitude: 41.765
+#   Easternmost_Longitude: -111.667
+#   Westernmost_Longitude: -111.667
+#   Elevation_m: 1700
+#--------------------
+# Data_Collection
+#   Collection_Name: UT570
+#   First_Year: 1886
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LGC-01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-01W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-01W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-02E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-02E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-02W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-02W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-03E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-03E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-03W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-03W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-04E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-04E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-04W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-04W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-05E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-05E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-05W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-05W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-06E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-06E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-07W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-07W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-08E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-08E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-08W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-08W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-09E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-09E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-10W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-10W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-11E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-11E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-11W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-11W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-12W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-12W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-13E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LGC-13E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LGC-13W_raw	tota

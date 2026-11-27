@@ -1,0 +1,113 @@
+# Copenheaver - Grayling - PIBN - ITRDB MI032
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33753
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33753.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi032-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi032-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi032.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi032.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-26
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Grayling - PIBN - ITRDB MI032
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593); Abrams, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Carolyn A. Copenheaver, Marc D. Abrams
+#   Journal_Name: Forest Ecology and Management
+#   Published_Title: Dendroecology in young stands: case studies from jack pine in northern lower Michigan
+#   Published_Date_or_Year: 2003
+#   Volume: 182
+#   Pages: 247-257
+#   Issue: 1-3
+#   Report_Number: 
+#   DOI: 10.1016/S0378-1127(03)00049-5
+#   Full_Citation: None
+#   Abstract: Eight jack pine (Pinus banksiana) stands in northern lower Michigan were sampled to evaluate the potential of dendroecological methods for studying stand dynamics with young trees. At each stand, a minimum of 20 dominant and codominant trees were cored, and at two stands additional recruitment data were collected. The cores were all cross-dated and measured. The raw ring widths were used to identify growth suppressions and releases within the individual chronologies. Standardized master chronologies were developed, and the residual master chronology from each stand was correlated with temperature and precipitation to identify significant dendroclimatic relationships that may reduce the ecological signal in the tree-ring record. There were no important dendroclimatic relationships at any of the eight stands; therefore, the tree-ring record was largely a reflection of stand development. At all stands, suppression periods were more common than release events because all of the stands were composed of open-grown jack pine that had initial high rates of growth. The jack pine plantations had synchronous canopy closure (as evidenced by suppression), but the naturally regenerated stands had asynchronous canopy closure. Thus, the master chronologies were useful for identifying common stand-level growth patterns within plantations, but the individual tree chronologies were more useful within the naturally regenerated stands. One of the limitations of calculating suppression events in young trees was that the first and last 10 years of the chronology were excluded because of the equations used to calculate suppression events; therefore, any changes in growth pattern during these periods had to be visually identified. By combining quantitatively determined suppression events with recruitment data and visual interpretation of the chronologies, reconstruction of stand development events, canopy closure, thinning treatments and subsequent canopy re-closure, and changes in species composition associated with stand development were all identified within the tree-ring record. Thus, there is great potential for dendroecological studies in young trees to improve our understanding of the early stages of stand development.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture Forest Service
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Grayling
+#   Location: Michigan
+#   Northernmost_Latitude: 44.65
+#   Southernmost_Latitude: 44.65
+#   Easternmost_Longitude: -84.7
+#   Westernmost_Longitude: -84.7
+#   Elevation_m: 347
+#--------------------
+# Data_Collection
+#   Collection_Name: MI032
+#   First_Year: 1917
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus banksiana Lamb.
+#   Common_Name: jack pine
+#   Tree_Species_Code: PIBN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GR01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GR09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GR09B; units are 0.0

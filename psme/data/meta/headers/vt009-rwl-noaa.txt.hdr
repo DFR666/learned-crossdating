@@ -1,0 +1,173 @@
+# Baisan - Guilford Center Meeting House historical - TSCA - ITRDB VT009
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13991
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13991.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt009-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; vt009-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt009.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/vt009.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-01-05
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-01-05
+#--------------------
+# Title
+#   Study_Name: Baisan - Guilford Center Meeting House historical - TSCA - ITRDB VT009
+#--------------------
+# Investigators
+#   Investigators: Baisan, C.H.(https://orcid.org/0000-0002-7362-1591)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: This collection of Tsuga canadensis raw ring widths was made 
+# # from the Guilford Center Meeting House in VT by C. Baisan. 
+# # Construction was in 1789. It was moved and repaired in 1837 
+# # using local timber (hemlock).
+# # 
+# # While we cannot say much about the original forest from which 
+# # these timbers originated, it is not a stretch to consider 
+# # detrending these raw data with closed-canopy or forest interior 
+# # conditions in mind given eastern hemlock?s basic life-history 
+# # traits and typical growth patterns.
+# # 
+# # For the Pederson et al. (2012) paper, these data were combined 
+# # with the Pack Forest (Tsuga canadensis) data that are accessible 
+# # in the ITRDB.
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Pederson, N., A.R. Bell, E.R. Cook, U. Lall, N. Devineni, R. Seager, K. Eggleston, and K.J. Vranes
+#   Journal_Name: Journal of Climate
+#   Published_Title: Is an Epic Pluvial Masking the Water Insecurity of the Greater New York City Region?
+#   Published_Date_or_Year: 2013
+#   Volume: 26
+#   Pages: 1339-1354
+#   Issue: 4
+#   Report_Number: 
+#   DOI: 10.1175/JCLI-D-11-00723.1
+#   Full_Citation: None
+#   Abstract: Six water emergencies have occurred since 1981 for the New York City region (NYC) despite: 1) its perhumid climate, 2) substantial conservation of water since 1979 and 3) meteorological data showing little severe or extreme drought since 1970. We reconstruct 472 years of moisture availability for the NYC watershed to place these emergencies in long-term hydroclimatic context. Using nested reconstruction techniques, 32 tree-ring chronologies comprised of 12 species account for up to 66.2% of the average May-August Palmer Drought Severity Index. Verification statistics indicate good statistical skill from 1531-2003. The use of multiple tree species, including rarely-used species that can sometimes occur on mesic sites like Liriodendron tulipifera, Betula lenta and Carya spp., seems to aid reconstruction skill. Importantly, the reconstruction captures pluvial events in the instrumental record nearly as well as drought events and is significantly correlated to precipitation over much of the northeastern US. While the mid-1960s drought is a severe drought in the context of the new reconstruction, the region experienced repeated droughts of similar intensity, but greater duration during the 16th and 17th centuries. The full record reveals a trend towards more pluvial conditions since ca 1800 that is accentuated by an unprecedented, 43-year pluvial event that continues through 2011. In the context of the current pluvial, decreasing water usage, but increasing extra-urban pressures, it appears that the water supply system for the greater NYC region could be severely stressed if the current water boom shifts towards hydroclimatic regimes like the 16th and 17th centuries.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Guilford Center Meeting House
+#   Location: Vermont
+#   Northernmost_Latitude: 42.7923
+#   Southernmost_Latitude: 42.7923
+#   Easternmost_Longitude: -72.6244
+#   Westernmost_Longitude: -72.6244
+#   Elevation_m: None
+#--------------------
+# Data_Collection
+#   Collection_Name: VT009
+#   First_Year: 1453
+#   Last_Year: 1834
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GCM11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCM11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCM15a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCM15a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCM15b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCM15b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	GCM11_raw	GCM15a_raw	GCM15b_raw
+1453	NA	0.56	NA
+1454	NA	0.33	0.41
+1455	NA	0.34	0.41
+1456	NA	0.55	0.53
+1457	NA	0.59	0.58
+1458	NA	0.68	0.65
+1459	NA	0.52	0.59
+1460	NA	0.59	0.6
+1461	NA	0.09	0.11
+1462	NA	0.07	0.05
+1463	NA	0.17	0.13
+1464	NA	0.36	0.3
+1465	NA	0.57	0.55
+1466	NA	0.76	1
+1467	NA	0.53	0.57
+1468	NA	0.24	0.18
+1469	NA	0.36	0.39
+1470	NA	0.53	0.65
+1471	NA	0.27	0.36
+1472	NA	0.38	0.41
+1473	NA	0.48	0.57
+1474	NA	0.48	0.66
+1475	NA	0.75	0.83
+1476	NA	0.73	0.85
+1477	NA	0.37	0.39
+1478	NA	0.59	0.56
+1479	NA	0.71	0.79
+1480	NA	0.92	0.81
+1481	NA	0.56	0.59
+1482	NA	0.33	0.62
+1483	NA	0.27	0.39
+1484	NA	0.33	0.71
+1485	NA	0.36	0.89
+1486	NA	0.5	0.73
+1487	NA	0.56	0.73
+1488	NA	0.42	0.41
+1489	NA	0.4	0.42
+1490	NA	0.48	0.48
+1491	NA	0.48	0.36
+1492	NA	0.69	0.57
+1493	NA	0.53	0.35
+1494	NA	0.35	0.25
+1495	NA	0.35	0.31
+1496	NA	0.15	0.16
+1497	NA	0.28	0.45
+1498	NA	0.37	0.44
+1499	NA	0.17	0.27
+1500	NA	0.32	0.38
+1501	NA	0.37	0.49
+1502	NA	

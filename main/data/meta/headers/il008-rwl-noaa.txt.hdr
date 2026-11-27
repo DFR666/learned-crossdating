@@ -1,0 +1,127 @@
+# Duvick - Starved Rock State Park - QUAL - ITRDB IL008
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3183
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3183.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il008-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; il008-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il008.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/il008.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Duvick - Starved Rock State Park - QUAL - ITRDB IL008
+#--------------------
+# Investigators
+#   Investigators: Duvick, D.N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Starved Rock State Park
+#   Location: Illinois
+#   Northernmost_Latitude: 41.3
+#   Southernmost_Latitude: 41.3
+#   Easternmost_Longitude: -89.0
+#   Westernmost_Longitude: -89.0
+#   Elevation_m: 200
+#--------------------
+# Data_Collection
+#   Collection_Name: IL008
+#   First_Year: 1633
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## STR011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR213_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR213; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR233_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR233; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## STR241_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: STR241; units are 0.01 mm if end-of-series marker is 999 and 0

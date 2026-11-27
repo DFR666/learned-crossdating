@@ -1,0 +1,113 @@
+# Reed - Sierra National Forest - CADE - ITRDB CA700
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30874
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30874.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca700-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca700-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca700.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca700.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-07-28
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-07-28
+#--------------------
+# Title
+#   Study_Name: Reed - Sierra National Forest - CADE - ITRDB CA700
+#--------------------
+# Investigators
+#   Investigators: Reed, C.C.; Hood, S.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-09-03.
+#--------------------
+# Publication
+#   Authors: Charlotte C. Reed, Sharon M. Hood
+#   Journal_Name: Science of the Total Environment
+#   Published_Title: Few generalizable patterns of tree-level mortality during extreme drought and concurrent bark beetle outbreaks
+#   Published_Date_or_Year: 2020
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.scitotenv.2020.141306
+#   Full_Citation: None
+#   Abstract: Tree mortality associated with drought and concurrent bark beetle outbreaks is expected to increase with further climate change. When these two types of disturbance occur in concert it complicates our ability to accurately predict future forest mortality. The recent extreme California USA drought and bark beetle outbreaks resulted in extensive tree mortality and provides a unique opportunity to examine questions of why some trees die while others survive these co-occurring disturbances. We use plot-level data combined with a three-proxy tree-level approach using radial growth, carbon isotopes, and resin duct metrics to evaluate 1) whether variability in stand structure, tree growth or size, carbon isotope discrimination, or defenses precede mortality, 2) how relationships between these proxies differ for surviving and now-dead trees, and 3) whether generalizable risk factors for tree mortality exist across pinyon pine (Pinus monophylla), ponderosa pine (P. ponderosa), white fir (Abies concolor), and incense cedar (Calocedrus decurrens) affected by the combination of drought and beetle outbreaks. We find that risk factors associated with mortality differ between species, and that few generalizable patterns exist when bark beetle outbreaks occur in concert with a particularly long, hot drought. We see evidence that both long-term differences in physiology and shorter-term beetle-related selection and variability in defenses influence mortality susceptibility for ponderosa pine, whereas beetle dynamics may play a more prominent role in mortality patterns for white fir and pinyon pine. In contrast, incense cedar mortality appears to be attributable to long-term effects of growth suppression. Risk factors that predispose some trees to drought and beetle-related mortality likely reflect species-specific strategies for dealing with these particular disturbance types. The combined influence of beetles and drought necessitates the consideration of multiple, species-specific risk factors to more accurately model forest mortality in the face of similar extreme events more likely under future climates.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture Forest Service
+#   Grant: Forest Health Protection EM-18-WC-03
+#--------------------
+# Site_Information
+#   Site_Name: Sierra National Forest
+#   Location: California
+#   Northernmost_Latitude: 37.12
+#   Southernmost_Latitude: 37.12
+#   Easternmost_Longitude: -119.151
+#   Westernmost_Longitude: -119.151
+#   Elevation_m: 1534
+#--------------------
+# Data_Collection
+#   Collection_Name: CA700
+#   First_Year: 1811
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Calocedrus decurrens (Torr.) Florin = Libocedrus decurrens Torr.
+#   Common_Name: California incense cedar
+#   Tree_Species_Code: CADE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ID143a_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID143a_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID143b_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID143b_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID147a_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID147a_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID147b_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID147b_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID183b_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID183b_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID193b_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID193b_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID201b_D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID201b_D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID207a_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID207a_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID209a_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID209a_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID283a_L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ID283a_L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ID283b_L_raw	total ring width,,,millimete

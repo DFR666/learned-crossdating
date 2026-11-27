@@ -1,0 +1,132 @@
+# Peterson - Crater Lake East High - TSME - ITRDB OR075
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4115
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4115.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or075-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or075-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or075.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or075.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-08-25
+#--------------------
+# Title
+#   Study_Name: Peterson - Crater Lake East High - TSME - ITRDB OR075
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Crater Lake East High
+#   Location: Oregon
+#   Northernmost_Latitude: 42.83
+#   Southernmost_Latitude: 42.83
+#   Easternmost_Longitude: -122.0
+#   Westernmost_Longitude: -122.0
+#   Elevation_m: 2300
+#--------------------
+# Data_Collection
+#   Collection_Name: OR075
+#   First_Year: 1850
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HHCLE01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHCLE20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHCLE20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HHCLE01B_raw	HHCLE02B_raw	HHCLE03A_raw	HHCLE04B_raw	HHCLE05A_raw	HHCLE06A_raw	HHCLE07B_raw	HHCLE08B_raw	HHCLE09B_raw	HHCLE10B_raw	HHCLE11B_raw	HHCLE12B_raw	HHCLE13B_raw	HHCLE14A_raw	HHCLE15B_raw	HHCLE16B_raw	HHCLE17B_raw	HHCLE18A_raw	HHCLE20A_raw
+1850	0.38	0.64	0.93	3.13	1.06	1.75	0.66	1.39	1.51	NA	1.17	1.87	1.24	1.44	1.15	1.1	0.97	0.6	1.44
+1851	0.76	0.93	1.19	2.71	0.8	2.34	1.14	1.59	1.49	NA	1.52	2.2	1.44	1.68	1.45	1.23	1.28	0.67	1.38
+1852	0.68	1.09	1.11	2.57	0.66	2.35	1.34	1.99	1.5	NA	1.71	2.33	1.68	1.93	1.34	1.05	1.5	0.67	0.99
+1853	0.45	1.14	0.47	1.9	0.71	1.77	1.58	1.55	1.22	NA	1.13	1.41	1.18	1.53	0.98	0.67	0.63	0.3	0.84
+1854	0.57	1.49	1.34	2.81	1.56	2.27	2.82	2.34	2.03	NA	1.77	2.57	1.65	2.07	1.3	1.12	1.64	0.72	1.26
+1855	0.47	1.55	1.39	2.79	1.69	2.31	2.85	1.48	1.88	NA	1.43	2.67	1.99	2.28	1.46	0.87	1.55	0.63	1
+1856	0.36	1	0.93	1.92	1.

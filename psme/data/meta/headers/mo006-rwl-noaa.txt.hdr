@@ -1,0 +1,127 @@
+# Duvick - Lower Rock Creek - PIEC - ITRDB MO006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3170
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3170.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Duvick - Lower Rock Creek - PIEC - ITRDB MO006
+#--------------------
+# Investigators
+#   Investigators: Duvick, D.N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lower Rock Creek
+#   Location: Missouri
+#   Northernmost_Latitude: 37.5
+#   Southernmost_Latitude: 37.5
+#   Easternmost_Longitude: -90.5
+#   Westernmost_Longitude: -90.5
+#   Elevation_m: 300
+#--------------------
+# Data_Collection
+#   Collection_Name: MO006
+#   First_Year: 1766
+#   Last_Year: 1981
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## K3N01Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N01Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N01Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N01Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N02Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N02Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N02Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N02Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N03Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N03Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N03Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N03Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N04Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N04Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N04Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N04Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N05Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N05Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N05Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N05Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N06Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N06Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N06Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N06Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N07Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N07Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N07Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N07Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N08Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N08Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N08Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N08Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N09Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N09Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N09Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N09Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N10Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N10Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N10Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N10Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N11Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N11Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N11Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N11Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N12Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N12Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N12Z_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N12Z; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## K3N13Y_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: K3N13Y; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if 

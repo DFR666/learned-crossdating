@@ -1,0 +1,126 @@
+# Stiefel - Coker Old Growth Tract HBS, Highlands CC, Smith Lane - TSCA - ITRDB NC036
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# Data License: CC0
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/45460
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-45460.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc036-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc036.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nc036.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-09-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-09-21
+#--------------------
+# Title
+#   Study_Name: Stiefel - Coker Old Growth Tract HBS, Highlands CC, Smith Lane - TSCA - ITRDB NC036
+#--------------------
+# Investigators
+#   Investigators: Stiefel, Liam; Holton, Aidan; Allen, Scout; Winiker, Gus
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Data from three sites: Coker Old Growth Tract HBS (35.055894 N, -83.184305 W, 1190 m), Highlands Country Club (35.053603 N, -83.217459 W, 1131 m), Smith Lane Residence (35.071231 N, -83.198765 W, 1128 m)
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Coker Old Growth Tract HBS, Highlands CC, Smith Lane
+#   Location: North Carolina
+#   Northernmost_Latitude: 35.062
+#   Southernmost_Latitude: 35.062
+#   Easternmost_Longitude: -83.198765
+#   Westernmost_Longitude: -83.198765
+#   Elevation_m: 1150
+#--------------------
+# Data_Collection
+#   Collection_Name: NC036
+#   First_Year: 1509
+#   Last_Year: 2025
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BAH001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAH001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BOT023_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BOT023; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BOT033_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BOT033; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK001B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK001B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK008A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK008A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK018_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK018; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK019_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK019; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK020A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK020A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK020B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK020B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK067_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK067; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK389A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK389A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK521_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK521; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK526_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK526; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK528_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK528; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK529A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK529A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COK999_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COK999; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HNC001B_raw	total ring width,,

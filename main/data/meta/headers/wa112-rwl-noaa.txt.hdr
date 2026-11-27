@@ -1,0 +1,134 @@
+# Peterson - Mount Rainier High - ABLA - ITRDB WA112
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4167
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4167.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa112-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa112-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa112.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa112.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-12-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-12-09
+#--------------------
+# Title
+#   Study_Name: Peterson - Mount Rainier High - ABLA - ITRDB WA112
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Rainier High
+#   Location: Washington
+#   Northernmost_Latitude: 46.83
+#   Southernmost_Latitude: 46.83
+#   Easternmost_Longitude: -121.75
+#   Westernmost_Longitude: -121.75
+#   Elevation_m: 1830
+#--------------------
+# Data_Collection
+#   Collection_Name: WA112
+#   First_Year: 1850
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FHMR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FHMR20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FHMR20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	FHMR01B_raw	FHMR02A_raw	FHMR03A_raw	FHMR05A_raw	FHMR06A_raw	FHMR07A_raw	FHMR08B_raw	FHMR09A_raw	FHMR10A_raw	FHMR11A_raw	FHMR12A_raw	FHMR13B_raw	FHMR14B_raw	FHMR15B_raw	FHMR16A_raw	FHMR17B_raw	FHMR18B_raw	FHMR19B_raw	FHMR20B_raw
+1849	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.36	NA	NA	NA	NA	NA	NA
+1850	NA	NA	0.56	1.18	NA	0.62	0.52	0.56	0.98	NA	NA	NA	0.08	NA	NA	1.01	NA	0.72	0.65
+1851	NA	NA	0.63	1.22	NA	0.88	0.67	0.72	0.78	NA	NA	NA	0.2	NA	NA	1.08	NA	0.93	1.02
+1852	NA	NA	0.82	0.9	NA	0.94	0.72	0.62	0.79	NA	NA	NA	0.28	NA	NA	0.84	NA	1.37	1.02
+1853	NA	NA	0.55	0.7	NA	0.81	0.63	0.54	0.79	NA	NA	NA	0.23	NA	NA	0.88	NA	0.87	0.77
+1854	NA	NA	0.54	0.54	NA	0.88	0.77	0.64	0.6	NA	NA	NA	0.25	NA	NA	0.68	NA	0.77	0.77
+1855	NA	NA	0.96	0.69	NA	1.1	0.85	0.97	0.97	NA	NA	NA	0.26	NA	NA	1.11	NA	1.41	0.85
+1856	NA	NA	0.35	0.39	NA	0.58	0.48	0.75	0.91	NA	1.05	NA	0.22	NA	NA	0.91	NA	0.88	0.8
+1857	NA	NA	0.23	0.35	NA	0.48	0.4

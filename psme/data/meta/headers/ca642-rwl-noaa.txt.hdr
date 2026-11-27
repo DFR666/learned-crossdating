@@ -1,0 +1,132 @@
+# King - Climbing Bear Hill - PICO - ITRDB CA642
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3683
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3683.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca642-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca642-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca642.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca642.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-04-04
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-04-04
+#--------------------
+# Title
+#   Study_Name: King - Climbing Bear Hill - PICO - ITRDB CA642
+#--------------------
+# Investigators
+#   Investigators: King, J.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Climbing Bear Hill
+#   Location: California
+#   Northernmost_Latitude: 37.88
+#   Southernmost_Latitude: 37.88
+#   Easternmost_Longitude: -119.37
+#   Westernmost_Longitude: -119.37
+#   Elevation_m: 2626
+#--------------------
+# Data_Collection
+#   Collection_Name: CA642
+#   First_Year: 1700
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus contorta Douglas ex Loudon
+#   Common_Name: lodgepole pine
+#   Tree_Species_Code: PICO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## tcb101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb103_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb103; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb104_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb104; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb105_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb105; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb106_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb106; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb107_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb107; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb109_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb109; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb113_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb113; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb114_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb114; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb117_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb117; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb118_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb118; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb119_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb119; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb120_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb120; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb123_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb123; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## tcb125_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: tcb125; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	tcb101_raw	tcb102_raw	tcb103_raw	tcb104_raw	tcb105_raw	tcb106_raw	tcb107_raw	tcb109_raw	tcb110_raw	tcb111_raw	tcb112_raw	tcb113_raw	tcb114_raw	tcb117_raw	tcb118_raw	tcb119_raw	tcb120_raw	tcb121_raw	tcb122_raw	tcb123_raw	tcb125_raw
+1700	NA	NA	NA	NA	2.261	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.558	NA	NA	NA
+1701	NA	NA	NA	NA	1.695	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.411	NA	NA	NA
+1702	NA	NA	NA	NA	2.712	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.593	NA	NA	NA
+1703	NA	NA	NA	NA	2.134	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.219	NA	NA	NA
+1704	NA	NA	NA	NA	1.936	NA	NA	NA	NA	NA	NA	N

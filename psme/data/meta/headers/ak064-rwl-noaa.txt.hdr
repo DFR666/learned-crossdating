@@ -1,0 +1,127 @@
+# D'Arrigo - Frost Valley - PCGL - ITRDB AK064
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3051
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3051.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak064-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak064-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak064.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak064.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-01-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-01-17
+#--------------------
+# Title
+#   Study_Name: D'Arrigo - Frost Valley - PCGL - ITRDB AK064
+#--------------------
+# Investigators
+#   Investigators: D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Mashig, E.; Frank, D.C.(https://orcid.org/0000-0001-5463-5640); Wilson, R.J.S.(https://orcid.org/0000-0003-4486-8904); Jacoby, G.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Frost Valley
+#   Location: Alaska
+#   Northernmost_Latitude: 65.08
+#   Southernmost_Latitude: 65.08
+#   Easternmost_Longitude: -162.15
+#   Westernmost_Longitude: -162.15
+#   Elevation_m: 229
+#--------------------
+# Data_Collection
+#   Collection_Name: AK064
+#   First_Year: 1611
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FV00a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV00a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV00b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV00b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV05c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV05c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV09a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV09a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV09b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV09b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV11b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV11b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV12a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV12a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV12b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FV12b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FV13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID

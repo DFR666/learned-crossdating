@@ -1,0 +1,130 @@
+# Battles - Blodgett Forest Research Station - CADE - ITRDB CA738
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/39567
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-39567.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca738-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca738.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca738.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-06-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-06-12
+#--------------------
+# Title
+#   Study_Name: Battles - Blodgett Forest Research Station - CADE - ITRDB CA738
+#--------------------
+# Investigators
+#   Investigators: Battles, John; Sanders, John
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: The US Joint Fire Sciences Program originally funded this project and also this Special Feature. Previous support from the California Fourth Climate Change Assessment, the McIntire-Stennis Program, the California Greenhouse Gas Reduction Fund, the UC Office of the President's UC Laboratory Fees Research Program, and Smart Practices and Architecture for Prescribed Fires in California was also important to keeping this long-term project active over the last 20-years.
+#--------------------
+# Publication
+#   Authors: Stephens, Scott L.; Daniel E. Foster; John J. Battles; Alexis A. Bernal; Brandon M. Collins; Rachelle Hedges; Jason J. Moghaddas; Ariel T. Roughton; Robert A. York
+#   Published_Date_or_Year: 2023
+#   Published_Title: Forest restoration and fuels reduction work: Different pathways for achieving success in the Sierra Nevada
+#   Journal_Name: Ecological Applications
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1002/eap.2932
+#   Full_Citation:
+#   Abstract:
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: https://forests.berkeley.edu/sites/forests.berkeley.edu/files/The%20Fire%20and%20Fire%20Surrogate%20Study%20Summary_2.pdf
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: California Department of Forestry and Fire Protection
+#   Grant: 8GG19813
+#--------------------
+# Site_Information
+#   Site_Name: Blodgett Forest Research Station
+#   Location: California
+#   Northernmost_Latitude: 38.5445
+#   Southernmost_Latitude: 38.5445
+#   Easternmost_Longitude: -120.3927
+#   Westernmost_Longitude: -120.3927
+#   Elevation_m: 1400
+#--------------------
+# Data_Collection
+#   Collection_Name: CA738
+#   First_Year: 1864
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Calocedrus decurrens (Torr.) Florin = Libocedrus decurrens Torr.
+#   Common_Name: California incense cedar
+#   Tree_Species_Code: CADE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 180JT22._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 180JT22.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 180JT36._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 180JT36.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 190KR13._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 190KR13.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 190KR46._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 190KR46.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 190KR65._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 190KR65.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 190KR7.C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 190KR7.C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 190KR8.C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 190KR8.C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 240JT4.C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 240JT4.C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 240KR34._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 240KR34.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 240KR41._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 240KR41.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 340KR20._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 340KR20.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 340KR37._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 340KR37.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR20._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR20.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR26._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR26.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR33._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR33.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR34._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR34.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR46._raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR46.; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 350KR5.C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 350KR5.C; units are 0.01 mm if end-of-series marker is 999

@@ -1,0 +1,127 @@
+# Wilmking - Chimney Lake - PCGL - ITRDB AK048
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5255
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5255.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak048-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak048-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak048.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak048.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-12
+#--------------------
+# Title
+#   Study_Name: Wilmking - Chimney Lake - PCGL - ITRDB AK048
+#--------------------
+# Investigators
+#   Investigators: Wilmking, M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Chimney Lake
+#   Location: Alaska
+#   Northernmost_Latitude: 67.12
+#   Southernmost_Latitude: 67.12
+#   Easternmost_Longitude: -150.08
+#   Westernmost_Longitude: -150.08
+#   Elevation_m: 100
+#--------------------
+# Data_Collection
+#   Collection_Name: AK048
+#   First_Year: 1725
+#   Last_Year: 2001
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BRCL39N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL39N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL39S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL39S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL19N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL19N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL19S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL19S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL22W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL22W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL22E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL22E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL40W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL40W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL40E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL40E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL38W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL38W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL38E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL38E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL24W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL24W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL24E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL24E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL26E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL26E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL26W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL26W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL31N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL31N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL31S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL31S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL65N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL65N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL65S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL65S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL33W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL33W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL33E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL33E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL02S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL02S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL02N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL02N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL17S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL17S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL17N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL17N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BRCL03E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BRCL03E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm i

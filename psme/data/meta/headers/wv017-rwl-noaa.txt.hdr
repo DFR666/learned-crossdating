@@ -1,0 +1,136 @@
+# de Graauw - Caraway Barn - QUAL - ITRDB WV017
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28233
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28233.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv017-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv017-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv017.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv017.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - Caraway Barn - QUAL - ITRDB WV017
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (Caraway Barn; CB). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Caraway Barn
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.04
+#   Southernmost_Latitude: 38.04
+#   Easternmost_Longitude: -80.31
+#   Westernmost_Longitude: -80.31
+#   Elevation_m: 743
+#--------------------
+# Data_Collection
+#   Collection_Name: WV017
+#   First_Year: 1682
+#   Last_Year: 1824
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CBS406A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBS406A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN305A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN305A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBW304A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBW304A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN406A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN406A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBE306A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBE306A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN306A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN306A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBS303A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBS303A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBS103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBS103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBE407A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBE407A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBW204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBW204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBE303A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBE303A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBW104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBW104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBN105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBN105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CBE408A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CBE408A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	CBS406A_raw	CBN204A_raw	CBN305A_raw	CBW304A_raw	CBN104A_raw	CBN406A_raw	CBE306A_raw	CBN306A_raw	CBS303A_raw	CBS103A_raw	CBE407A_raw	CBW204A_raw	CBE303A_raw	CBW104A_raw	CBN206A_raw	CBN105A_raw	CBE408A_raw
+1682	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.294	NA	NA
+1683	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.052	NA	NA
+1684	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.759	NA	NA
+1685	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.664	NA	NA
+1686	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.313	NA	NA
+1687	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.574	NA	NA
+1688	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.206	NA	NA
+1689	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.893	1.865	NA
+1690	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.12	0.61	NA
+1691	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.349	1.325	NA
+1692	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.276	1.511	NA
+1693	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.888	NA	NA	NA	0.953	1.518	NA
+1694	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.859	NA	NA

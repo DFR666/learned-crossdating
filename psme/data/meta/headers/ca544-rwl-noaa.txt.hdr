@@ -1,0 +1,140 @@
+# Peterson - San Bernardino Mountains I - PSMA - ITRDB CA544
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4181
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4181.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca544-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca544-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca544.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca544.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Peterson - San Bernardino Mountains I - PSMA - ITRDB CA544
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: San Bernardino Mountains I
+#   Location: California
+#   Northernmost_Latitude: 34.17
+#   Southernmost_Latitude: 34.17
+#   Easternmost_Longitude: -117.12
+#   Westernmost_Longitude: -117.12
+#   Elevation_m: 1400
+#--------------------
+# Data_Collection
+#   Collection_Name: CA544
+#   First_Year: 1707
+#   Last_Year: 1988
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga macrocarpa (Vasey) Mayr
+#   Common_Name: bigcone Douglas-fir
+#   Tree_Species_Code: PSMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BC2201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2202B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2202B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2205B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2205B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2207B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2207B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2209B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2209B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2211B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2211B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2212A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2212A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2213A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2213A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2214A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2214A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2215A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2215A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2216B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2216B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2217A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2217A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BC2201A_raw	BC2202B_raw	BC2203A_raw	BC2204A_raw	BC2205B_raw	BC2206A_raw	BC2207B_raw	BC2208A_raw	BC2209B_raw	BC2210A_raw	BC2211B_raw	BC2212A_raw	BC2213A_raw	BC2214A_raw	BC2215A_raw	BC2216B_raw	BC2217A_raw
+1707	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.35	NA	NA	NA	NA	NA	NA	NA
+1708	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.27	NA	NA	NA	NA	NA	NA	NA
+1709	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.38	NA	NA	NA	NA	NA	NA	NA
+1710	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.38	NA	NA	NA	NA	NA	NA	NA
+1711	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.19	NA	NA	NA	NA	NA	NA	NA
+1712	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.51	NA	NA	NA	NA	NA	NA	NA
+1713	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.53	NA	NA	NA	NA	NA	NA	NA
+1714	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.54	NA	NA	NA	NA	NA	NA	NA
+1715	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.42	NA	NA	NA	NA	NA	NA	NA
+1716	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.34	NA	NA	NA	NA	NA	NA	NA
+1717	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.48	NA	NA	NA	NA	NA	NA	NA
+1718	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.65	NA	NA	NA	NA	NA	NA	NA
+1719	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.04	NA	NA	NA	NA	NA	NA	NA
+1720	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.66	NA	NA	NA	NA	NA	NA	NA
+1721	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.58	NA	NA	NA	NA	NA	NA	NA
+1722	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.35	NA	NA	NA	NA	NA	NA	NA
+1723	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.6

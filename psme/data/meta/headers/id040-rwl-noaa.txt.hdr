@@ -1,0 +1,160 @@
+# King - Moscow Mountain - PCEN - ITRDB ID040
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43338
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43338.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id040-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id040.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/id040.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-09-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-09-19
+#--------------------
+# Title
+#   Study_Name: King - Moscow Mountain - PCEN - ITRDB ID040
+#--------------------
+# Investigators
+#   Investigators: King, Karen; Harley, Grant
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Heeter, Karen J.; Grant L. Harley; Justin T. Maxwell; Rob J. Wilson; John T. Abatzoglou; Shelly A. Rayback; Maegen L. Rochner; Katherine A. Kitchens
+#   Published_Date_or_Year: 2021
+#   Published_Title: Summer temperature variability since 1730 CE across the low-to-mid latitudes of western North America from a tree ring blue intensity network
+#   Journal_Name: Quaternary Science Reviews
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.quascirev.2021.107064
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: King, Karen E., Edward R. Cook, Kevin J. Anchukaitis, Benjamin I. Cook, Jason E. Smerdon, Richard Seager, Grant L. Harley, Benjamin Spei
+#   Published_Date_or_Year: 2024
+#   Published_Title: Increasing prevalence of hot drought across western North America since the 16th century
+#   Journal_Name: Science Advances
+#   Volume: 10
+#   Edition:
+#   Issue: 4
+#   Pages: None
+#   Report_Number: eadj4289
+#   DOI: 10.1126/sciadv.adj4289
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Moscow Mountain
+#   Location: Idaho
+#   Northernmost_Latitude: 46.8
+#   Southernmost_Latitude: 46.8
+#   Easternmost_Longitude: -116.86
+#   Westernmost_Longitude: -116.86
+#   Elevation_m: 2963
+#--------------------
+# Data_Collection
+#   Collection_Name: ID040
+#   First_Year: 1868
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Picea engelmannii Parry ex Engelm.
+#   Common_Name: Engelmann spruce
+#   Tree_Species_Code: PCEN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MCO03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCO08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCO08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MCO03A_raw	MCO03B_raw	MCO04B_raw	MCO05A_raw	MCO05B_raw	MCO06A_raw	MCO06B_raw	MCO07A_raw	MCO07B_raw	MCO08A_raw	MCO08B_raw
+1868	NA	3.796	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1869	NA	2.943	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1870	NA	2.028	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1871	NA	1.722	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1872	NA	1.773	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1873	NA	1.771	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1874	NA	1.869	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1875	NA	1.978	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1876	2.477	2.115	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1877	3.73	2.927	NA	NA	NA	5.287	NA	NA	NA	NA	NA
+1878	3.313	2.452	NA	NA	NA	5.27	NA	NA	NA	NA	NA
+1879	2.812	1.863	NA	NA	2.003	4.612	NA	NA	NA	NA	NA
+1880	3.096	3.296	NA	NA	1.684	4.564	NA	NA	NA	NA	NA
+1881	2.913	3.704	NA	NA	2.405	4.604	NA	NA	NA	NA	NA
+1882	2.904	2.392	NA	NA	1.95	4.619	NA	NA	NA	NA	NA
+1883	1.998	1.954	NA	NA	2.048	4.572	NA	NA	NA	NA	NA
+1884	2.109	2.02	NA	NA	2.288	4.731	NA	NA	NA	NA	NA
+1885	2.561	2.225	NA	NA	2.915	5.398	NA	NA	NA	NA	NA
+1886	2.677	2.21	NA	NA	2.44	4.191	NA	NA	NA	NA	NA
+1887	2.253	2.058	NA	NA	2.487	3.691	NA	NA	NA	NA	NA
+1888	2.83	2.479	NA	NA	2.272	5.865	NA	NA	NA	NA	NA
+1889	1.961	1.796	NA	NA	2.334	4.985	NA	NA	NA	NA	NA
+1890	1.886	2.114	NA	NA	2.359	5.152	NA	NA	NA	NA	NA
+1891	2.335	2.107	NA	NA	2.672	5.897	NA	NA	NA	NA	NA
+1892	2.461	2.217	NA	NA	2.605	4.667	NA	NA	NA	NA	NA
+1893	2.138	1.947	NA	NA	2.552	3.795	NA	NA	NA	NA	NA
+1894	2.402	2.194	NA	NA	2.614	4.063	NA	NA	NA	NA	NA
+1895	2.461	2.332	NA	NA	2.733	3.914	NA	NA	NA	NA	NA
+1896	1.985	1.925	4.052	NA	2.087	3.802	NA	NA	5.034	NA	NA
+1897	2.844	2.749	4.301	NA	3.

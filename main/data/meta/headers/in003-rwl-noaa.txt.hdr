@@ -1,0 +1,118 @@
+# Maxwell - Pioneer Mothers Memorial Forest - JGNI - ITRDB IN003
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30292
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30292.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in003-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in003-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in003.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in003.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-06-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-06-23
+#--------------------
+# Title
+#   Study_Name: Maxwell - Pioneer Mothers Memorial Forest - JGNI - ITRDB IN003
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Juglans nigra case study. NOAA Template Raw Measurements file added 2020-07-07.
+#--------------------
+# Publication
+#   Authors: Justin T. Maxwell
+#   Journal_Name: Tree-Ring Research
+#   Published_Title: The Benefit of Including Rarely-Used Species in Dendroclimatic Reconstructions: A Case Study Using Juglans nigra in South-Central Indiana, USA.
+#   Published_Date_or_Year: 2016
+#   Volume: 72
+#   Pages: 44-52
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.3959/1536-1098-72.01.44
+#   Full_Citation: None
+#   Abstract: The benefit of using multiple species in dendroclimatic reconstructions in the eastern U.S. has been demonstrated. However, the benefit of including rarely-used species in multispecies reconstructions has been little explored. This paper shows the utility of using a rarely-used species in dendrochronology, Juglans nigra, in a multispecies Palmer Drought Severity Index (PDSI) reconstruction at a site in southern Indiana. First, the crossdating J. nigra is established, followed by determining the climate response. The standardized J. nigra chronology is then compared with co-occurring standardized species chronologies (Quercus alba, Quercus rubra, and Liriodendron tulipifera) reported in Maxwell et al. (2015). Using a principal component regression model, the bi-weights of each species were calculated to determine how much J. nigra contributed to the explanatory power of the model. J.nigra had a high interseries correlation (0.604) and mean sensitivity (0.304) and a strong correlation with summer PDSI, which was comparable in strength and more consistent through time than the co-occurring species. The inclusion of J. nigra in the composite reconstruction provided more consistency and better captured the observed PDSI variability. This is compelling evidence for why rarely-used species should be tested for inclusion in multispecies climate reconstructions.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pioneer Mothers Memorial Forest
+#   Location: Indiana
+#   Northernmost_Latitude: 38.536
+#   Southernmost_Latitude: 38.536
+#   Easternmost_Longitude: -86.455
+#   Westernmost_Longitude: -86.455
+#   Elevation_m: 221
+#--------------------
+# Data_Collection
+#   Collection_Name: IN003
+#   First_Year: 1781
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juglans nigra L.
+#   Common_Name: black walnut
+#   Tree_Species_Code: JGNI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WAL02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WAL09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WAL09B_raw	total ring w

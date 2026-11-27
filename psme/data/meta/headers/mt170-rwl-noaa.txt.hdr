@@ -1,0 +1,127 @@
+# Schook - Powder River near Broadus - PPDE - ITRDB MT170
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27570
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27570.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt170-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt170-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt170.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt170.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Schook - Powder River near Broadus - PPDE - ITRDB MT170
+#--------------------
+# Investigators
+#   Investigators: Schook, D.; Elba, B.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Powder River near Broadus
+#   Location: Montana
+#   Northernmost_Latitude: 45.26
+#   Southernmost_Latitude: 45.26
+#   Easternmost_Longitude: -105.61
+#   Westernmost_Longitude: -105.61
+#   Elevation_m: 965
+#--------------------
+# Data_Collection
+#   Collection_Name: MT170
+#   First_Year: 1740
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Populus deltoides Bartr. ex Marsh.
+#   Common_Name: eastern cottonwood
+#   Tree_Species_Code: PPDE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## POW97A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW97A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW97B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW97B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW96A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW96A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW96B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW96B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW51A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW51A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW51B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW51B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW52A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW52A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW52B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW52B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW60A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW60A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW61A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW61A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW61B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW61B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW78A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW78A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW78B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW78B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW8A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW8A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW8B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW120_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW120; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW123_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW123; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW7A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW7A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW7B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW7B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW6A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW6A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POW1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POW1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if en

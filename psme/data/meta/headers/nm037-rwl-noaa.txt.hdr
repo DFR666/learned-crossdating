@@ -1,0 +1,130 @@
+# Dean - Tajique Canyon - PIED - ITRDB NM037
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3109
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3109.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm037-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm037-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm037.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm037.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Dean - Tajique Canyon - PIED - ITRDB NM037
+#--------------------
+# Investigators
+#   Investigators: Dean, J.S.; Robinson, W.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tajique Canyon
+#   Location: New Mexico
+#   Northernmost_Latitude: 34.77
+#   Southernmost_Latitude: 34.77
+#   Easternmost_Longitude: -106.32
+#   Westernmost_Longitude: -106.32
+#   Elevation_m: 2103
+#--------------------
+# Data_Collection
+#   Collection_Name: NM037
+#   First_Year: 1656
+#   Last_Year: 1972
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 333011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 333122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 333122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	333011_raw	333012_raw	333021_raw	333022_raw	333031_raw	333032_raw	33

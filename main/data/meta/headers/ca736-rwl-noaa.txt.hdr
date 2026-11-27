@@ -1,0 +1,130 @@
+# Ho - Tonzi Ranch - PISA - ITRDB CA736
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/39459
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-39459.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca736-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca736.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca736.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-05-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-05-15
+#--------------------
+# Title
+#   Study_Name: Ho - Tonzi Ranch - PISA - ITRDB CA736
+#--------------------
+# Investigators
+#   Investigators: Ho, J.Y.; Johnston, M.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: Harvard College Research Program
+#   Grant: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:  Harvard University Center for the Environment
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tonzi Ranch
+#   Location: California
+#   Northernmost_Latitude: 38.44
+#   Southernmost_Latitude: 38.44
+#   Easternmost_Longitude: -120.97
+#   Westernmost_Longitude: -120.97
+#   Elevation_m: 177
+#--------------------
+# Data_Collection
+#   Collection_Name: CA736
+#   First_Year: 1906
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: 
+#   Common_Name: 
+#   Tree_Species_Code: PISA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TON01AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON01AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON01BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON01BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON02AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON02AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON02BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON02BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON03AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON03AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON03BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON03BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON04AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON04AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON04BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON04BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON05AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON05AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON05BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON05BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON06AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON06AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON06BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON06BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON07AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON07AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON07BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON07BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON08AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON08AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON08BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON08BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON09AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON09AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON09BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON09BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON10AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON10AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON10BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON10BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON11AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON11AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON11BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON11BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON12AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON12AR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON12BR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON12BR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TON13AR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TON13AR; units are 0.01 mm if end-of-serie

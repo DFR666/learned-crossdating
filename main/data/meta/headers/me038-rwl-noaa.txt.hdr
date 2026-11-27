@@ -1,0 +1,126 @@
+# Costanza - Schoodic Pennisula - PCRU - ITRDB ME038
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26410
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26410.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me038-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; me038-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me038.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/me038.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-03-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-03-21
+#--------------------
+# Title
+#   Study_Name: Costanza - Schoodic Pennisula - PCRU - ITRDB ME038
+#--------------------
+# Investigators
+#   Investigators: Costanza, K.K.L.; Toth, N.A.; Speer, J.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collected during the 2015 North American Dendroecological Fieldweek (NADEF) NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Schoodic Pennisula
+#   Location: Maine
+#   Northernmost_Latitude: 44.332812
+#   Southernmost_Latitude: 44.332812
+#   Easternmost_Longitude: -68.060946
+#   Westernmost_Longitude: -68.060946
+#   Elevation_m: 18
+#--------------------
+# Data_Collection
+#   Collection_Name: ME038
+#   First_Year: 1649
+#   Last_Year: 2001
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea rubens Sarg.
+#   Common_Name: red spruce
+#   Tree_Species_Code: PCRU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## AA30-11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AA30-11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AA30-28_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AA30-28; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AA30-37_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AA30-37; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AA30-56_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AA30-56; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB12-23_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB12-23; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB12-29_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB12-29; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-100_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-100; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-103_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-103; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-107_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-107; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-108_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-108; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-114_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-114; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-115_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-115; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-116_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-116; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-118_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-118; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-125_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-125; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-126_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-126; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-127_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-127; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-135_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-135; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-136_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-136; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB5-137_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB5-137; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series 

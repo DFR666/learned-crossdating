@@ -1,0 +1,127 @@
+# Pederson - J.W. Jones Ecological Research Center Dry Site - PIPA - ITRDB GA006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4105
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4105.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ga006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ga006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ga006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ga006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Pederson - J.W. Jones Ecological Research Center Dry Site - PIPA - ITRDB GA006
+#--------------------
+# Investigators
+#   Investigators: Pederson, N.(https://orcid.org/0000-0003-3830-263X); Palik, B.; Mitchell, R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: J.W. Jones Ecological Research Center Dry Site
+#   Location: Georgia
+#   Northernmost_Latitude: 31.22
+#   Southernmost_Latitude: 31.22
+#   Easternmost_Longitude: -84.48
+#   Westernmost_Longitude: -84.48
+#   Elevation_m: 43
+#--------------------
+# Data_Collection
+#   Collection_Name: GA006
+#   First_Year: 1802
+#   Last_Year: 1995
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 11_61_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_61; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_84_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12_84; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_23_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_23; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_42_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_42; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_58_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_58; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12_110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_47_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_47; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13_159_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13_159; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_48_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_48; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_24_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_24; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_106_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12_106; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_57_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_57; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_105_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12_105; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_59_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_59; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_60_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_60; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_100_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12_100; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13_172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13_172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_27_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_27; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_32_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_32; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11_40_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11_40; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13_175_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13_175; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12_125_raw	total

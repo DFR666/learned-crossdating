@@ -1,0 +1,173 @@
+# Stokes - Cloudcroft Low - PIED - ITRDB NM006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5007
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5007.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stokes - Cloudcroft Low - PIED - ITRDB NM006
+#--------------------
+# Investigators
+#   Investigators: Stokes, M.A.; Harlan, T.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Cloudcroft Low
+#   Location: New Mexico
+#   Northernmost_Latitude: 32.95
+#   Southernmost_Latitude: 32.95
+#   Easternmost_Longitude: -105.82
+#   Westernmost_Longitude: -105.82
+#   Elevation_m: 2316
+#--------------------
+# Data_Collection
+#   Collection_Name: NM006
+#   First_Year: 1670
+#   Last_Year: 1965
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 152011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 152052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 152052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	152011_raw	152012_raw	152021_raw	152022_raw	152031_raw	152032_raw	152041_raw	152042_raw	152051_raw	152052_raw
+1670	NA	NA	NA	NA	NA	NA	NA	0.48	NA	NA
+1671	NA	NA	NA	NA	NA	NA	NA	0.83	NA	NA
+1672	NA	NA	NA	NA	NA	NA	NA	0.86	NA	NA
+1673	NA	NA	NA	NA	NA	NA	0.93	0.75	NA	NA
+1674	NA	NA	NA	NA	NA	NA	1.22	1.03	NA	NA
+1675	NA	NA	NA	NA	NA	NA	0.78	0.83	NA	NA
+1676	NA	NA	NA	NA	NA	NA	0.52	0.39	NA	NA
+1677	NA	NA	NA	NA	NA	NA	1.23	0.71	NA	NA
+1678	NA	NA	NA	NA	NA	NA	0.94	0.75	NA	NA
+1679	NA	NA	NA	NA	NA	NA	1	0.91	NA	NA
+1680	NA	NA	NA	NA	NA	NA	1.36	1.12	NA	NA
+1681	NA	NA	NA	NA	NA	NA	1.18	0.97	NA	NA
+1682	NA	NA	NA	NA	NA	NA	1.05	1.09	NA	NA
+1683	NA	NA	NA	NA	NA	NA	0.78	0.87	NA	NA
+1684	NA	NA	NA	NA	NA	NA	0.26	0.44	NA	NA
+1685	NA	NA	NA	NA	NA	NA	0.27	0.23	NA	NA
+1686	NA	NA	NA	NA	NA	NA	0.83	0.66	NA	NA
+1687	NA	NA	NA	NA	NA	NA	1.09	0.71	NA	NA
+1688	NA	NA	NA	NA	NA	NA	1.57	1.19	NA	NA
+1689	NA	NA	NA	NA	NA	NA	1.56	1.39	NA	NA
+1690	NA	NA	NA	NA	NA	NA	1.53	1.26	NA	NA
+1691	NA	NA	NA	NA	NA	NA	1.19	1.06	NA	NA
+1692	NA	NA	NA	NA	NA	NA	1.28	1.24	NA	NA
+1693	NA	NA	NA	NA	NA	NA	1.01	1.02	NA	NA
+1694	NA	NA	NA	NA	NA	NA	0.94	1.28	NA	NA
+1695	NA	NA	NA	NA	NA	NA	0.81	1.23	NA	NA
+1696	NA	NA	NA	NA	NA	NA	0.32	0.56	NA	NA
+1697	NA	NA	NA	NA	NA	NA	1.07	1.31	NA	NA
+1698	NA	NA	NA	NA	NA	NA	0.84	0.96	NA	NA
+1699	NA	NA	NA	NA	NA	NA	1.39	2.06	NA	NA
+1700	NA	NA	NA	NA	NA	NA	1.42	1.99	1.94	2.52
+1701	NA	NA	NA	NA	NA	NA	1.31	1.97	1.93	2.89
+1702	NA	NA	NA	NA	NA	NA	0.85	1.1	1.02	1.25
+1703	NA	NA	NA	NA	NA	NA	1.55	1.95	1.86	1.35
+1704	NA	NA	NA	NA	NA	NA	1.24	1.09	1.42	1.4
+1705	NA	NA	NA	NA	NA	NA	0.78	0.83	1.04	1.01
+1706	NA	NA	NA	NA	NA	NA	1.15	1.41	1.38	1.56
+1707	NA	NA	NA	NA	NA	NA	0.9	0.94	1.21	1.56
+1708	NA	NA	NA	NA	NA	NA	1.05	1.45	1.42	2.12
+1709	NA	NA	NA	NA	NA	NA	0.78	1.1	0.99	1.49
+1710	NA	NA	NA	NA	NA	NA	1.83	1.44	1.5	2.51
+1711	NA	NA	NA	NA	NA	NA	1.78	1.04	1.71	1.93
+1712	NA	NA	NA	NA	NA	NA	2.4	1.43	2.24	1.89
+1713	NA	NA	NA	NA	NA	NA	1.73	0.85	1.4	1.44
+1714	NA	NA	NA	NA	NA	NA	1.71	0.93	1.27	1.13
+1715	NA	NA	NA	NA	NA	NA	1	0.81	1.01	1.08
+1716	NA	NA	NA	NA	NA	NA	0.57	0.62	0.4	0.67
+1717	NA	NA	NA	NA	NA	NA	1.15	1.31	0.98	1.47
+1718	NA	NA	NA	NA	NA	NA	1.23	1.19	1.33	1.55
+1719	NA	NA	NA	NA	NA	NA	0.96	1.27	1.35	1.1
+1720	NA	NA	NA	NA	NA	NA	1.21	1.84	2.28	2.09
+1721	NA	NA	NA	NA	NA	NA	1.14	1.62	1.97	1.99
+1722	NA	NA	NA	NA	NA	NA	1.12	1.12	1.48	1.55
+1723	NA	NA	NA	NA	NA	NA	0.79	1.3	0.99	1.13
+1724	NA	NA	NA	NA	NA	NA	0.76	1.2	0.84	1.19
+1725	NA	NA	NA	NA	NA	NA	1.17	1.44	1.34	1.14
+1726	NA	NA	NA	NA	NA	NA	1.15	1.51	1.21	1.

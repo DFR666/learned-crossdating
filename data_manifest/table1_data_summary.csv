@@ -1,0 +1,52 @@
+﻿树种,项目,数值
+Quercus alba (QUAL),下载并选入的站点数,328
+Quercus alba (QUAL),质量控制前：站点数 / 序列数,148 / 5031
+Quercus alba (QUAL),最终：站点数 / 序列数,148 / 4944
+Quercus alba (QUAL),最终：年轮数,850046
+Quercus alba (QUAL),最终：零宽度年轮（缺轮）占比 %,0.0
+Quercus alba (QUAL),最终：数据年份范围,1552–2022
+Quercus alba (QUAL),评估期,1601–2009
+Quercus alba (QUAL),网格数 / 每折站点数（最少–最多）,44 / 29–30
+Quercus alba (QUAL),test 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,1794 / 0.0 / 0.89
+Quercus alba (QUAL),val 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,943 / 0.0 / 0.95
+Quercus alba (QUAL),test 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,1695 / 0.0 / 1.06
+Quercus alba (QUAL),val 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,893 / 0.0 / 2.02
+Quercus alba (QUAL),test 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,1552 / 0.0 / 1.22
+Quercus alba (QUAL),val 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,820 / 0.0 / 0.73
+Quercus alba (QUAL),训练查询 L=30：每折条数（最少–最多）/ 含缺轮 %,2867–3013 / 0.0
+Quercus alba (QUAL),训练查询 L=50：每折条数（最少–最多）/ 含缺轮 %,2707–2862 / 0.0
+Quercus alba (QUAL),训练查询 L=80：每折条数（最少–最多）/ 含缺轮 %,2457–2638 / 0.0
+Pinus ponderosa (PIPO),下载并选入的站点数,381
+Pinus ponderosa (PIPO),质量控制前：站点数 / 序列数,181 / 6433
+Pinus ponderosa (PIPO),最终：站点数 / 序列数,179 / 6190
+Pinus ponderosa (PIPO),最终：年轮数,1320501
+Pinus ponderosa (PIPO),最终：零宽度年轮（缺轮）占比 %,1.75
+Pinus ponderosa (PIPO),最终：数据年份范围,542–2022
+Pinus ponderosa (PIPO),评估期,1601–2009
+Pinus ponderosa (PIPO),网格数 / 每折站点数（最少–最多）,21 / 34–37
+Pinus ponderosa (PIPO),test 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,1900 / 26.5 / 1.05
+Pinus ponderosa (PIPO),val 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,950 / 24.5 / 1.37
+Pinus ponderosa (PIPO),test 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,1800 / 38.4 / 0.50
+Pinus ponderosa (PIPO),val 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,900 / 38.6 / 0.44
+Pinus ponderosa (PIPO),test 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,1650 / 49.4 / 1.03
+Pinus ponderosa (PIPO),val 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,825 / 51.4 / 0.61
+Pinus ponderosa (PIPO),训练查询 L=30：每折条数（最少–最多）/ 含缺轮 %,3040–3040 / 26.8
+Pinus ponderosa (PIPO),训练查询 L=50：每折条数（最少–最多）/ 含缺轮 %,2880–2880 / 37.7
+Pinus ponderosa (PIPO),训练查询 L=80：每折条数（最少–最多）/ 含缺轮 %,2640–2640 / 50.1
+Pseudotsuga menziesii (PSME),下载并选入的站点数,188
+Pseudotsuga menziesii (PSME),质量控制前：站点数 / 序列数,188 / 8712
+Pseudotsuga menziesii (PSME),最终：站点数 / 序列数,187 / 8591
+Pseudotsuga menziesii (PSME),最终：年轮数,2360587
+Pseudotsuga menziesii (PSME),最终：零宽度年轮（缺轮）占比 %,0.79
+Pseudotsuga menziesii (PSME),最终：数据年份范围,-322–2019
+Pseudotsuga menziesii (PSME),评估期,1601–2009
+Pseudotsuga menziesii (PSME),网格数 / 每折站点数（最少–最多）,25 / 37–38
+Pseudotsuga menziesii (PSME),test 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,1900 / 11.5 / 0.37
+Pseudotsuga menziesii (PSME),val 查询 L=30：条数 / 含缺轮 % / 标注不一致 %,950 / 11.7 / 0.63
+Pseudotsuga menziesii (PSME),test 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,1800 / 18.3 / 0.39
+Pseudotsuga menziesii (PSME),val 查询 L=50：条数 / 含缺轮 % / 标注不一致 %,900 / 17.9 / 0.44
+Pseudotsuga menziesii (PSME),test 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,1650 / 24.7 / 0.61
+Pseudotsuga menziesii (PSME),val 查询 L=80：条数 / 含缺轮 % / 标注不一致 %,825 / 23.9 / 0.36
+Pseudotsuga menziesii (PSME),训练查询 L=30：每折条数（最少–最多）/ 含缺轮 %,3040–3040 / 12.1
+Pseudotsuga menziesii (PSME),训练查询 L=50：每折条数（最少–最多）/ 含缺轮 %,2880–2880 / 18.4
+Pseudotsuga menziesii (PSME),训练查询 L=80：每折条数（最少–最多）/ 含缺轮 %,2640–2640 / 25.8

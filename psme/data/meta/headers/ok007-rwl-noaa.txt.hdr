@@ -1,0 +1,124 @@
+# Stahle - Keystone Lake - QUST - ITRDB OK007
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4874
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4874.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok007-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok007-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok007.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok007.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Keystone Lake - QUST - ITRDB OK007
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 High outliers divided by 10- KEY27A, KEY81A, KEY81B, KEY81C, KEY82A, KEY82B, KEY83A, KEY83B, KEY84A, KEY84B, KEY85A, KEY85B, KEY86A, KEY86B, KEY87A, KEY87B, KEY88B, KEY89A, KEY89B, KEY90A, KEY90B, KEY91A, KEY91B, KEY92A, KEY93A, KEY93B, KEY94A, KEY94B, KEY95A, KEY95B, KEY96A, KEY96B, KEY97B, KEY98A, KEY98B, KEY99A, KEY99B. High outliers divided by 10- KEY88A, KEY92B. Entire file multiplied by 10 (mean DBH was too small,  2.6 cm) NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Keystone Lake
+#   Location: Oklahoma
+#   Northernmost_Latitude: 36.2
+#   Southernmost_Latitude: 36.2
+#   Easternmost_Longitude: -96.22
+#   Westernmost_Longitude: -96.22
+#   Elevation_m: 275
+#--------------------
+# Data_Collection
+#   Collection_Name: OK007
+#   First_Year: 1611
+#   Last_Year: 1982
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## KEY01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY08C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY08C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY13C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY13C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY13D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY13D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KEY13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KEY15A_raw	total ring width,,,millimeter,,tree r

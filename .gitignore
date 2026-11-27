@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+logs/
+*/data/tidy/
+*/data/results/
+*.zip
+*.docx

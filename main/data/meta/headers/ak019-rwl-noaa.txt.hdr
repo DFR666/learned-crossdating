@@ -1,0 +1,137 @@
+# Wiles - Mountain Lake Alaska - PCSI - ITRDB AK019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5245
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5245.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak019-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak019-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-07-20
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-07-20
+#--------------------
+# Title
+#   Study_Name: Wiles - Mountain Lake Alaska - PCSI - ITRDB AK019
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Calkin, P.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mountain Lake Alaska
+#   Location: Alaska
+#   Northernmost_Latitude: 59.645
+#   Southernmost_Latitude: 59.645
+#   Easternmost_Longitude: -139.311
+#   Westernmost_Longitude: -139.311
+#   Elevation_m: 350
+#--------------------
+# Data_Collection
+#   Collection_Name: AK019
+#   First_Year: 1821
+#   Last_Year: 1993
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea sitchensis (Bong.) Carrière
+#   Common_Name: Sitka spruce
+#   Tree_Species_Code: PCSI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ML01NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML01NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML02SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML02SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML03NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML03NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML04SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML04SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML05NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML05NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML20NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML20NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML21SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML21SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML22SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML22SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML23SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML23SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML24NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML24NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML25SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML25SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML26NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML26NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML26NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML26NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML27NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML27NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML28NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML28NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML29SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML29SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML30NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML30NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML30SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML30SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ML01NW_raw	ML02SE_raw	ML03NW_raw	ML04SW_raw	ML05NW_raw	ML20NE_raw	ML21SE_raw	ML22SE_raw	ML23SE_raw	ML24NW_raw	ML25SE_raw	ML26NE_raw	ML26NW_raw	ML27NE_raw	ML28NE_raw	ML29SE_raw	ML30NW_raw	ML30SW_raw
+1821	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.485	NA	NA	NA
+1822	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.349	NA	NA	NA
+1823	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.16	NA	NA	NA
+1824	NA	NA	NA	NA	1.442	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.465	NA	NA	NA
+1825	NA	NA	NA	NA	1.535	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.575	NA	NA	NA
+1826	NA	NA	NA	NA	1.101	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.868	NA	NA	NA
+1827	NA	NA	NA	NA	1.001	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.733	NA	NA	NA
+1828	NA	NA	NA	NA	1.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.706	NA	NA	NA
+1829	NA	NA	NA	NA	1.286	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.861	NA	NA	NA
+1830	NA	NA	NA	NA	1.123	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.961	NA	NA	NA
+1831	NA	NA	NA	NA	0.967	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.225	NA	NA	NA
+1832	NA	NA	NA	NA	1.55	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.747	NA	NA	NA
+1833	NA	NA	NA	NA	1.38	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.77

@@ -1,0 +1,127 @@
+# Berg - Syline Trail - Upper Fuller Lake - TSME - ITRDB AK191
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36943
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36943.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak191-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak191-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak191.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak191.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-10-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-10-12
+#--------------------
+# Title
+#   Study_Name: Berg - Syline Trail - Upper Fuller Lake - TSME - ITRDB AK191
+#--------------------
+# Investigators
+#   Investigators: Berg, E.; Fastie, C.L.; DeVolder, A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Syline Trail - Upper Fuller Lake
+#   Location: Alaska
+#   Northernmost_Latitude: 60.524
+#   Southernmost_Latitude: 60.524
+#   Easternmost_Longitude: -150.181
+#   Westernmost_Longitude: -150.181
+#   Elevation_m: 700
+#--------------------
+# Data_Collection
+#   Collection_Name: AK191
+#   First_Year: 1525
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## YHU83F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU83F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHT16N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHT16N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHT05F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHT05F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU66N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU66N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU50N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU50N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU65N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU65N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU62F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU62F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU56N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU56N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU59N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU59N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHT18N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHT18N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU74N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU74N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHT00N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHT00N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHT10F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHT10F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU57N2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU57N2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU74N2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU74N2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU57N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU57N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YHU58F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YHU58F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6AD8189B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6AD8189B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6AD8189C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6AD8189C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13EB8189_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13EB8189; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12EB8189_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12EB8189; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 22AD818B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 22AD818B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 22AD818A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 22AD818A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 20AD818A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 20AD818A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2AD8189A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2AD8189A; units are 0.01 mm if end-of-series marke

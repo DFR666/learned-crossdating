@@ -1,0 +1,136 @@
+# Stahle - Lynn Hollow - QUPR - ITRDB TN021
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4890
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4890.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn021-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tn021-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn021.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tn021.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Lynn Hollow - QUPR - ITRDB TN021
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lynn Hollow
+#   Location: Tennessee
+#   Northernmost_Latitude: 35.62
+#   Southernmost_Latitude: 35.62
+#   Easternmost_Longitude: -85.43
+#   Westernmost_Longitude: -85.43
+#   Elevation_m: 700
+#--------------------
+# Data_Collection
+#   Collection_Name: TN021
+#   First_Year: 1750
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus prinus L.
+#   Common_Name: chestnut oak
+#   Tree_Species_Code: QUPR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LYN02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYN18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYN18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	LYN02A_raw	LYN02B_raw	LYN03A_raw	LYN04A_raw	LYN04B_raw	LYN05A_raw	LYN05B_raw	LYN06A_raw	LYN07A_raw	LYN07B_raw	LYN08A_raw	LYN08B_raw	LYN09A_raw	LYN10A_raw	LYN10B_raw	LYN12A_raw	LYN15A_raw	LYN18A_raw	LYN18B_raw
+1750	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.667	NA	NA	NA	NA	NA	NA	NA	NA
+1751	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.121	2.062	NA	NA	NA	NA	NA	NA	NA
+1752	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.382	1.184	NA	NA	NA	NA	NA	NA	NA
+1753	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.213	1.49	NA	NA	NA	NA	NA	NA	NA
+1754	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.74	0.922	NA	NA	NA	NA	NA	NA	NA
+1755	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.891	1.305	NA	NA	NA	NA	NA	NA	NA
+1756	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.626	1.249	NA	NA	NA	NA	NA	NA	NA
+1757	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.116	1.673	NA	NA	NA	NA	NA	NA	NA
+1758	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.032	1.633	NA	NA	NA	NA	NA	NA	NA
+1759	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.558	1.361	NA	NA	NA	NA	NA	NA	NA
+1760	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.484	0.

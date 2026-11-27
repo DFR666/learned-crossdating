@@ -1,0 +1,127 @@
+# Woodhouse - Gould Reservoir - PIED - ITRDB CO605
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5303
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5303.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co605-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co605-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co605.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co605.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-06-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-06-27
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Gould Reservoir - PIED - ITRDB CO605
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Lukas, J.J.; Bolton, G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Gould Reservoir
+#   Location: Colorado
+#   Northernmost_Latitude: 38.6
+#   Southernmost_Latitude: 38.6
+#   Easternmost_Longitude: -107.58
+#   Westernmost_Longitude: -107.58
+#   Elevation_m: 2271
+#--------------------
+# Data_Collection
+#   Collection_Name: CO605
+#   First_Year: 1385
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## gou011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou053_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou053; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou182_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## gou271_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: gou271

@@ -1,0 +1,127 @@
+# Woodhouse - Tres Piedras - PIPO - ITRDB NM582
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/10440
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-10440.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm582-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm582-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm582.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm582.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-04-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-04-21
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Tres Piedras - PIPO - ITRDB NM582
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.; Chowanski, K.; Lukas, J.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tres Piedras
+#   Location: New Mexico
+#   Northernmost_Latitude: 36.6167
+#   Southernmost_Latitude: 36.6167
+#   Easternmost_Longitude: -105.9833
+#   Westernmost_Longitude: -105.9833
+#   Elevation_m: 2500
+#--------------------
+# Data_Collection
+#   Collection_Name: NM582
+#   First_Year: 1575
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## trp211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trpo11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trpo11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp251_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp251; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp252_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp252; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp281_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp281; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp282_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp282; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp271_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp271; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp272_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp272; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: trp051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## trp052_raw	t

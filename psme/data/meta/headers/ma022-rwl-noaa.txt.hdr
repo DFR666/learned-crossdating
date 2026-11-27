@@ -1,0 +1,127 @@
+# van de Gevel - Harvard Forest Petersham - PIST - ITRDB MA022
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27502
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27502.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma022-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ma022-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma022.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ma022.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-08-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-08-27
+#--------------------
+# Title
+#   Study_Name: van de Gevel - Harvard Forest Petersham - PIST - ITRDB MA022
+#--------------------
+# Investigators
+#   Investigators: van de Gevel, S.L.; Gentry, C.M.; Bhandari, S.; Speer, J.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Harvard Forest Petersham
+#   Location: Massachusetts
+#   Northernmost_Latitude: 42.3
+#   Southernmost_Latitude: 42.3
+#   Easternmost_Longitude: -72.1
+#   Westernmost_Longitude: -72.1
+#   Elevation_m: None
+#--------------------
+# Data_Collection
+#   Collection_Name: MA022
+#   First_Year: 1897
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus strobus L.
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HF007A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF007A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf007b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf007b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf008a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf008a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF008b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF008b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF011A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF011A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF011B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF011B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf017a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf017a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF017b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF017b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF023B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF023B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf024b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf024b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF500b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF500b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf501a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf501a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF502b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF502b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf502c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf502c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf503a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf503a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf504a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf504a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf505a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf505a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf505b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf505b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf506a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf506a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf507a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf507a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF508A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF508A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## hf508B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: hf508B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HF510_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HF

@@ -1,0 +1,382 @@
+﻿file,site,site_name,location,lat,lon,elev_m,first_year,last_year,species_code,species_name,genus,parameter,region
+az026-rwl-noaa.txt,az026,Mayer,Arizona,34.38,-112.35,1951.0,1620.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az029-rwl-noaa.txt,az029,Mount Trumbull,Arizona,36.42,-113.17,1981.0,1620.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az030-rwl-noaa.txt,az030,June Tank,Arizona,36.53,-112.92,1707.0,1700.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az032-rwl-noaa.txt,az032,Mount Trumbull Site A June Tank Tuweep,Arizona,36.0,-113.0,1798.0,1620.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az036-rwl-noaa.txt,az036,Granite Mountain (Northwest of Prescott),Arizona,34.65,-112.53,2134.0,1605.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az041-rwl-noaa.txt,az041,Turkey Creek,Arizona,33.38,-109.78,1859.0,1700.0,1966.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az042-rwl-noaa.txt,az042,Cinega,Arizona,33.3,-109.73,1890.0,1661.0,1966.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az043-rwl-noaa.txt,az043,Rose Peak,Arizona,33.38,-109.37,2316.0,1660.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az044-rwl-noaa.txt,az044,Nutrioso,Arizona,34.03,-109.12,2385.0,1587.0,1965.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az045-rwl-noaa.txt,az045,Defiance East (Fort Defiance),Arizona,35.83,-109.12,2316.0,1554.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az047-rwl-noaa.txt,az047,Red Butte,Arizona,35.75,-112.03,2012.0,1415.0,1966.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az049-rwl-noaa.txt,az049,Walnut Canyon National Monument,Arizona,35.18,-111.52,2073.0,1447.0,1966.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az066-rwl-noaa.txt,az066,Hard Rock,Arizona,36.2,-110.28,1920.0,1380.0,1967.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az069-rwl-noaa.txt,az069,Klagetoh,Arizona,35.0,-109.0,2194.0,1600.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az071-rwl-noaa.txt,az071,Chevelon,Arizona,35.0,-111.0,2012.0,1691.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az072-rwl-noaa.txt,az072,Nazlini Canyon,Arizona,35.0,-109.0,2377.0,1600.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az077-rwl-noaa.txt,az077,Grasshopper,Arizona,34.07,-110.62,1798.0,1642.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az078-rwl-noaa.txt,az078,Oak Creek (Apache Reservior),Arizona,34.05,-110.67,1700.0,1695.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az079-rwl-noaa.txt,az079,Salt River Draw,Arizona,34.05,-110.65,1817.0,1677.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az081-rwl-noaa.txt,az081,Spider Rock,Arizona,36.08,-109.37,2100.0,1601.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az084-rwl-noaa.txt,az084,Dinnebito Wash,Arizona,36.17,-110.5,1920.0,1470.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az086-rwl-noaa.txt,az086,Shonto Plateau,Arizona,36.83,-110.73,2134.0,1365.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az087-rwl-noaa.txt,az087,Robinson Mountain,Arizona,35.38,-111.53,2225.0,1611.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az088-rwl-noaa.txt,az088,Medicine Valley,Arizona,35.4,-111.57,2195.0,1679.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az089-rwl-noaa.txt,az089,Show Low Gravel Pits,Arizona,34.25,-109.82,2073.0,1596.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az090-rwl-noaa.txt,az090,Cross Canyon Arizona,Arizona,35.67,-109.33,2195.0,1611.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az091-rwl-noaa.txt,az091,S P Mountain,Arizona,35.57,-111.65,2134.0,1689.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az098-rwl-noaa.txt,az098,Slate Mountain,Arizona,35.5,-111.83,2194.0,1648.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az099-rwl-noaa.txt,az099,Hay Hollow Valley,Arizona,34.5,-109.95,1780.0,1687.0,1973.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az100-rwl-noaa.txt,az100,White Horse Hills,Arizona,35.43,-111.68,2225.0,1659.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az101-rwl-noaa.txt,az101,Jack's Canyon,Arizona,34.75,-111.1,1951.0,1534.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az102-rwl-noaa.txt,az102,Tsegi Point Road,Arizona,36.68,-110.53,2196.0,1490.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az104-rwl-noaa.txt,az104,Little Wolf Pass,Arizona,36.75,-113.73,1800.0,1594.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az106-rwl-noaa.txt,az106,Red Butte II,Arizona,35.82,-112.07,1940.0,1448.0,1975.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az127-rwl-noaa.txt,az127,Jacob Lake,Arizona,36.73,-112.23,2310.0,1581.0,1976.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az129-rwl-noaa.txt,az129,Kaibab Plateau,Arizona,36.63,-112.1,2100.0,1482.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az135-rwl-noaa.txt,az135,Hualapai Mountains,Arizona,35.08,-113.9,2316.0,1569.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az139-rwl-noaa.txt,az139,Defiance Plateau,Arizona,35.7,-109.37,2134.0,1620.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az143-rwl-noaa.txt,az143,Hualapai Laguna Tank,Arizona,35.95,-113.08,2085.0,1643.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az144-rwl-noaa.txt,az144,Paria Plateau,Arizona,36.83,-112.05,1860.0,1481.0,1975.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az509-rwl-noaa.txt,az509,Beaver Creek Watershed,Arizona,34.88,-111.57,2050.0,1728.0,1985.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az510-rwl-noaa.txt,az510,San Francisco Peaks A,Arizona,35.5,-111.67,3535.0,548.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+az513-rwl-noaa.txt,az513,Beaver Creek,Arizona,33.7,-109.23,2392.0,1570.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az516-rwl-noaa.txt,az516,Devil's Bathtub,Arizona,32.2,-110.55,2286.0,1720.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az517-rwl-noaa.txt,az517,Dry Creek Arizona,Arizona,34.88,-111.82,1377.0,1630.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az518-rwl-noaa.txt,az518,Eagle Creek,Arizona,33.47,-109.48,1694.0,1640.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az520-rwl-noaa.txt,az520,Green Mountain,Arizona,32.38,-110.68,2194.0,1460.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az521-rwl-noaa.txt,az521,Gus Pearson,Arizona,35.27,-111.75,2255.0,1550.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az522-rwl-noaa.txt,az522,Girl's Ranch,Arizona,34.38,-110.42,1969.0,1660.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az523-rwl-noaa.txt,az523,Grasshopper Recollection,Arizona,34.07,-110.62,1798.0,1700.0,1985.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az524-rwl-noaa.txt,az524,Helen's Dome,Arizona,32.22,-110.55,2535.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az525-rwl-noaa.txt,az525,Helen's Dome,Arizona,32.22,-110.55,2535.0,1720.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az526-rwl-noaa.txt,az526,Mount Hopkin's,Arizona,31.7,-110.87,2133.0,1720.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az527-rwl-noaa.txt,az527,Muletank,Arizona,34.32,-110.77,2362.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az528-rwl-noaa.txt,az528,Noon Creek,Arizona,32.65,-109.82,2346.0,1770.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az530-rwl-noaa.txt,az530,North Slope,Arizona,32.22,-110.55,2441.0,1720.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az532-rwl-noaa.txt,az532,North Slope,Arizona,32.22,-110.55,2441.0,1700.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az533-rwl-noaa.txt,az533,Ord Mountain,Arizona,33.9,-111.4,2133.0,1570.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az538-rwl-noaa.txt,az538,Rocky Gulch,Arizona,34.72,-111.5,1965.0,1670.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az539-rwl-noaa.txt,az539,Robinson Mountain Recollection,Arizona,35.38,-111.53,2225.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az540-rwl-noaa.txt,az540,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1640.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az541-rwl-noaa.txt,az541,Rose Peak Recollection,Arizona,33.42,-109.37,2316.0,1660.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az542-rwl-noaa.txt,az542,Sit. Gravel Pit,Arizona,34.25,-109.93,2072.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az543-rwl-noaa.txt,az543,Slate Mountain Recollection,Arizona,35.5,-111.83,2194.0,1600.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az545-rwl-noaa.txt,az545,Tucson Side,Arizona,32.2,-110.55,2362.0,1660.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az546-rwl-noaa.txt,az546,Tucson Side,Arizona,32.2,-110.55,2362.0,1670.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az547-rwl-noaa.txt,az547,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1420.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az550-rwl-noaa.txt,az550,Fort Grant Overlook Pinaleno Mountains,Arizona,32.7,-109.92,2896.0,1249.0,1991.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az560-rwl-noaa.txt,az560,"Basin Area, North Rim, Grand Canyon NP",Arizona,36.13,-111.88,2800.0,1800.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az561-rwl-noaa.txt,az561,"Upper Walhalla Plateau, North Rim, Grand Canyon NP",Arizona,36.12,-111.87,2700.0,1800.0,1996.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az562-rwl-noaa.txt,az562,"Lower Walhalla Plateau, North Rim, Grand Canyon NP",Arizona,36.1,-111.87,2200.0,1757.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az563-rwl-noaa.txt,az563,Paria Plateau 2,Arizona,36.85,-112.02,1800.0,1535.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az564-rwl-noaa.txt,az564,Sunset Crater Visitor Center,Arizona,35.23,-111.57,2000.0,1931.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az565-rwl-noaa.txt,az565,Antelope Wash,Arizona,35.064,-113.876,1893.0,1598.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az567-rwl-noaa.txt,az567,Bear Canyon,Arizona,32.377,-110.685,1877.0,1837.0,2009.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az569-rwl-noaa.txt,az569,Black River Arizona,Arizona,33.8,-109.32,2438.0,1656.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az570-rwl-noaa.txt,az570,Canyon de Chelly,Arizona,36.1,-109.38,1828.0,1.0,1990.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az572-rwl-noaa.txt,az572,Flagstaff,Arizona,35.4,-111.583,,570.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az575-rwl-noaa.txt,az575,Fort Valley,Arizona,35.27,-111.75,2260.0,1815.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az578-rwl-noaa.txt,az578,Hopi Mesa,Arizona,36.1833,-110.5,,500.0,1983.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az585-rwl-noaa.txt,az585,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1576.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az592-rwl-noaa.txt,az592,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1528.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az594-rwl-noaa.txt,az594,Fort Grant Overlook Pinaleno Mountains,Arizona,32.7,-109.92,2896.0,1249.0,2001.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az595-rwl-noaa.txt,az595,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1833.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az596-rwl-noaa.txt,az596,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1862.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az597-rwl-noaa.txt,az597,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1864.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az598-rwl-noaa.txt,az598,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1814.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az599-rwl-noaa.txt,az599,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1862.0,2009.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az600-rwl-noaa.txt,az600,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1833.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az601-rwl-noaa.txt,az601,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1884.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az602-rwl-noaa.txt,az602,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1907.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az603-rwl-noaa.txt,az603,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1870.0,2012.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az604-rwl-noaa.txt,az604,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1859.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az605-rwl-noaa.txt,az605,Dry Creek Arizona,Arizona,34.88,-111.82,1377.0,1626.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az606-rwl-noaa.txt,az606,Robinson Mountain Recollection,Arizona,35.38,-111.53,2225.0,1621.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az607-rwl-noaa.txt,az607,Sunset Crater Visitor Center,Arizona,35.23,-111.57,2000.0,1837.0,2015.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az608-rwl-noaa.txt,az608,Slate Mountain Recollection,Arizona,35.5,-111.83,2194.0,1590.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az613-rwl-noaa.txt,az613,Southwest Ecological Memory Project Site P1,Arizona,36.5,-112.7,1680.0,1930.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az614-rwl-noaa.txt,az614,Southwest Ecological Memory Project Site P2,Arizona,35.9,-111.8,1937.0,1891.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az615-rwl-noaa.txt,az615,Southwest Ecological Memory Project Site P3,Arizona,35.1,-112.2,1896.0,1922.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az616-rwl-noaa.txt,az616,Southwest Ecological Memory Project Site P4,Arizona,34.6,-110.8,2001.0,1881.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az617-rwl-noaa.txt,az617,GPNA (G.A. Pearson Natural Area) - AZ617,Arizona,35.268981,-111.743513,2213.0,1767.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az618-rwl-noaa.txt,az618,Crazy Jug,Arizona,36.462,-112.406,2125.0,1646.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az619-rwl-noaa.txt,az619,Dog Canyon,Arizona,36.437,-112.092,2675.0,1663.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az620-rwl-noaa.txt,az620,Dry Park,Arizona,36.439,-112.226,2650.0,1666.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az621-rwl-noaa.txt,az621,Fracas Canyon,Arizona,36.684,-112.285,2300.0,1601.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az622-rwl-noaa.txt,az622,Orderville Canyon,Arizona,36.768,-112.182,2300.0,1650.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az623-rwl-noaa.txt,az623,Telephone Hill,Arizona,36.603,-112.156,2500.0,1695.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az626-rwl-noaa.txt,az626,Coulter Park,Arizona,35.054572,-111.604947,2190.0,1894.0,2022.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az628-rwl-noaa.txt,az628,Beaver Creek,Arizona,34.741633,-111.5042,2055.0,1845.0,2022.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co030-rwl-noaa.txt,co030,Kassler,Colorado,39.45,-105.13,1828.0,1690.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co037-rwl-noaa.txt,co037,Waterdale,Colorado,40.42,-105.2,1707.0,1680.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co040-rwl-noaa.txt,co040,Horsetooth Reservoir C,Colorado,40.53,-105.15,1737.0,1650.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co043-rwl-noaa.txt,co043,Owl Canyon,Colorado,40.8,-105.18,1859.0,1560.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co049-rwl-noaa.txt,co049,Escalante Forks,Colorado,38.67,-108.33,1859.0,1640.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co063-rwl-noaa.txt,co063,Eagle East (Job 105 Reworked),Colorado,39.67,-106.72,2164.0,1314.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co067-rwl-noaa.txt,co067,Dolores,Colorado,37.58,-108.55,2195.0,1270.0,1978.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co071-rwl-noaa.txt,co071,Almagre Mountain A,Colorado,38.77,-104.97,3535.0,560.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co072-rwl-noaa.txt,co072,Mount Evans,Colorado,39.63,-105.58,3535.0,977.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co511-rwl-noaa.txt,co511,Island Lake,Colorado,40.03,-105.58,3200.0,1169.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co522-rwl-noaa.txt,co522,Mount Goliath,Colorado,39.63,-105.58,3535.0,525.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co523-rwl-noaa.txt,co523,Windy Ridge,Colorado,39.32,-106.08,3570.0,1050.0,1985.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co524-rwl-noaa.txt,co524,Almagre Mountain B,Colorado,38.77,-104.98,3536.0,560.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co525-rwl-noaa.txt,co525,Hermit Lake,Colorado,38.1,-105.63,3660.0,1048.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co526-rwl-noaa.txt,co526,Devil's Gulch,Colorado,40.42,-105.47,2400.0,1650.0,1980.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co527-rwl-noaa.txt,co527,Big Elk Meadows,Colorado,40.22,-105.42,2438.0,1800.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co528-rwl-noaa.txt,co528,Indian Creek,Colorado,39.37,-105.13,2400.0,1859.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co529-rwl-noaa.txt,co529,Ophir Creek,Colorado,38.07,-105.13,2438.0,1726.0,1984.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co530-rwl-noaa.txt,co530,Oak Creek,Colorado,38.3,-105.28,2408.0,1861.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co531-rwl-noaa.txt,co531,Ormes Peak,Colorado,38.95,-104.95,2895.0,1714.0,1984.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co532-rwl-noaa.txt,co532,Deer Mountain,Colorado,40.37,-105.58,2605.0,1640.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co534-rwl-noaa.txt,co534,Eldorado Canyon,Colorado,39.93,-105.27,1889.0,1680.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co535-rwl-noaa.txt,co535,Frosty Park,Colorado,38.77,-104.97,3218.0,1320.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co536-rwl-noaa.txt,co536,Hidden Valley,Colorado,40.4,-105.63,2828.0,1860.0,1987.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co538-rwl-noaa.txt,co538,Horsetooth Reservior A,Colorado,40.53,-105.13,1706.0,1670.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co539-rwl-noaa.txt,co539,Jefferson County Colorado,Colorado,39.68,-105.2,1965.0,1550.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co541-rwl-noaa.txt,co541,Kassler Recollect,Colorado,39.45,-105.13,1828.0,1710.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co542-rwl-noaa.txt,co542,Lykins Gulch,Colorado,40.17,-105.28,1798.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co544-rwl-noaa.txt,co544,Monarch Lake,Colorado,40.1,-105.73,2621.0,1430.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co545-rwl-noaa.txt,co545,Niwot Ridge B,Colorado,40.05,-105.55,3400.0,1330.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co546-rwl-noaa.txt,co546,Onahu Creek,Colorado,40.33,-105.83,2804.0,1770.0,1987.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co547-rwl-noaa.txt,co547,Rainbow Curve,Colorado,40.4,-105.67,3352.0,1070.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co548-rwl-noaa.txt,co548,Turkey Creek Bluff,Colorado,38.6,-104.87,1938.0,1650.0,1988.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co550-rwl-noaa.txt,co550,Van Bibber Creek,Colorado,40.37,-105.25,1920.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co551-rwl-noaa.txt,co551,Alto Picnic Ground,Colorado,40.05,-105.43,2560.0,1750.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co555-rwl-noaa.txt,co555,Great Sand Dunes Lower,Colorado,37.78,-105.5,2530.0,1260.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co556-rwl-noaa.txt,co556,Great Sand Dunes High,Colorado,37.72,-105.47,2865.0,1035.0,1995.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co557-rwl-noaa.txt,co557,Pool Table Pines,Colorado,37.78,-106.82,2877.0,1651.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co558-rwl-noaa.txt,co558,Roadsite,Colorado,38.1,-106.37,2621.0,1603.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co559-rwl-noaa.txt,co559,Terrace Lake Pines,Colorado,37.38,-106.28,2658.0,1599.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co560-rwl-noaa.txt,co560,Wilson Ranch,Colorado,37.63,-106.68,2560.0,1673.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co561-rwl-noaa.txt,co561,Hogback Rampart Hills,Colorado,37.38,-108.12,3230.0,1484.0,1994.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co562-rwl-noaa.txt,co562,Blanca Peak,Colorado,37.55,-105.42,3720.0,1180.0,1994.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co563-rwl-noaa.txt,co563,Dark Mountain,Colorado,40.42,-105.57,2816.0,1698.0,2001.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co564-rwl-noaa.txt,co564,Black Forest East,Colorado,39.5,-104.22,1800.0,1709.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co565-rwl-noaa.txt,co565,Ridge Road,Colorado,39.38,-104.2,1850.0,1779.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co567-rwl-noaa.txt,co567,Round Prarie,Colorado,37.5,-103.53,1600.0,1743.0,1997.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co568-rwl-noaa.txt,co568,Kim,Colorado,37.23,-103.25,1650.0,1628.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co569-rwl-noaa.txt,co569,Mesa de Maya,Colorado,37.1,-103.62,2060.0,1464.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co570-rwl-noaa.txt,co570,Sheep Pen Canyon,Colorado,37.07,-103.27,1580.0,1460.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co571-rwl-noaa.txt,co571,Sheep Pen Canyon,Colorado,37.07,-103.27,1580.0,1837.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co579-rwl-noaa.txt,co579,Pumphouse,Colorado,39.95,-106.52,2195.0,1320.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co582-rwl-noaa.txt,co582,Escalante Forks Update,Colorado,38.67,-108.35,1737.0,1569.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co583-rwl-noaa.txt,co583,Trail Gulch,Colorado,39.72,-106.98,2210.0,1402.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co584-rwl-noaa.txt,co584,Red Canyon,Colorado,39.7,-106.73,2164.0,1336.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co588-rwl-noaa.txt,co588,Platt Bradbury,Colorado,37.47,-106.3,2835.0,1632.0,2004.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co590-rwl-noaa.txt,co590,Bennett Creek,Colorado,40.67,-105.52,2301.0,1394.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co591-rwl-noaa.txt,co591,Boulder Ridge Road,Colorado,40.98,-105.67,2650.0,1423.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co594-rwl-noaa.txt,co594,Cochetopa Dome,Colorado,38.25,-106.67,2835.0,1437.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co595-rwl-noaa.txt,co595,Collins Gulch,Colorado,39.83,-108.2,2050.0,1168.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co596-rwl-noaa.txt,co596,Crags Hotel,Colorado,39.93,-105.3,2002.0,1545.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co598-rwl-noaa.txt,co598,Deer Mountain Recollection,Colorado,40.37,-105.58,2605.0,1547.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co600-rwl-noaa.txt,co600,Dry Park,Colorado,38.25,-108.33,1996.0,1536.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co601-rwl-noaa.txt,co601,Eagle Rock,Colorado,39.38,-105.17,2103.0,1401.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co602-rwl-noaa.txt,co602,Elevenmile Reservoir,Colorado,38.87,-105.43,2743.0,1507.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co605-rwl-noaa.txt,co605,Gould Reservoir,Colorado,38.6,-107.58,2271.0,1385.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co607-rwl-noaa.txt,co607,Jamestown,Colorado,40.13,-105.42,2469.0,1364.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co608-rwl-noaa.txt,co608,Jefferson County Colorado Recollection,Colorado,39.68,-105.2,1965.0,1487.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co610-rwl-noaa.txt,co610,McPhee,Colorado,37.58,-108.58,2195.0,1270.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co611-rwl-noaa.txt,co611,Meyer Ranch,Colorado,39.55,-105.27,2530.0,1553.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co612-rwl-noaa.txt,co612,Montrose,Colorado,38.38,-108.02,2286.0,1440.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co614-rwl-noaa.txt,co614,Owl Canyon Recollection,Colorado,40.8,-105.18,1859.0,1508.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co615-rwl-noaa.txt,co615,Piceance,Colorado,40.05,-108.3,1900.0,1124.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co616-rwl-noaa.txt,co616,Plug Hat Butte,Colorado,40.78,-108.97,2133.0,1270.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co618-rwl-noaa.txt,co618,Princeton,Colorado,38.8,-106.23,2956.0,1462.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co621-rwl-noaa.txt,co621,Rifle,Colorado,39.67,-107.88,2073.0,1335.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co622-rwl-noaa.txt,co622,Rustic,Colorado,40.72,-105.58,2499.0,1436.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co623-rwl-noaa.txt,co623,Sapinero Mesa,Colorado,38.32,-107.2,2700.0,1511.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co625-rwl-noaa.txt,co625,South Fork,Colorado,37.67,-106.65,2591.0,1566.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co626-rwl-noaa.txt,co626,Slickrock,Colorado,38.02,-108.92,2000.0,1490.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co627-rwl-noaa.txt,co627,Soap Creek,Colorado,38.53,-107.32,2417.0,1541.0,1999.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co629-rwl-noaa.txt,co629,Unaweep Canyon,Colorado,38.83,-108.57,2225.0,1296.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co631-rwl-noaa.txt,co631,Wild Rose,Colorado,39.02,-108.23,2636.0,1146.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co634-rwl-noaa.txt,co634,Cameron Pass,Colorado,40.55,-105.83,3100.0,1747.0,2003.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co636-rwl-noaa.txt,co636,Natural Arch,Colorado,37.8167,-106.3833,2667.0,1508.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co637-rwl-noaa.txt,co637,Chokecherry Canyon,Colorado,37.55,-105.5667,2575.0,1450.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co638-rwl-noaa.txt,co638,Grand View Ridge,Colorado,37.2167,-107.85,2012.0,1566.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co639-rwl-noaa.txt,co639,Happy Meadows,Colorado,39.0167,-105.3667,2440.0,1620.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co640-rwl-noaa.txt,co640,Temple Canyon,Colorado,38.4,-105.3,1900.0,1577.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co641-rwl-noaa.txt,co641,Van Bibber Update,Colorado,39.8,-105.25,1920.0,1566.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co648-rwl-noaa.txt,co648,Pumphouse,Colorado,39.95,-106.52,2195.0,1175.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co649-rwl-noaa.txt,co649,Trail Gulch,Colorado,39.72,-106.98,2210.0,996.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co650-rwl-noaa.txt,co650,Wild Rose,Colorado,39.02,-108.23,2636.0,1000.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co653-rwl-noaa.txt,co653,South Fork,Colorado,37.67,-106.65,2591.0,1566.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co654-rwl-noaa.txt,co654,Vera Platt Bradbury,Colorado,37.47,-106.3,2835.0,1661.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co656-rwl-noaa.txt,co656,Summitville,Colorado,37.437236,-106.631074,3560.0,-268.0,2009.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co657-rwl-noaa.txt,co657,Amoco,Colorado,37.216667,-104.783333,2386.0,1679.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co659-rwl-noaa.txt,co659,Bald Mountain,Colorado,40.05,-105.35,2180.0,1683.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co660-rwl-noaa.txt,co660,Chokecherry Canyon,Colorado,37.55,-105.5667,2575.0,1450.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co661-rwl-noaa.txt,co661,Disappointment Valley,Colorado,37.9,-108.616667,1920.0,1604.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co663-rwl-noaa.txt,co663,Gotera Rincon,Colorado,37.116667,-103.083333,1920.0,1360.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co664-rwl-noaa.txt,co664,Gould Reservoir,Colorado,38.6,-107.58,2271.0,1383.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co666-rwl-noaa.txt,co666,Johnny Park,Colorado,40.25,-105.433333,2377.0,1615.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co669-rwl-noaa.txt,co669,Monarch Pass,Colorado,38.45,-106.38333,3650.0,1627.0,1999.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co670-rwl-noaa.txt,co670,North Crestone Creek,Colorado,38.0167,-105.7,2650.0,1587.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co672-rwl-noaa.txt,co672,Mount Princeton,Colorado,38.7333,-106.2167,3700.0,-357.0,1992.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co673-rwl-noaa.txt,co673,Piceance,Colorado,40.05,-108.3,1900.0,947.0,2004.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co674-rwl-noaa.txt,co674,Rifle,Colorado,39.67,-107.88,2073.0,1291.0,2004.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co675-rwl-noaa.txt,co675,Turkey Creek Bluff,Colorado,38.6,-104.87,1938.0,1634.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co676-rwl-noaa.txt,co676,Unaweep Canyon,Colorado,38.83,-108.57,2225.0,882.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co677-rwl-noaa.txt,co677,Wild Rose,Colorado,39.02,-108.23,2636.0,1000.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co686-rwl-noaa.txt,co686,Southwest Ecological Memory Project Site J1-P5,Colorado,38.2,-108.4,1962.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co692-rwl-noaa.txt,co692,Dry Park,Colorado,38.26,-108.33,2011.0,1536.0,2018.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co693-rwl-noaa.txt,co693,Rifle,Colorado,39.663476,-107.894664,2014.0,1291.0,2018.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co694-rwl-noaa.txt,co694,Deer Ridge,Colorado,40.37,-105.57,2580.0,1715.0,1996.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co695-rwl-noaa.txt,co695,Deer Ridge Recollection,Colorado,40.37,-105.57,2580.0,1690.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co696-rwl-noaa.txt,co696,Eldorado Canyon Recollection Update,Colorado,39.93,-105.27,1889.0,1892.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co697-rwl-noaa.txt,co697,Jefferson County Open Space,Colorado,39.68,-105.2,1965.0,1890.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co698-rwl-noaa.txt,co698,Van Bibber Creek Recollection,Colorado,40.37,-105.25,1920.0,1890.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co699-rwl-noaa.txt,co699,Plug Hat Butte,Colorado,40.78,-108.967,2133.0,1443.0,2020.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co700-rwl-noaa.txt,co700,Antora Peak East,Colorado,38.0,-106.0,3600.0,-881.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+co701-rwl-noaa.txt,co701,Antora Peak South,Colorado,38.0,-106.0,4000.0,-1072.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+co702-rwl-noaa.txt,co702,Mosquito Lake,Colorado,38.0,-106.0,3700.0,-568.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+ne003-rwl-noaa.txt,ne003,Pumkin Creek,Nebraska,41.65,-103.72,1463.0,1640.0,1979.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ne007-rwl-noaa.txt,ne007,Canyon Road,Nebraska,41.52,-103.93,1530.0,1489.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm001-rwl-noaa.txt,nm001,Cloudcroft,New Mexico,32.93,-105.75,2438.0,1515.0,1960.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm006-rwl-noaa.txt,nm006,Cloudcroft Low,New Mexico,32.95,-105.82,2316.0,1670.0,1965.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm007-rwl-noaa.txt,nm007,Luna,New Mexico,33.85,-109.02,2332.0,1693.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm014-rwl-noaa.txt,nm014,Jicarita Peak,New Mexico,36.05,-105.53,3719.0,1436.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+nm015-rwl-noaa.txt,nm015,Red Dome,New Mexico,36.55,-105.38,3688.0,1535.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+nm021-rwl-noaa.txt,nm021,Ditch Canyon,New Mexico,37.0,-107.82,2073.0,1555.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm023-rwl-noaa.txt,nm023,Ditch Canyon,New Mexico,37.0,-107.82,2073.0,1575.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm027-rwl-noaa.txt,nm027,Canyon Lobo,New Mexico,35.23,-107.68,2438.0,1691.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm028-rwl-noaa.txt,nm028,Mount Taylor,New Mexico,35.23,-107.68,2347.0,1611.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm029-rwl-noaa.txt,nm029,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1595.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm030-rwl-noaa.txt,nm030,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1411.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm031-rwl-noaa.txt,nm031,Fort Wingate,New Mexico,35.43,-108.53,2268.0,1478.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm032-rwl-noaa.txt,nm032,El Morro,New Mexico,35.03,-108.35,2225.0,1638.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm033-rwl-noaa.txt,nm033,El Morro,New Mexico,35.03,-108.35,2225.0,1536.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm034-rwl-noaa.txt,nm034,Cebolleta,New Mexico,34.92,-107.83,2134.0,1662.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm035-rwl-noaa.txt,nm035,Agua Fria Creek,New Mexico,34.22,-108.63,2195.0,1490.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm036-rwl-noaa.txt,nm036,Tajique Canyon,New Mexico,34.77,-106.32,2103.0,1691.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm037-rwl-noaa.txt,nm037,Tajique Canyon,New Mexico,34.77,-106.32,2103.0,1656.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm038-rwl-noaa.txt,nm038,Glorietta Mesa,New Mexico,35.45,-105.73,2164.0,1556.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm040-rwl-noaa.txt,nm040,Ruidosa Ridge,New Mexico,35.53,-105.57,2286.0,1579.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm043-rwl-noaa.txt,nm043,Paliza,New Mexico,35.7,-106.63,2027.0,1658.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm044-rwl-noaa.txt,nm044,Los Alamos New Mexico,New Mexico,35.87,-106.3,2164.0,1513.0,1969.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm047-rwl-noaa.txt,nm047,Kenton,New Mexico,36.82,-103.02,1433.0,1640.0,1974.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm048-rwl-noaa.txt,nm048,Bear Trap Canyon,New Mexico,33.78,-107.62,2256.0,1666.0,1974.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm050-rwl-noaa.txt,nm050,Tijeras Canyon,New Mexico,35.08,-106.38,1958.0,1641.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm051-rwl-noaa.txt,nm051,Ned Tanks,New Mexico,35.58,-107.25,2393.0,1687.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm052-rwl-noaa.txt,nm052,Ned Tanks,New Mexico,35.58,-107.25,2393.0,1638.0,1976.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm053-rwl-noaa.txt,nm053,Burning Bridge Wash,New Mexico,35.9,-107.63,2195.0,1629.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm055-rwl-noaa.txt,nm055,Pueblito Canyon,New Mexico,36.68,-107.32,2103.0,1594.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm061-rwl-noaa.txt,nm061,McKenna Park,New Mexico,33.25,-108.5,2500.0,1690.0,1979.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm111-rwl-noaa.txt,nm111,Gallinas Mountains,New Mexico,34.23,-105.78,2170.0,1660.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm118-rwl-noaa.txt,nm118,Clines Corner,New Mexico,35.08,-105.65,2225.0,1564.0,1982.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm119-rwl-noaa.txt,nm119,Mimbres Junction,New Mexico,32.93,-108.02,1925.0,1655.0,1982.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm500-rwl-noaa.txt,nm500,El Valle,New Mexico,36.12,-105.73,2316.0,1708.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm501-rwl-noaa.txt,nm501,Rito de los Frijoles,New Mexico,35.78,-106.28,1890.0,1727.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm512-rwl-noaa.txt,nm512,Ditch Canyon B,New Mexico,36.98,-107.07,2073.0,1660.0,1978.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm529-rwl-noaa.txt,nm529,Crystal,New Mexico,35.97,-108.8,2755.0,1652.0,1978.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm545-rwl-noaa.txt,nm545,Pueblita Canyon,New Mexico,36.68,-107.32,2073.0,1760.0,1978.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm546-rwl-noaa.txt,nm546,Oscura Peak White Sands Missile Range,New Mexico,33.55,-106.67,2688.0,1644.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm547-rwl-noaa.txt,nm547,Salinas Peak San Andres Mountains,New Mexico,33.25,-106.75,2438.0,1687.0,1990.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm548-rwl-noaa.txt,nm548,Cabresto Canyon,New Mexico,36.73,-105.47,2835.0,1592.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm549-rwl-noaa.txt,nm549,Cabresto Canyon,New Mexico,36.73,-105.47,2835.0,1639.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm550-rwl-noaa.txt,nm550,Fenton Lake,New Mexico,35.88,-106.67,2560.0,1532.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm551-rwl-noaa.txt,nm551,Garcia Park,New Mexico,36.33,-105.37,2743.0,1700.0,1981.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm552-rwl-noaa.txt,nm552,Osha Mountain,New Mexico,36.3,-105.42,2896.0,1581.0,1981.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm553-rwl-noaa.txt,nm553,Spring Canyon New Mexico,New Mexico,32.72,-106.37,0.0,1751.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm554-rwl-noaa.txt,nm554,Mouth of La Junta,New Mexico,36.12,-105.52,2713.0,1690.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm555-rwl-noaa.txt,nm555,Abouselman Spring,New Mexico,35.8,-106.62,2438.0,1604.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm556-rwl-noaa.txt,nm556,Cat Mesa,New Mexico,35.78,-106.62,2515.0,1572.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm557-rwl-noaa.txt,nm557,Rio Pueblo,New Mexico,36.15,-105.6,2469.0,1555.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm558-rwl-noaa.txt,nm558,Baca,New Mexico,35.82,-106.57,2515.0,1653.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm559-rwl-noaa.txt,nm559,Elephant Rock,New Mexico,36.7,-105.43,2743.0,1391.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm560-rwl-noaa.txt,nm560,Italian Canyon,New Mexico,36.73,-105.47,2894.0,837.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+nm561-rwl-noaa.txt,nm561,Elk Canyon,New Mexico,33.05,-106.53,2499.0,1799.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm562-rwl-noaa.txt,nm562,Hoosier Canyon,New Mexico,32.7,-106.35,0.0,1659.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm563-rwl-noaa.txt,nm563,Burned Mountain,New Mexico,36.67,-106.2,2755.0,1786.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm564-rwl-noaa.txt,nm564,Agua Fria,New Mexico,34.22,-108.62,2225.0,1410.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm566-rwl-noaa.txt,nm566,Black Mountain NM,New Mexico,33.38,-108.23,2651.0,1590.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm567-rwl-noaa.txt,nm567,Gila Cliff Dwellings,New Mexico,33.22,-108.27,1767.0,1530.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm568-rwl-noaa.txt,nm568,Mimbres Junction Recollection,New Mexico,32.95,-108.02,1950.0,1670.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm573-rwl-noaa.txt,nm573,West Side Road Sacramento Mountains,New Mexico,32.8,-105.9,2250.0,1610.0,1994.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm574-rwl-noaa.txt,nm574,Cornay Ranch,New Mexico,36.8,-103.98,2020.0,1613.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm575-rwl-noaa.txt,nm575,Capulin Volcano,New Mexico,36.77,-103.95,2380.0,1712.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm576-rwl-noaa.txt,nm576,Capulin Volcano,New Mexico,36.77,-103.95,2380.0,1626.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm577-rwl-noaa.txt,nm577,Mill Canyon,New Mexico,36.07,-104.35,1710.0,1595.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm578-rwl-noaa.txt,nm578,Capulin Volcano National Monument,New Mexico,36.78,-103.93,2320.0,1635.0,1992.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm581-rwl-noaa.txt,nm581,Las Tablas,New Mexico,36.5333,-106.0167,2300.0,1520.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm582-rwl-noaa.txt,nm582,Tres Piedras,New Mexico,36.6167,-105.9833,2500.0,1575.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm585-rwl-noaa.txt,nm585,Bear Canyon Middle,New Mexico,35.9166,-106.6667,2597.0,1568.0,2007.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+nm588-rwl-noaa.txt,nm588,"Canyon del Potrero, Mesa Alta",New Mexico,36.282,-106.645,2525.0,620.0,2011.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm589-rwl-noaa.txt,nm589,"Narbona Pass, Chuska Mountains",New Mexico,36.094,-108.866,2650.0,842.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm591-rwl-noaa.txt,nm591,Black Mountain 2,New Mexico,33.355,-108.259,2489.0,1493.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm595-rwl-noaa.txt,nm595,Filmore Canyon,New Mexico,32.334,-106.562,2133.0,1306.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm597-rwl-noaa.txt,nm597,Gobernador,New Mexico,36.7,-107.3167,,623.0,1989.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm598-rwl-noaa.txt,nm598,Jemez-Santa Fe,New Mexico,35.5833,-106.1667,,598.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+nm603-rwl-noaa.txt,nm603,Reserve,New Mexico,33.3833,-108.2333,,532.0,1988.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm604-rwl-noaa.txt,nm604,Rio Grande-Fort Burgwin,New Mexico,36.25,-105.5167,,1104.0,1989.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm605-rwl-noaa.txt,nm605,Rio Pueblo 2,New Mexico,36.159,-105.594,2445.0,1541.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm607-rwl-noaa.txt,nm607,Santa Fe-Glorieta Mesa,New Mexico,35.45,-105.7333,,878.0,1989.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm610-rwl-noaa.txt,nm610,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1595.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm612-rwl-noaa.txt,nm612,Wolf Hollow,New Mexico,33.407,-108.216,2532.0,1597.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm613-rwl-noaa.txt,nm613,Cebolleta,New Mexico,34.92,-107.83,2134.0,680.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm614-rwl-noaa.txt,nm614,Cibola (Turkey Springs),New Mexico,35.4,-108.5167,,435.0,1986.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm617-rwl-noaa.txt,nm617,Gallinas Mountains 2,New Mexico,34.244,-105.796,2439.0,1655.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm618-rwl-noaa.txt,nm618,Jimez Mountains,New Mexico,35.818615,-106.624086,2500.0,1681.0,2011.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm619-rwl-noaa.txt,nm619,Santa Fe National Forest,New Mexico,35.842991,-106.598076,2623.0,1653.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm623-rwl-noaa.txt,nm623,Southwest Ecological Memory Project Site J2-P6,New Mexico,37.0,-107.8,2069.0,1850.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm624-rwl-noaa.txt,nm624,Southwest Ecological Memory Project Site P7,New Mexico,33.9,-108.5,2140.0,1927.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm625-rwl-noaa.txt,nm625,Southwest Ecological Memory Project Site J3-P8,New Mexico,36.4,-107.1,2246.0,1850.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm627-rwl-noaa.txt,nm627,Little Costilla Peak Low,New Mexico,36.784,-105.243,2900.0,1590.0,2017.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+nm628-rwl-noaa.txt,nm628,Cerro de la Olla,New Mexico,36.745551,-105.793027,2755.0,930.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+nv036-rwl-noaa.txt,nv036,Horse Canyon Ridge,Nevada,39.27,-114.12,2347.0,1567.0,1978.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv037-rwl-noaa.txt,nv037,Upper Timber Creek,Nevada,39.42,-114.65,3048.0,783.0,1976.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv040-rwl-noaa.txt,nv040,Duck Creek Range West,Nevada,39.33,-114.75,2286.0,1570.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv049-rwl-noaa.txt,nv049,Pony Express,Nevada,39.82,-114.62,2210.0,1400.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv053-rwl-noaa.txt,nv053,White Horse Summit,Nevada,40.4,-114.22,1996.0,1400.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv056-rwl-noaa.txt,nv056,Pequap Summit,Nevada,41.05,-114.58,2286.0,1330.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv057-rwl-noaa.txt,nv057,Panaca Summit,Nevada,37.77,-114.18,2103.0,1556.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv500-rwl-noaa.txt,nv500,Hill 10842,Nevada,38.95,-114.22,2926.0,1.0,1967.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv505-rwl-noaa.txt,nv505,Big Wash East,Nevada,38.88,-114.17,2090.0,1612.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nv507-rwl-noaa.txt,nv507,Egan Range West,Nevada,39.38,-114.92,2134.0,1465.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv508-rwl-noaa.txt,nv508,Mc Coy Creek East,Nevada,39.42,-114.58,2272.0,1831.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv509-rwl-noaa.txt,nv509,Berry Creek,Nevada,39.37,-114.72,2242.0,1551.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv513-rwl-noaa.txt,nv513,Mount Washington Nevada,Nevada,38.9,-114.32,3415.0,825.0,1983.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv514-rwl-noaa.txt,nv514,Spruce Mountain,Nevada,40.55,-114.82,3110.0,302.0,1985.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv516-rwl-noaa.txt,nv516,Hill 10842 Recollection,Nevada,38.93,-114.23,3050.0,0.0,1984.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv520-rwl-noaa.txt,nv520,Mount Washington Nevada Update,Nevada,38.92,-114.32,3400.0,-2649.0,2002.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut018-rwl-noaa.txt,ut018,La Sal Mountains Site A,Utah,38.5,-109.25,2323.0,1489.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut020-rwl-noaa.txt,ut020,Kane Spring,Utah,37.53,-109.9,1966.0,1445.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut021-rwl-noaa.txt,ut021,Navajo Mountain,Utah,37.02,-110.85,2286.0,1565.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut022-rwl-noaa.txt,ut022,Navajo Mountain,Utah,37.02,-110.85,2286.0,1469.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut024-rwl-noaa.txt,ut024,Milk Ranch Point,Utah,37.62,-109.73,2286.0,1276.0,1970.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut507-rwl-noaa.txt,ut507,Water Canyon Bryce Canyon National Park,Utah,37.67,-112.1,2098.0,1336.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut508-rwl-noaa.txt,ut508,Wild Horse Ridge,Utah,39.42,-111.07,2805.0,286.0,1985.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut509-rwl-noaa.txt,ut509,Mammoth Creek,Utah,37.65,-112.67,2590.0,0.0,1989.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut516-rwl-noaa.txt,ut516,Coal Bench,Utah,37.62,-112.0,2100.0,1555.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut517-rwl-noaa.txt,ut517,Deer Springs Mesa,Utah,37.3,-112.18,2200.0,1477.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut518-rwl-noaa.txt,ut518,Lower Henderson Canyon,Utah,37.65,-111.97,2100.0,1507.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut520-rwl-noaa.txt,ut520,Round Valley Draw,Utah,37.42,-111.88,2000.0,1561.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut521-rwl-noaa.txt,ut521,Skutumpah Road #1,Utah,37.5,-112.07,1800.0,1590.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut522-rwl-noaa.txt,ut522,Skutumpah Road #2,Utah,37.47,-112.1,1900.0,1406.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut524-rwl-noaa.txt,ut524,No Man Mesa,Utah,37.35,-112.1333,2134.0,1378.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut525-rwl-noaa.txt,ut525,Dutch John Mountain,Utah,40.9667,-109.4167,2190.0,1365.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut526-rwl-noaa.txt,ut526,Nutter's Ridge,Utah,39.8167,-110.6667,2235.0,1040.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut527-rwl-noaa.txt,ut527,Well's Draw,Utah,39.8333,-110.1667,2145.0,887.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut533-rwl-noaa.txt,ut533,Tanner Ridge,Utah,40.1417,-111.3333,1960.0,1313.0,2011.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut534-rwl-noaa.txt,ut534,Rattlesnake Mountain,Utah,40.25,-111.4167,2130.0,1428.0,2011.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut535-rwl-noaa.txt,ut535,Big Flat Ridge,Utah,40.5667,-111.5833,3000.0,351.0,2006.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut539-rwl-noaa.txt,ut539,Upper Sand Creek Research Natural Area,Utah,37.9783,-111.5983,2690.0,1480.0,2005.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut543-rwl-noaa.txt,ut543,Natural Bridges,Utah,37.5333,-109.9,,94.0,1988.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut547-rwl-noaa.txt,ut547,Cedar Breaks National Monument,Utah,37.6596,-112.856,3069.0,1406.0,2019.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut550-rwl-noaa.txt,ut550,Red Canyon Utah,Utah,38.94,-112.1,2280.0,-504.0,2014.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut552-rwl-noaa.txt,ut552,Bear Lake Summit,Utah,41.899,-111.476,2420.0,1762.0,2019.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut559-rwl-noaa.txt,ut559,Southwest Ecological Memory Project Site P9,Utah,38.1,-109.5,2019.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut560-rwl-noaa.txt,ut560,Southwest Ecological Memory Project Site J4-P10,Utah,37.2,-112.8,1827.0,1745.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut562-rwl-noaa.txt,ut562,Southwest Ecological Memory Project Site P11,Utah,38.3,-110.1,1949.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut585-rwl-noaa.txt,ut585,Crawford Mountain,Utah,41.65,-111.11,2330.0,509.0,2014.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+ut587-rwl-noaa.txt,ut587,Jardine Juniper Trail,Utah,41.81,-111.63,1845.0,1630.0,2010.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut588-rwl-noaa.txt,ut588,Logan Dry Canyon,Utah,41.73,-111.77,2040.0,1654.0,2012.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,width,SW
+ut590-rwl-noaa.txt,ut590,Magog Peak,Utah,41.91,-111.66,2775.0,782.0,2011.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut591-rwl-noaa.txt,ut591,Maguire Canyon,Utah,41.37,-111.98,2210.0,1282.0,2012.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut595-rwl-noaa.txt,ut595,Raft River Range,Utah,41.96,-113.32,2010.0,1557.0,2010.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,width,SW
+ut598-rwl-noaa.txt,ut598,Willard Ridge,Utah,41.37,-111.97,2770.0,1170.0,2010.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+wy011-rwl-noaa.txt,wy011,Laramie Site B Woods Creek,Wyoming,41.1,-106.08,2591.0,1667.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+wy026-rwl-noaa.txt,wy026,Fossil Butte National Monument,Wyoming,41.87,-110.8,2225.0,1480.0,1998.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+wy032-rwl-noaa.txt,wy032,Vedauwoo,Wyoming,41.15,-105.37,2500.0,1511.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW

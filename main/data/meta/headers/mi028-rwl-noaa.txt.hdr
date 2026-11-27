@@ -1,0 +1,128 @@
+# Maxwell - UM Biological Station Flux Site - QURU - ITRDB MI028
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30576
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30576.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi028-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi028-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi028.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi028.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-07-01
+#--------------------
+# Title
+#   Study_Name: Maxwell - UM Biological Station Flux Site - QURU - ITRDB MI028
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Mandra, T.E.; Novick, K.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-09-03.
+#--------------------
+# Publication
+#   Authors: Justin T. Maxwell, Grant L. Harley, Tessa E. Mandra, Koong Yi, Steven A. Kannenberg, Tsun Fung Au, Scott M. Robeson, Neil Pederson, Peter E. Sauer, Kimberly A. Novick
+#   Journal_Name: Journal of Geophysical Research: Biogeosciences
+#   Published_Title: Higher CO2 Concentrations and Lower Acidic Deposition Have Not Changed Drought Response in Tree Growth But Do Influence iWUE in Hardwood Trees in the Midwestern United States
+#   Published_Date_or_Year: 2019
+#   Volume: 124
+#   Pages: 3798-3813
+#   Issue: 12
+#   Report_Number: 
+#   DOI: 10.1029/2019JG005298
+#   Full_Citation: None
+#   Abstract: Several important environmental influences of tree growth and carbon sequestration have changed over the past several decades in eastern North America, specifically, more frequent pluvial conditions, increased carbon dioxide (CO2) concentrations, and decreased acidic deposition. These factors could lead to changes in the relationship between tree growth and water availability, and perhaps even decouple the two, having large implications on how future climate change will impact forest productivity and carbon sequestration. Here, we examine the concurrent influence of the climatic water balance (precipitation minus potential evapotranspiration), CO2 concentrations, and sulfate and nitrogen deposition on radial tree growth, carbon isotopes, and intrinsic water-use efficiency (iWUE) for several hardwood tree species in the Midwestern United States. We found that when considering the simultaneous influence of these factors, the climatic water balance is the dominant influence on annual growth. Therefore, the recent pluvial period is the primary cause of the weakening relationship between radial growth and water availability. Even during pluvial periods, water availability is the primary control on growth, with increasing CO2 concentrations and decreased SO4 deposition being secondary factors. Importantly, the weakening in the climate-growth relationship is species specific, with Acer species having stable relationships with the climatic water balance, Liriodendron tulipifera showing a strengthening relationship, and Quercus species and Populus grandidentata exhibiting weakening. Thus, interannual variations in soil moisture unevenly impact tree growth and carbon sequestration. Our findings suggest that, despite recent pluvial conditions, increasing CO2 concentrations and decreasing acidic deposition have not buffered the impact of water availability on tree growth and carbon sequestration.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: University of Michigan Biological Station Flux Site
+#   Location: Michigan
+#   Northernmost_Latitude: 45.5598
+#   Southernmost_Latitude: 45.5598
+#   Easternmost_Longitude: -84.7138
+#   Westernmost_Longitude: -84.7138
+#   Elevation_m: 234
+#--------------------
+# Data_Collection
+#   Collection_Name: MI028
+#   First_Year: 1913
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus rubra L.
+#   Common_Name: red oak
+#   Tree_Species_Code: QURU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## QURU 1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 4A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 4A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 6A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 6A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 6B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 6B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 5A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 5A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## QURU 5B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: QURU 5B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	QURU 1A_raw	QURU 1B_raw	QURU 4A_raw	QURU 6A_raw	QURU 6B_raw	QURU 5A_raw	QURU 5B_raw
+1913	NA	NA	NA	NA	NA	4.306	NA
+1914	NA	NA	NA	NA	NA	2.216	NA
+1915	NA	NA	NA	NA	NA	2.925	NA
+1916	NA	NA	NA	NA	NA	1.819	NA
+1917	NA	NA	NA	NA	NA	2.03	NA
+1918	NA	NA	NA	NA	NA	1.284	NA
+1919	NA	NA	NA	NA	NA	1.462	NA
+1920	NA	NA	NA	NA	NA	2.387	2.19
+1921	NA	NA	NA	NA	NA	2.312	1.892
+1922	NA	NA	NA	NA	NA	4.972	3.223
+1923	NA	NA	NA	NA	NA	3.802	1.851
+1924	NA	NA	NA	NA	NA	3.918	2.074
+1925	NA	NA	2.651	NA	NA	3.781	1.951
+1926	NA	NA	2.746	1.651	NA	2.893	1.191
+1927	NA	NA	3.2	1.737

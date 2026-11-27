@@ -1,0 +1,118 @@
+# Bakker - Kellett Bluff - PSME - ITRDB WA149
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26250
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26250.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa149-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa149-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa149.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa149.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-02-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-02-19
+#--------------------
+# Title
+#   Study_Name: Bakker - Kellett Bluff - PSME - ITRDB WA149
+#--------------------
+# Investigators
+#   Investigators: Bakker, J.D.; Jones, E.; Sprenger, C.B.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Fire History data for this site also available in the IMPD, site code USWKB001. NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: Jonathan D. Bakker, Ellen Jones, Carson B. Sprenger
+#   Journal_Name: Canadian Journal of Forest Research
+#   Published_Title: Evidence of a historical frequent, low-severity fire regime in western Washington, USA
+#   Published_Date_or_Year: 2019
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1139/cjfr-2018-0354
+#   Full_Citation: None
+#   Abstract: Fire is a common disturbance in many forests. We conducted a fire history study on 40 Douglas-fir (Pseudotsuga menziesii) trees from two sites, Kellett Bluff and Turn Point, in the San Juan Islands of Washington state, USA. In total, 146 fire scars were identified and dated, representing 34-35 fires per site. Fires occurred between 1565 and 1964. Individual trees recorded up to 10 fires. The composite mean fire interval (MFI) was 11-13 years over the entire study period and 6 years in the historical period (1780-1895). These sites were structured by frequent, low-severity fires, yet supported a tree component for centuries - the oldest tree in this study was more than 500 years old. A program of frequent, low-severity fire may be critical for their long-term persistence. Comparisons of fire history data among these and five other local sites indicate frequent fires but little synchronicity; the MFI was 4 years but most fires were only recorded at single sites. Although forests west of the Cascade Mountains are often described as subject to infrequent, high-severity fires, these results highlight the need for a more refined understanding of historical fire regimes in this region.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Bureau of Land Management
+#   Grant: L10AC20404
+#--------------------
+# Site_Information
+#   Site_Name: Kellett Bluff
+#   Location: Washington
+#   Northernmost_Latitude: 48.588
+#   Southernmost_Latitude: 48.588
+#   Easternmost_Longitude: -123.197
+#   Westernmost_Longitude: -123.197
+#   Elevation_m: 35
+#--------------------
+# Data_Collection
+#   Collection_Name: WA149
+#   First_Year: 1650
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## Tree002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree013A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree013A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree013B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree013B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Tree015_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Tree015; units are 0.01 mm if end-of-series marker is 999 and 0.001

@@ -1,0 +1,127 @@
+# Fritts - Itasca State Park - PIRE - ITRDB MN019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3267
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3267.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn019-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mn019-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Fritts - Itasca State Park - PIRE - ITRDB MN019
+#--------------------
+# Investigators
+#   Investigators: Fritts, H.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Itasca State Park
+#   Location: Minnesota
+#   Northernmost_Latitude: 47.18
+#   Southernmost_Latitude: 47.18
+#   Easternmost_Longitude: -95.23
+#   Westernmost_Longitude: -95.23
+#   Elevation_m: 457
+#--------------------
+# Data_Collection
+#   Collection_Name: MN019
+#   First_Year: 1672
+#   Last_Year: 1971
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus resinosa Aiton
+#   Common_Name: red pine
+#   Tree_Species_Code: PIRE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 429011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 429112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 429112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 430032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 430032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm i

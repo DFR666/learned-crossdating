@@ -1,0 +1,126 @@
+# Wiles - Klawock Red Cedar Comp - THPL - ITRDB AK217
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44484
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44484.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak217-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak217.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak217.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-03-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-03-03
+#--------------------
+# Title
+#   Study_Name: Wiles - Klawock Red Cedar Comp - THPL - ITRDB AK217
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.; Wiesenberg, N.; Flory, A.; Protopapadakis, M.; Klawock AYS
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Klawock Alaskan Youth Stewards were part of collection team
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Klawock Red Cedar Comp
+#   Location: Alaska
+#   Northernmost_Latitude: 55.669
+#   Southernmost_Latitude: 55.669
+#   Easternmost_Longitude: -132.924
+#   Westernmost_Longitude: -132.924
+#   Elevation_m: 110
+#--------------------
+# Data_Collection
+#   Collection_Name: AK217
+#   First_Year: 1130
+#   Last_Year: 2023
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Thuja plicata Donn ex D. Don
+#   Common_Name: western redcedar
+#   Tree_Species_Code: THPL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LSRC03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC24_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC24; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRC30_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRC30; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LSRCX09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LSRCX09; units are 0.01 m

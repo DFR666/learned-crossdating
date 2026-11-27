@@ -1,0 +1,127 @@
+# Thomason - Terrapin Branch - PIEC - ITRDB AR088
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38927
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38927.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar088-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar088.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar088.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-01-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-01-17
+#--------------------
+# Title
+#   Study_Name: Thomason - Terrapin Branch - PIEC - ITRDB AR088
+#--------------------
+# Investigators
+#   Investigators: Thomason, Willa; Stahle, David W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: UAFACC#=23-204
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Terrapin Branch
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.84348
+#   Southernmost_Latitude: 35.84348
+#   Easternmost_Longitude: -93.39982
+#   Westernmost_Longitude: -93.39982
+#   Elevation_m: 570
+#--------------------
+# Data_Collection
+#   Collection_Name: AR088
+#   First_Year: 1858
+#   Last_Year: 2022
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TER02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER29A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER29A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER33A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER34A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TER34A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TER35A_raw	total ring width,,,millimeter,,tree ring,,

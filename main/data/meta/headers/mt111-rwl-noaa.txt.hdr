@@ -1,0 +1,127 @@
+# King - North Fork Ridge - PIFL - ITRDB MT111
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3715
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3715.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: PAGES NAmerica 2k, PAGES 2k Network
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt111-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt111-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt111.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt111.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: King - North Fork Ridge - PIFL - ITRDB MT111
+#--------------------
+# Investigators
+#   Investigators: King, J.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: North Fork Ridge
+#   Location: Montana
+#   Northernmost_Latitude: 45.3
+#   Southernmost_Latitude: 45.3
+#   Easternmost_Longitude: -111.33
+#   Westernmost_Longitude: -111.33
+#   Elevation_m: 2500
+#--------------------
+# Data_Collection
+#   Collection_Name: MT111
+#   First_Year: 500
+#   Last_Year: 2000
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus flexilis E. James
+#   Common_Name: limber pine
+#   Tree_Species_Code: PIFL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NFR200_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR200; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR203_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR203; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR204_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR204; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR205_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR205; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR207_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR207; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR209_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR209; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR210_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR210; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR213_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR213; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR214A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR214A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR214B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR214B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR215_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR215; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR216_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR216; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR218_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR218; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR219_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR219; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR220_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR220; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR224_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR224; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR225_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR225; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR226_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR226; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NFR227X_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NFR227X; units are 0.01 mm if end-of

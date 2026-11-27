@@ -1,0 +1,116 @@
+# DeRose - Pando clone Fishlake Utah - PPTR - ITRDB UT540
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/18208
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-18208.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut540-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut540-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut540.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut540.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-12-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-12-22
+#--------------------
+# Title
+#   Study_Name: DeRose - Pando clone Fishlake Utah - PPTR - ITRDB UT540
+#--------------------
+# Investigators
+#   Investigators: DeRose, R.J.(https://orcid.org/0000-0002-4849-7744)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: R. Justin DeRose, Karen E. Mock, James N. Long
+#   Journal_Name: Canadian Journal of Forest Research
+#   Published_Title: Cytotype differences in radial increment provide novel insight into aspen reproductive ecology and stand dynamics
+#   Published_Date_or_Year: 2015
+#   Volume: 45
+#   Pages: 1-8
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1139/cjfr-2014-0382
+#   Full_Citation: None
+#   Abstract: High rates of triploidy have recently been described in quaking aspen (Populus tremuloides Michx.) of the Intermountain West, raising questions about the contributions of triploidy to stand persistence and dynamics. In this study, we investigated cytotype differences between diploid and triploid aspen clones using dendrochronological techniques. We used tree-ring data collected from stems within an aspen stand near Fish Lake, Utah, to test for differences in stem age, population structure, growth, and response to climate. This stand contains the well-known Pando clone, which is purported to be the largest organism documented on earth. Our results show that triploid aspen stems grew more rapidly than diploids, and that this difference was most pronounced early in stand development. Growth response to climate varied little between triploids and diploids, where wide rings were associated with cool, moist years, and narrow rings were associated with above-average growing season temperatures. Stand development processes and inherent genetic differences are mechanisms possibly controlling the observed differences in aspen ring width between triploids and diploids. Regardless of the mechanism, the results have specific management implications. Conventional regeneration methods involving coppicing and the associated intermediate treatments will promote asexually reproducing triploids, leading to static or reduced genetic diversity. Enhanced genetic diversity will be favored by management actions that explicitly account for (i) the potential existence of multiple cytotypes within a stand and (ii) the observed differences in growth rates between diploid and triploid individuals.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pando clone Fishlake, Utah
+#   Location: Utah
+#   Northernmost_Latitude: 38.5167
+#   Southernmost_Latitude: 38.5167
+#   Easternmost_Longitude: -111.75
+#   Westernmost_Longitude: -111.75
+#   Elevation_m: 2770
+#--------------------
+# Data_Collection
+#   Collection_Name: UT540
+#   First_Year: 1855
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Populus tremuloides Michx.
+#   Common_Name: quaking aspen
+#   Tree_Species_Code: PPTR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PFL001d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL001d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL004d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL004d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL031d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL031d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL032d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL032d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL033d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL033d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL061d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL061d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL081d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL081d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL184d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL184d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL213d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL213d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL240d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL240d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL241d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL241d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL242d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL242d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL243d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PFL243d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PFL271d_raw	total ring width,,,millimeter,,tree 

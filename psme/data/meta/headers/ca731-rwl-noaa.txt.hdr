@@ -1,0 +1,135 @@
+# Griffin - Tejon Valley Transect Low Upland - QULO - ITRDB CA731
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/39042
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-39042.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca731-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca731.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca731.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-02-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-02-13
+#--------------------
+# Title
+#   Study_Name: Griffin - Tejon Valley Transect Low Upland - QULO - ITRDB CA731
+#--------------------
+# Investigators
+#   Investigators: Griffin, Daniel; Trumper, Matthew L.; White, Michael D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Trumper et al. 2024. Landscape position mediates drought vulnerability in California valley oak (Quercus lobata). Environmental Research Letters, In minor revision
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: #1903504
+#--------------------
+# Site_Information
+#   Site_Name: Tejon Valley Transect Low Upland
+#   Location: California
+#   Northernmost_Latitude: 35.048
+#   Southernmost_Latitude: 35.048
+#   Easternmost_Longitude: -118.728
+#   Westernmost_Longitude: -118.728
+#   Elevation_m: 442
+#--------------------
+# Data_Collection
+#   Collection_Name: CA731
+#   First_Year: 1871
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus lobata Née
+#   Common_Name: valley oak
+#   Tree_Species_Code: QULO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TVTB120A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB120A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB121A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB121A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB121C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB121C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB123A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB123A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB123C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB123C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB124A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB124A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB125A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB125A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB126A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB126A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB127A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB127A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB128A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB128A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB129A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB129A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB130A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB130A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB131A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB131A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB131C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB131C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB132A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB132A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB133A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB133A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TVTB134A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TVTB134A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	TVTB120A_raw	TVTB121A_raw	TVTB121C_raw	TVTB123A_raw	TVTB123C_raw	TVTB124A_raw	TVTB125A_raw	TVTB126A_raw	TVTB127A_raw	TVTB128A_raw	TVTB129A_raw	TVTB130A_raw	TVTB131A_raw	TVTB131C_raw	TVTB132A_raw	TVTB133A_raw	TVTB134A_raw
+1871	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.003	NA	NA	NA	NA	NA	NA	NA
+1872	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.718	NA	NA	NA	NA	NA	NA	NA
+1873	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.719	NA	NA	NA	NA	NA	NA	NA
+1874	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.866	NA	NA	NA	NA	NA	NA	NA
+1875	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.526	NA	NA	NA	NA	NA	NA	NA
+1876	NA	NA	2.701	NA	NA	NA	NA	NA	NA	1.645	NA	NA	NA	NA	NA	NA	NA
+1877	NA	NA	2.992	NA	NA	NA	NA	NA	NA	1.581	6.044	NA	NA	NA	NA	NA	NA
+1878	NA	NA	3.43	NA	NA	NA	NA	5.272	NA	2.067	7.674	NA	NA	NA	NA	NA	NA
+1879	NA	NA	4.553	NA	NA	NA	NA	2.587	NA	2.275	7.13	NA	NA	NA	NA	NA	NA
+1880	NA	NA	4.498	NA	NA	NA	NA	2.845	NA	3.017	6.447	NA	NA	NA	NA	NA	NA
+1881	NA	NA	5.806	NA	NA	NA	NA	2.15	NA	3.444	6.956	NA	NA	NA	NA	NA	NA
+1882	NA	NA	4.761	NA	4.667	NA	NA	2.932	NA	2.582	4.776	NA	NA	NA	NA	NA	NA
+1883	NA	NA	4.048	NA	6.802	NA	NA	4.583	NA	2.785	8.562	NA	

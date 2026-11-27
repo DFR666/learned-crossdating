@@ -1,0 +1,126 @@
+# Saladyga - Pipestem Resort State Park - TSCA - ITRDB WV006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16829
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16829.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-05-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-05-27
+#--------------------
+# Title
+#   Study_Name: Saladyga - Pipestem Resort State Park - TSCA - ITRDB WV006
+#--------------------
+# Investigators
+#   Investigators: Saladyga, T.(https://orcid.org/0000-0002-6304-4428); Maxwell, R.S.(https://orcid.org/0000-0002-4811-5929)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pipestem Resort State Park
+#   Location: West Virginia
+#   Northernmost_Latitude: 37.5167
+#   Southernmost_Latitude: 37.5167
+#   Easternmost_Longitude: -80.9833
+#   Westernmost_Longitude: -80.9833
+#   Elevation_m: 670
+#--------------------
+# Data_Collection
+#   Collection_Name: WV006
+#   First_Year: 1858
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 01140A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01140A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01140B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01140B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01147A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01147A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01159A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01159A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01159B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01159B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01165B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01165B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01168A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01168A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01168B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01168B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01170A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01170A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01170B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01170B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01174A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01174A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01174B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01174B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01177A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01177A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01177B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01177B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01181A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01181A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 01181B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 01181B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0390A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0390A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0393A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0393A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0397B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0397B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 04179A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 04179A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 04197A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 04197A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 04197B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 04197B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 04201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 04201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 04292A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 04292A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -999

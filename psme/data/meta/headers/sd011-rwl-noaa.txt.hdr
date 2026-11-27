@@ -1,0 +1,127 @@
+# Meko - Grace Coolidge - QUMA - ITRDB SD011
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3946
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3946.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd011-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; sd011-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd011.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/sd011.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Meko - Grace Coolidge - QUMA - ITRDB SD011
+#--------------------
+# Investigators
+#   Investigators: Meko, D.M.(https://orcid.org/0000-0002-5171-2724); Sieg, C.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Grace Coolidge
+#   Location: South Dakota
+#   Northernmost_Latitude: 43.75
+#   Southernmost_Latitude: 43.75
+#   Easternmost_Longitude: -103.35
+#   Westernmost_Longitude: -103.35
+#   Elevation_m: 1234
+#--------------------
+# Data_Collection
+#   Collection_Name: SD011
+#   First_Year: 1767
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GCE03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE06C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE06C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE13C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE13C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE18C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE18C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCE19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCE19B; units are 0.01 m

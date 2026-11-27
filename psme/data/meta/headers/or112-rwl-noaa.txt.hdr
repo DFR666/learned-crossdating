@@ -1,0 +1,173 @@
+# Tepley - Blue River - PSME - ITRDB OR112
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38215
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38215.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or112-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or112.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or112.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-14
+#--------------------
+# Title
+#   Study_Name: Tepley - Blue River - PSME - ITRDB OR112
+#--------------------
+# Investigators
+#   Investigators: Tepley, Alan J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: single core per tree; trees sampled over the Blue River watershed
+# The first three digits of each CoreID refers to a unique sample site (transect). The last three digits of the CoreID refer to the plot and tree number within that transect			
+# The coordinates of each site are provided below						
+# Transect_ID	LAT	LONG	Core_ID (first 3 digits)
+# BR01	44.22563553	-122.2319073	101
+# BR02	44.30472314	-122.2481293	102
+# BR03	44.30663824	-122.2448302	103
+# BR04	44.29521494	-122.1601386	104
+# BR05	44.29039751	-122.1668064	105
+# BR06	44.21416104	-122.1581734	106
+# BR07	44.21634436	-122.1669764	107
+# BR08	44.23922896	-122.2046667	108
+# BR10	44.2381829	-122.1959282	110
+# BR11	44.30192292	-122.1620894	111
+# BR12	44.30301726	-122.1415276	112
+# BR13	44.23017919	-122.2216077	113
+# BR14	44.23943818	-122.1982885	114
+# BR16	44.24944818	-122.2153367	116
+# BR17	44.24672306	-122.2093553	117
+# BR18	44.25471067	-122.2213448	118
+# BR19	44.2272985	-122.1225966	119
+# BR20	44.22725558	-122.1140725	120
+# BR22	44.27157104	-122.286324	122
+# BR23	44.24054325	-122.2951538	123
+# BR24	44.23713148	-122.3099811	124
+# BR25	44.23048019	-122.3090623	125
+# BR26	44.26807457	-122.2843202	126
+# BR27	44.2622906	-122.2801442	127
+# BR29	44.25830483	-122.1548367	129
+# BR30	44.25424933	-122.1631301	130
+# BR33	44.29591477	-122.2468365	133
+# BR35	44.29315209	-122.2269935	135
+# BR36	44.27543879	-122.2822846	136
+# BR37	44.2460525	-122.1630336	137
+# BR38	44.23826337	-122.1650345	138
+# BR39	44.30449784	-122.1479166	139
+# BR40	44.25790787	-122.1629531	140
+# BR41	44.2310375	-122.1636773	141
+# BR42	44.21830237	-122.2052408	142
+# BR43	44.23053324	-122.2069628	143
+# BR44	44.21158612	-122.2055573	144
+# BR45	44.22279775	-122.2140814	145
+# BR47	44.29902613	-122.2005309	147
+# BR48	44.29268539	-122.1970976	148
+# BR50	44.27586794	-122.2381783	150
+# BR51	44.27733243	-122.235877	151
+# BR54	44.25480723	-122.2374005	154
+# BR57	44.28167224	-122.2989143	157
+# BR59	44.20776665	-122.1700341	159
+# BR60	44.21504617	-122.17093	160
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Tepley, A.J., Swanson, F.J., and Spies, T.A. 2013. Fire-mediated pathways of stand development in Douglas-fir/western hemlock forests of the Pacific Northwest, USA. Ecology, 94(8), 1729–1743. http://www.jstor.org/stable/23596976
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: Tepley, Alan J.; Frederick J. Swanson; Thomas A. Spies
+#   Published_Date_or_Year: 2014
+#   Published_Title: Post-fire tree establishment and early cohort development in conifer forests of the western Cascades of Oregon, USA
+#   Journal_Name: Ecosphere
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1890/ES14-00112.1
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: DGE-0333257 IGERT in Ecosystem Informatics at Oregon State University 
+#--------------------
+# Site_Information
+#   Site_Name: Blue River
+#   Location: Oregon
+#   Northernmost_Latitude: 44.256
+#   Southernmost_Latitude: 44.256
+#   Easternmost_Longitude: -122.209
+#   Westernmost_Longitude: -122.209
+#   Elevation_m: 933
+#--------------------
+# Data_Collection
+#   Collection_Name: OR112
+#   First_Year: 1442
+#   Last_Year: 2007
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 101101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 101108_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101108; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 101304_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101304; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 101403_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101403; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 101504_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101504; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 103102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 103102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 103405_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 103405; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 103406_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 103406; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 103505_raw	total ring width,,,millimeter,,tree ring

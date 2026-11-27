@@ -1,0 +1,127 @@
+# Young - Hen Wallow Falls B - TSCA - ITRDB TN019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5389
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5389.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn019-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tn019-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tn019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Young - Hen Wallow Falls B - TSCA - ITRDB TN019
+#--------------------
+# Investigators
+#   Investigators: Young, J.; Keeland, R.; Nunes, E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Hen Wallow Falls B
+#   Location: Tennessee
+#   Northernmost_Latitude: 35.75
+#   Southernmost_Latitude: 35.75
+#   Easternmost_Longitude: -83.23
+#   Westernmost_Longitude: -83.23
+#   Elevation_m: 218
+#--------------------
+# Data_Collection
+#   Collection_Name: TN019
+#   First_Year: 1793
+#   Last_Year: 1995
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HW201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW202B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW202B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW204B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW204B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW205B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW205B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW206B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW206B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW207A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW207A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW207B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW207B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW208B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW208B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW209A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW209A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW209B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW209B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW210B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW210B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW221A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW221A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW221B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW221B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW222A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW222A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW222B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW222B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW223A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW223A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW223B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW223B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW224A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW224A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW224B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW224B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HW225A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HW225A; units are 0.01 mm if end-of

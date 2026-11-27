@@ -1,0 +1,127 @@
+# Wiles - Columbia Bay Chronology Old - TSME - ITRDB AK095
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8601
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8601.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak095-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak095-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak095.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak095.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Wiles - Columbia Bay Chronology Old - TSME - ITRDB AK095
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Calkin, P.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Columbia Bay Chronology Old
+#   Location: Alaska
+#   Northernmost_Latitude: 61.12
+#   Southernmost_Latitude: 61.12
+#   Easternmost_Longitude: -147.05
+#   Westernmost_Longitude: -147.05
+#   Elevation_m: 50
+#--------------------
+# Data_Collection
+#   Collection_Name: AK095
+#   First_Year: 616
+#   Last_Year: 1876
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 1303_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1303; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160301_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160301; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160302_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160302; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160303_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160303; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160401_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160401; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160402_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160402; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160403_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160403; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160501_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160501; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160502_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160502; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160503_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160503; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160601_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160601; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160602_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160602; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 160603_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 160603; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1402_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1402; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1402B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1402B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1410_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1410; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1410A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1410A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2202A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2202A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2205_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2205; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2207_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2207; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2207A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2207A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2301_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2301; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2301A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2301A; units a

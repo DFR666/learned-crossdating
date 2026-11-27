@@ -1,0 +1,145 @@
+# Lloyd - Usibelli treeline - PCGL - ITRDB AK045
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3897
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3897.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak045-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak045-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak045.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak045.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-07-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-07-23
+#--------------------
+# Title
+#   Study_Name: Lloyd - Usibelli treeline - PCGL - ITRDB AK045
+#--------------------
+# Investigators
+#   Investigators: Lloyd, A.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Usibelli treeline
+#   Location: Alaska
+#   Northernmost_Latitude: 63.9
+#   Southernmost_Latitude: 63.9
+#   Easternmost_Longitude: -148.67
+#   Westernmost_Longitude: -148.67
+#   Elevation_m: 762
+#--------------------
+# Data_Collection
+#   Collection_Name: AK045
+#   First_Year: 1774
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## U11-07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-22_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-22; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-32_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-32; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U11-34B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U11-34B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U12-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U12-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U12-04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U12-04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U13-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U13-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U13-02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U13-02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U13-05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U13-05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## U13-06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: U13-06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	U11-07_raw	U11-12_raw	U11-15_raw	U11-20B_raw	U11-22_raw	U11-30A_raw	U11-31A_raw	U11-32_raw	U11-34B_raw	U12-03_raw	U12-04_raw	U13-01_raw	U13-02A_raw	U13-05_raw	U13-06A_raw
+1774	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.069	NA	NA	NA	NA
+1775	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.133	NA	NA	NA	NA
+1776	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.08	NA	NA	NA	NA
+1777	NA	0.086	NA	NA	NA	NA	NA	NA	NA	NA	0.124	NA	NA	NA	NA
+1778	NA	0.114	NA	NA	NA	NA	NA	NA	NA	NA	0.136	NA	NA	NA	NA
+1779	NA	0.076	NA	NA	NA	NA	NA	NA	NA	NA	0.118	NA	NA	NA	0.025
+1780	NA	0.114	NA	NA	NA	NA	NA	NA	NA	NA	0.133	NA	NA	NA	0.064
+1781	NA	0.167	NA	NA	NA	NA	NA	NA	NA	NA	0.109	NA	NA	NA	0.048
+1782	NA	0.05	NA	NA	NA	NA	NA	NA	NA	NA	0.031	NA	NA	NA	0.139
+1783	NA	0.077	NA	NA	NA	NA	NA	NA	NA	NA	0.051	NA	NA	NA	0.122
+1784	NA	0.093	NA	NA	NA	NA	NA	NA	NA	NA	0.09	NA	NA	NA	0.122
+1785	NA	0.053	NA	NA	NA	NA	NA	NA	NA	NA	0.108	NA	NA	NA	0.091
+1786	NA	0.025	NA	NA	NA	NA	NA	NA	NA	NA	0.053	NA	NA	NA	0.102
+1787	NA	0.031	NA	NA	NA	NA	NA	NA	NA	NA	0.137	NA	NA	NA	0.127
+1788	NA	0.033	NA	NA	NA	NA	NA	NA	NA	NA	0.145	NA	NA	NA	0.142
+1789	NA	0.024	NA	NA	0.112	NA	NA	NA	NA	NA	0.091	NA	NA	NA	0.111
+1790	NA	0.043	NA	NA	0.19	NA	NA	NA	NA	NA	0.143	NA	NA	NA	0.192
+1791	NA	0.149	NA	NA	0.155	NA	NA	NA	NA	NA	0.253	NA	NA	NA	0.181
+1792	NA	0.082	NA	NA	0.122	NA	NA	NA	NA	NA	0.242	NA	NA	NA	0.134
+1793	NA	0.028	NA	NA	0.099	NA	NA	NA	NA	NA	0.159	NA	NA	NA	0.124
+1794	NA	0.059	NA	NA	0.065	NA	NA	NA	NA	NA	0.145	NA	NA	NA	0.125
+1795	NA	0.077	NA	NA	0.038	NA	NA	NA	0.056	NA	0.182	NA	NA	NA	0.129
+1796	NA	0.054	NA	NA	0.043	NA	NA	NA	0.061	NA	0.229	NA	NA	NA	0.14
+1797	0.057	0.061	NA	NA	0.097	NA	NA	NA	0.044	NA	0.175	NA	

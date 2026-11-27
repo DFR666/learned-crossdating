@@ -1,0 +1,127 @@
+# Stahle - The Indians - QUDG - ITRDB CA658
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8568
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8568.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca658-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca658-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca658.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca658.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-02-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-02-08
+#--------------------
+# Title
+#   Study_Name: Stahle - The Indians - QUDG - ITRDB CA658
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Griffin, R.D.; Edmondson, J.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: The Indians
+#   Location: California
+#   Northernmost_Latitude: 36.12
+#   Southernmost_Latitude: 36.12
+#   Easternmost_Longitude: -121.46
+#   Westernmost_Longitude: -121.46
+#   Elevation_m: 646
+#--------------------
+# Data_Collection
+#   Collection_Name: CA658
+#   First_Year: 1494
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## IND04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND33A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND34A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND34A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND35A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND35A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND39A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND39A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND41A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND41A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND42A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND42A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND44A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND44A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND45A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND45A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND46A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND46A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND47A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND47A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND47B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND47B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND48A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND48A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND49B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND49B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND52A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND52A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND52B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND52B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND53A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND53A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND55A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND55A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IND58A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IND58A; units are 0.01 mm if end-of-series

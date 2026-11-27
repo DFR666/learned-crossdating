@@ -1,0 +1,118 @@
+# Copenheaver - Stadium Woods - QUAL - ITRDB VA037
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/20795
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-20795.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va037-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va037-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va037.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va037.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2016-10-05
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2016-10-05
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Stadium Woods - QUAL - ITRDB VA037
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Carolyn A. Copenheaver, John R. Seiler, John A. Peterson, Andrew M. Evans, Jason L. McVay, Justin H. White
+#   Journal_Name: Dendrochronologia
+#   Published_Title: Stadium Woods: A dendroecological analysis of an old-growth forest fragment on a university campus
+#   Published_Date_or_Year: 2014
+#   Volume: 32
+#   Pages: 62-70
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1016/j.dendro.2013.09.001
+#   Full_Citation: None
+#   Abstract: On the Virginia Tech campus, adjacent to the football stadium is a 4.6-ha forest fragment that contains a population of unusually large white oak (Quercus alba L.) trees. We used dendroecology and sampled vegetation in fixed area plots to reconstruct the disturbance history of this forest fragment and compared the radial-growth averaging criteria and the boundary-line release criteria for identifying canopy disturbances. Structurally, the Stadium Woods has an inverse-J diameter distribution and trees present in all canopy strata. The oldest white oak had periods of asynchronous suppression and release indicating a closed canopy forest with periodic canopy disturbances. The boundary-line release criteria detect a broader range of growth releases, whereas the radial-growth averaging criteria are more specialized for capturing canopy gaps. Release events identified with the boundary-line release criteria lagged an average of 5.8 years behind those identified with the radial-growth averaging criteria because the boundary line release criteria identifies the year of maximum percent growth change, whereas the radial-growth averaging criteria identifies the first year with a detectable increase in radial growth. The Stadium Woods represents a unique collection of unusually large white oak trees growing in a heavily populated area and reveals the importance of long-term tree-ring chronologies stored within urban forest fragments.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Stadium Woods
+#   Location: Virginia
+#   Northernmost_Latitude: 37.222886
+#   Southernmost_Latitude: 37.222886
+#   Easternmost_Longitude: -80.219421
+#   Westernmost_Longitude: -80.219421
+#   Elevation_m: 636
+#--------------------
+# Data_Collection
+#   Collection_Name: VA037
+#   First_Year: 1697
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 153_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 153; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 67_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 67; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 240_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 240; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 353_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 353; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 65_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 65; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 351_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 351; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 317_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 317; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 106_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 106; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 175_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 175; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 331_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 331; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 352_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 352; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 246_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 246; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 475_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 475; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 230_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 230

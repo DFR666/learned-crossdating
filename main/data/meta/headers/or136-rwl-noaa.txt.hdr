@@ -1,0 +1,137 @@
+# King - Mount Hood - TSME - ITRDB OR136
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43350
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43350.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or136-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or136.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or136.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-09-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-09-19
+#--------------------
+# Title
+#   Study_Name: King - Mount Hood - TSME - ITRDB OR136
+#--------------------
+# Investigators
+#   Investigators: King, Karen; Harley, Grant
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Heeter, K.J.; Harley, G.L.; Abatzoglou, J.T.; Anchukaitis, K.J.; Cook, E.R.; Coulthard, B.L;, Dye, L.A.; Homfeld, I.K.
+#   Published_Date_or_Year: 2023
+#   Published_Title: Unprecedented 21st century heat across the Pacific Northwest of North America
+#   Journal_Name: npj Climate and Atmospheric Science
+#   Volume: 61
+#   Edition:
+#   Issue: 1
+#   Pages: 5
+#   Report_Number: None
+#   DOI: 10.1038/s41612-023-00340-3
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: King, Karen E., Edward R. Cook, Kevin J. Anchukaitis, Benjamin I. Cook, Jason E. Smerdon, Richard Seager, Grant L. Harley, Benjamin Spei
+#   Published_Date_or_Year: 2024
+#   Published_Title: Increasing prevalence of hot drought across western North America since the 16th century
+#   Journal_Name: Science Advances
+#   Volume: 10
+#   Edition:
+#   Issue: 4
+#   Pages: None
+#   Report_Number: eadj4289
+#   DOI: 10.1126/sciadv.adj4289
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Mount Hood
+#   Location: Oregon
+#   Northernmost_Latitude: 45.33
+#   Southernmost_Latitude: 45.33
+#   Easternmost_Longitude: -121.72
+#   Westernmost_Longitude: -121.72
+#   Elevation_m: 1759
+#--------------------
+# Data_Collection
+#   Collection_Name: OR136
+#   First_Year: 1771
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TIM01A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM01A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM02A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM02A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM02B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM02B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM03A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM03A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM03B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM03B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM06A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM06A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM06B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM06B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM08B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM08B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM09A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM09A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM09B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM09B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM10A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM10A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM10B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM10B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM11A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM11A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM11B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM11B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM12B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM12B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM13A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM13A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM13B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM13B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM14A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM14A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM14B_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM14B_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM17A_2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TIM17A_2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TIM17B_2_raw	total ring width,,,millimeter,,tr

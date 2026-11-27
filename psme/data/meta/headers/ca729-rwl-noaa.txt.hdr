@@ -1,0 +1,125 @@
+# Birch - Red Mountain Fuel Treatment - PIPO - ITRDB CA729
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38659
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38659.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca729-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca729.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca729.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-10-16
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-10-16
+#--------------------
+# Title
+#   Study_Name: Birch - Red Mountain Fuel Treatment - PIPO - ITRDB CA729
+#--------------------
+# Investigators
+#   Investigators: Birch, Joseph D.; Reiner, A.; Dickinson, Matthew B.; Miesel, Jessica R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Birch, Joseph D.; Reiner, A.; Dickinson, Matthew B.; Miesel, Jessica R. In Press. Prescribed fire lessens bark beetle impacts despite varied effects on fuels 13 years after mastication and fire in a Sierra Nevada mixed-conifer forest. Forest Ecology and Management.
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: California Department of Forestry and Fire Protection
+#   Grant: 8GG19804
+#--------------------
+# Site_Information
+#   Site_Name: Red Mountain Fuel Treatment
+#   Location: California
+#   Northernmost_Latitude: 35.65
+#   Southernmost_Latitude: 35.65
+#   Easternmost_Longitude: -118.61
+#   Westernmost_Longitude: -118.61
+#   Elevation_m: 1610
+#--------------------
+# Data_Collection
+#   Collection_Name: CA729
+#   First_Year: 1734
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## B3PB01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B3PB15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B3PB15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B2PB01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B2PB01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B2PB02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B2PB02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B1PB06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B1PB07_

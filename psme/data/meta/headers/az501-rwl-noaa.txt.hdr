@@ -1,0 +1,132 @@
+# Harlan - Santa Catalina Mountains High - PSME - ITRDB AZ501
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3479
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3479.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az501-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az501-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az501.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az501.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Harlan - Santa Catalina Mountains High - PSME - ITRDB AZ501
+#--------------------
+# Investigators
+#   Investigators: Harlan, T.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Santa Catalina Mountains High
+#   Location: Arizona
+#   Northernmost_Latitude: 32.42
+#   Southernmost_Latitude: 32.42
+#   Easternmost_Longitude: -110.77
+#   Westernmost_Longitude: -110.77
+#   Elevation_m: 2774
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ501
+#   First_Year: 1526
+#   Last_Year: 1968
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 139011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 139112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 139112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	139011_raw	139012_raw	139021_raw	139022_raw	139031_raw	139032_raw	139041_raw	139042_raw	139051_raw	139052_raw	139061_raw	139062_raw	139071_raw	139072_raw	139081_raw	139082_raw	139091_raw	139101_raw	139102_raw	139111_raw	139112_raw
+1538	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.36	NA	NA	NA	NA
+1539	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.59	NA	NA	NA	NA
+1540	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.17	NA	NA	NA	NA
+1541	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.9	NA	NA	NA	NA
+1542	NA	NA	NA	NA	NA	NA

@@ -1,0 +1,135 @@
+# Jacoby - Rabbit Run - PCGL - ITRDB AK105
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12463
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12463.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak105-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak105-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak105.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak105.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-08-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-08-31
+#--------------------
+# Title
+#   Study_Name: Jacoby - Rabbit Run - PCGL - ITRDB AK105
+#--------------------
+# Investigators
+#   Investigators: Jacoby, G.C.; Davi, N.K.(https://orcid.org/0000-0002-4529-5418); Wiles, G.(https://orcid.org/0000-0001-7977-5383)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 High outliers divided by 10- RR01BN NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rabbit Run
+#   Location: Alaska
+#   Northernmost_Latitude: 61.6167
+#   Southernmost_Latitude: 61.6167
+#   Easternmost_Longitude: -141.3667
+#   Westernmost_Longitude: -141.3667
+#   Elevation_m: 1000
+#--------------------
+# Data_Collection
+#   Collection_Name: AK105
+#   First_Year: 1533
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RRXCBN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RRXCBN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RRX01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RRX01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RRX02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RRX02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RRX03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RRX03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RRX07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RRX07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR01AN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR01AN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR01BN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR01BN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR02AE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR02AE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR02BE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR02BE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR09E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR09E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR09W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR09W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR32SE0_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR32SE0; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR32NW0_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR32NW0; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR32NW1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR32NW1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR32SE1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR32SE1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR63E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR63E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR63W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR63W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR63S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR63S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RR63N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RR63N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	RRXCBN_raw	RRX01_raw	RRX02_raw	RRX03_raw	RRX07_raw	RR01AN_raw	RR01BN_raw	RR02AE_raw	RR02BE_raw	RR09E_raw	RR09W_raw	RR32SE0_raw	RR32NW0_raw	RR32NW1_raw	RR32SE1_raw	RR63E_raw	RR63W_raw	RR63S_raw	RR63N_raw
+1533	NA	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1534	NA	NA	0.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1535	NA	NA	0.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1536	NA	NA	0.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1537	NA	NA	0.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1538	NA	NA	0.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1539	NA	NA	0.31	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1540	NA	NA	0.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1541	NA	NA	0.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1542	NA	NA	0.32	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+154

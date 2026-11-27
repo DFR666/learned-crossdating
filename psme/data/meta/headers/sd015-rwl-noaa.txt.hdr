@@ -1,0 +1,134 @@
+# Meko - Orland Hutterite Colony - QUMA - ITRDB SD015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3957
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3957.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd015-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; sd015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/sd015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Meko - Orland Hutterite Colony - QUMA - ITRDB SD015
+#--------------------
+# Investigators
+#   Investigators: Meko, D.M.(https://orcid.org/0000-0002-5171-2724); Sieg, C.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Orland Hutterite Colony
+#   Location: South Dakota
+#   Northernmost_Latitude: 43.85
+#   Southernmost_Latitude: 43.85
+#   Easternmost_Longitude: -97.05
+#   Westernmost_Longitude: -97.05
+#   Elevation_m: 523
+#--------------------
+# Data_Collection
+#   Collection_Name: SD015
+#   First_Year: 1859
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ORL10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL4A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL4A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL4B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL4B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL5A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL5A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL5B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL5B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL6A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL6A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL6B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL6B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL7A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL7A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL7B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL7B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL8A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL8A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL8B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL9A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL9A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ORL9B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ORL9B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ORL10A_raw	ORL10B_raw	ORL1A_raw	ORL1B_raw	ORL2A_raw	ORL2B_raw	ORL3A_raw	ORL3B_raw	ORL4A_raw	ORL4B_raw	ORL5A_raw	ORL5B_raw	ORL6A_raw	ORL6B_raw	ORL7A_raw	ORL7B_raw	ORL8A_raw	ORL8B_raw	ORL9A_raw	ORL9B_raw
+1859	0.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1860	0.59	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1861	0.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1862	0.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1863	0.27	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1864	0.33	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1865	0.26	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1866	0.37	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

@@ -1,0 +1,127 @@
+# Woodhouse - Amoco - PIPO - ITRDB CO657
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27438
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27438.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co657-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co657-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co657.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co657.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Amoco - PIPO - ITRDB CO657
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Amoco
+#   Location: Colorado
+#   Northernmost_Latitude: 37.216667
+#   Southernmost_Latitude: 37.216667
+#   Easternmost_Longitude: -104.783333
+#   Westernmost_Longitude: -104.783333
+#   Elevation_m: 2386
+#--------------------
+# Data_Collection
+#   Collection_Name: CO657
+#   First_Year: 1679
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## amo111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo251_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo251; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo153_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo153; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## amo243_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: amo243; units are 0.01 mm if end-of-series marker

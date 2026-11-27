@@ -1,0 +1,127 @@
+# Stahle - Levi Wilcoxon - PIEC - ITRDB AR036
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4884
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4884.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar036-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar036-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar036.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar036.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stahle - Levi Wilcoxon - PIEC - ITRDB AR036
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Hawks, G.G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Levi Wilcoxon
+#   Location: Arkansas
+#   Northernmost_Latitude: 38.17
+#   Southernmost_Latitude: 38.17
+#   Easternmost_Longitude: -91.82
+#   Westernmost_Longitude: -91.82
+#   Elevation_m: 45
+#--------------------
+# Data_Collection
+#   Collection_Name: AR036
+#   First_Year: 1779
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LWI04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI42A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI42A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI42B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI42B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI34A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI34A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI36A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI36A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI43A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI43A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWI17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWI17A; units are 0.01 mm if end-of-series marker is 999 and 0.001

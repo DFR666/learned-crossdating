@@ -1,0 +1,138 @@
+# Wolken - Babe Creek Valley Bottom - PCMA - ITRDB AK136
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/14813
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-14813.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak136-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak136-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak136.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak136.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-08-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-08-27
+#--------------------
+# Title
+#   Study_Name: Wolken - Babe Creek Valley Bottom - PCMA - ITRDB AK136
+#--------------------
+# Investigators
+#   Investigators: Wolken, J.M.; Mann, D.H.; Lloyd, A.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:
+# # Ecology
+# # 
+# # Cores Stored at:
+# # University of Alaska Fairbanks
+# # 
+# # 
+# # 
+# # NOTES:
+# # Data include raw treering measurements of annual ring width for multiple 
+# # treering samples collected from the Valley bottom location of the Babe 
+# # Creek toposequence to study the climate-growth relationships of black 
+# # spruce. Dated series were visually and then statistically crossdated with 
+# # the program COFECHA.
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Babe Creek Valley Bottom
+#   Location: Alaska
+#   Northernmost_Latitude: 64.9995
+#   Southernmost_Latitude: 64.9995
+#   Easternmost_Longitude: -147.669
+#   Westernmost_Longitude: -147.669
+#   Elevation_m: 300
+#--------------------
+# Data_Collection
+#   Collection_Name: AK136
+#   First_Year: 1857
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 002602B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002602B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002608A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002608A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002608B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002608B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002609A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002609A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002609B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002609B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002610A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002610A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002610B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002610B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002612A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002612A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002612B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002612B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002616A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002616A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002616B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002616B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002617A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002617A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002618B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002618B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002620A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002620A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C01C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C01C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 0026C04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 0026C04B; units are 0

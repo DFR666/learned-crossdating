@@ -1,0 +1,114 @@
+# D'Arrigo - Central Alaska Composite - PCGL - ITRDB AK111
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13704
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13704.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak111-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak111-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak111.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak111.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-07-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-07-15
+#--------------------
+# Title
+#   Study_Name: D'Arrigo - Central Alaska Composite - PCGL - ITRDB AK111
+#--------------------
+# Investigators
+#   Investigators: D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Wilson, R.J.S.(https://orcid.org/0000-0003-4486-8904); Jacoby, G.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Rosanne D'Arrigo, Rob Wilson, Gordon Jacoby
+#   Journal_Name: Journal of Geophysical Research: Atmospheres
+#   Published_Title: On the long-term context for late twentieth century warming
+#   Published_Date_or_Year: 2006
+#   Volume: 111
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1029/2005JD006352
+#   Full_Citation: D'Arrigo, R., R. Wilson, and G. Jacoby.  2006. On the long-term context for late twentieth century warming. Journal of Geophysical Research, 111, D03103, doi:10.1029/2005JD006352
+#   Abstract: Previous tree-ring-based Northern Hemisphere temperature reconstructions portray a varying amplitude range between the "Medieval Warm Period" (MWP), "Little Ice Age" (LIA) and present. We describe a new reconstruction, developed using largely different methodologies and additional new data compared to previous efforts. Unlike earlier studies, we quantify differences between more traditional (STD) and Regional Curve Standardization (RCS) methodologies, concluding that RCS is superior for retention of low-frequency trends. Continental North American versus Eurasian RCS series developed prior to merging to the hemispheric scale cohere surprisingly well, suggesting common forcing, although there are notable deviations (e.g., fifteenth to sixteenth century). Results indicate clear MWP (warm), LIA (cool), and recent (warm) episodes. Direct interpretation of the RCS reconstruction suggests that MWP temperatures were nearly 0.7C cooler than in the late twentieth century, with an amplitude difference of 1.14C from the coldest (1600-1609) to warmest (1937-1946) decades. However, we advise caution with this analysis. Although we conclude, as found elsewhere, that recent warming has been substantial relative to natural fluctuations of the past millennium, we also note that owing to the spatially heterogeneous nature of the MWP, and its different timing within different regions, present palaeoclimatic methodologies will likely "flatten out" estimates for this period relative to twentieth century warming, which expresses a more homogenous global "fingerprint." Therefore we stress that presently available paleoclimatic reconstructions are inadequate for making specific inferences, at hemispheric scales, about MWP warmth relative to the present anthropogenic period and that such comparisons can only still be made at the local/regional scale.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Central Alaska Composite
+#   Location: Alaska
+#   Northernmost_Latitude: 64.0
+#   Southernmost_Latitude: 64.0
+#   Easternmost_Longitude: -147.0
+#   Westernmost_Longitude: -147.0
+#   Elevation_m: 1135
+#--------------------
+# Data_Collection
+#   Collection_Name: AK111
+#   First_Year: 1556
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TMW2SS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW2SS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW8WS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW8WS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW9ES_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW9ES; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW9EPS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW9EPS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW11NWS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW11NWS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW22NS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW22NS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW22WPS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW22WPS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW23ES_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW23ES; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW26SS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW26SS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW29SWS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW29SWS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TMW31NS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TMW31NS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TME1ES_raw	total ring width,,,millimeter,,tree ring

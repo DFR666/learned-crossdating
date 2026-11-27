@@ -1,0 +1,146 @@
+# Young - Boogerman Trail North Carolina - CADN - ITRDB NC010
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5384
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5384.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc010-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nc010-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc010.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nc010.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Young - Boogerman Trail North Carolina - CADN - ITRDB NC010
+#--------------------
+# Investigators
+#   Investigators: Young, J.; Keeland, R.; Alford, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Boogerman Trail North Carolina
+#   Location: North Carolina
+#   Northernmost_Latitude: 35.6
+#   Southernmost_Latitude: 35.6
+#   Easternmost_Longitude: -83.1
+#   Westernmost_Longitude: -83.1
+#   Elevation_m: 1065
+#--------------------
+# Data_Collection
+#   Collection_Name: NC010
+#   First_Year: 1720
+#   Last_Year: 1931
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Castanea dentata (Marsh.) Borkh.
+#   Common_Name: American Chestnut
+#   Tree_Species_Code: CADN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BGR01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR08C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR08C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGR13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGR13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BGR01A_raw	BGR01B_raw	BGR06B_raw	BGR07A_raw	BGR08A_raw	BGR08B_raw	BGR08C_raw	BGR10A_raw	BGR10B_raw	BGR11A_raw	BGR11B_raw	BGR12A_raw	BGR12B_raw	BGR13A_raw	BGR13B_raw
+1720	NA	NA	NA	NA	NA	NA	NA	2.913	NA	NA	NA	NA	NA	NA	NA
+1721	NA	NA	NA	NA	NA	NA	NA	2.351	NA	NA	NA	NA	NA	NA	NA
+1722	NA	NA	NA	NA	NA	NA	NA	1.911	NA	NA	NA	NA	NA	NA	NA
+1723	NA	NA	NA	NA	NA	NA	NA	2.676	NA	NA	NA	NA	NA	NA	NA
+1724	NA	NA	NA	NA	NA	NA	NA	3.833	NA	NA	NA	NA	NA	NA	NA
+1725	NA	NA	NA	NA	NA	NA	NA	3.602	NA	NA	NA	NA	NA	NA	NA
+1726	NA	NA	NA	NA	NA	NA	NA	3.904	NA	NA	NA	NA	NA	NA	NA
+1727	NA	NA	NA	NA	NA	NA	NA	3.784	NA	NA	NA	NA	NA	NA	NA
+1728	NA	NA	NA	NA	NA	NA	NA	3.532	NA	NA	NA	NA	NA	NA	NA
+1729	NA	NA	NA	NA	NA	NA	NA	3.02	NA	NA	NA	NA	NA	NA	NA
+1730	NA	NA	NA	NA	NA	NA	NA	2.818	NA	NA	NA	NA	NA	NA	NA
+1731	NA	NA	NA	NA	NA	NA	NA	3.309	NA	NA	NA	NA	NA	NA	NA
+1732	NA	NA	NA	NA	NA	NA	NA	3.717	NA	NA	NA	NA	NA	NA	NA
+1733	NA	NA	NA	NA	NA	NA	NA	3.667	NA	NA	NA	NA	NA	NA	NA
+1734	NA	NA	NA	NA	NA	NA	NA	3.933	NA	NA	NA	3.743	NA	NA	NA
+1735	NA	NA	NA	NA	NA	NA	NA	3.54	NA	NA	NA	2.947	NA	NA	NA
+1736	NA	NA	NA	NA	NA	NA	NA	3.211	NA	NA	NA	2.464	NA	NA	NA
+1737	NA	NA	NA	NA	NA	NA	NA	3.477	NA	NA	NA	2.934	NA	NA	NA
+1738	NA	NA	NA	NA	NA	NA	NA	3.403	NA	NA	NA	3.137	NA	NA	NA
+1739	NA	NA	NA	NA	NA	NA	NA	3.896	NA	NA	NA	3.545	NA	NA	NA
+1740	NA	NA	NA	NA	NA	NA	NA	3.591	NA	NA	NA	3.251	NA	NA	NA
+1741	NA	NA	NA	NA	NA	NA	NA	3.914	NA	NA	NA	3.33	4.473	NA	NA
+1742	NA	NA	NA	NA	NA	NA	NA	3.93	NA	NA	NA	3.684	3.974	NA	NA
+1743	NA	NA	NA	NA	NA	NA	NA	3.426	NA	NA	NA	2.719	3.472	NA	NA
+1744	NA	NA	NA	NA	NA	NA	NA	4.058	NA	NA	NA	2.88	

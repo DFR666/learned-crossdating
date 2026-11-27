@@ -1,0 +1,127 @@
+# Stahle - Buffalo Park Boundary - QUST - ITRDB AR057
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4820
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4820.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar057-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar057-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar057.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar057.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-11
+#--------------------
+# Title
+#   Study_Name: Stahle - Buffalo Park Boundary - QUST - ITRDB AR057
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Buffalo Park Boundary
+#   Location: Arkansas
+#   Northernmost_Latitude: 36.07
+#   Southernmost_Latitude: 36.07
+#   Easternmost_Longitude: -93.18
+#   Westernmost_Longitude: -93.18
+#   Elevation_m: 335
+#--------------------
+# Data_Collection
+#   Collection_Name: AR057
+#   First_Year: 1620
+#   Last_Year: 1993
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BPB01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB01C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB01C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB04C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB04C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB05C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB05C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BPB15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BPB15B; units are 0.01 mm if end-of-ser

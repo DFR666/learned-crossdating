@@ -1,0 +1,128 @@
+# Laubli - Strawberry Lake - LAOC - ITRDB OR091
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15292
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15292.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or091-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or091-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or091.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or091.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-05-21
+#--------------------
+# Title
+#   Study_Name: Laubli - Strawberry Lake - LAOC - ITRDB OR091
+#--------------------
+# Investigators
+#   Investigators: Laubli, L.; Voelker, S.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Strawberry Lake
+#   Location: Oregon
+#   Northernmost_Latitude: 44.31
+#   Southernmost_Latitude: 44.31
+#   Easternmost_Longitude: -118.68
+#   Westernmost_Longitude: -118.68
+#   Elevation_m: 1915
+#--------------------
+# Data_Collection
+#   Collection_Name: OR091
+#   First_Year: 1180
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Larix occidentalis Nutt.
+#   Common_Name: western larch
+#   Tree_Species_Code: LAOC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SL010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL020b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL020b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL020a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL020a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL021b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL021b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL021a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL021a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL030_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL030; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL040_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL040; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL050_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL050; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL060_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL060; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL061b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL061b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL061a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL061a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL070_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL070; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL080_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL080; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL090_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL090; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL100_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL100; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL111b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SL111b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SL111a_raw	total ring width,,,mill

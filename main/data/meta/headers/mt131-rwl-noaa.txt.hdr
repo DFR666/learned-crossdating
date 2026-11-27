@@ -1,0 +1,127 @@
+# Soulé - Rock Creek East - PSME - ITRDB MT131
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17258
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17258.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt131-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt131-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt131.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt131.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-09-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-09-22
+#--------------------
+# Title
+#   Study_Name: Soulé - Rock Creek East - PSME - ITRDB MT131
+#--------------------
+# Investigators
+#   Investigators: Soulé, P.T.; Knapp, P.A.(https://orcid.org/0000-0002-0783-7933)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rock Creek East
+#   Location: Montana
+#   Northernmost_Latitude: 46.65
+#   Southernmost_Latitude: 46.65
+#   Easternmost_Longitude: -113.6333
+#   Westernmost_Longitude: -113.6333
+#   Elevation_m: 1371
+#--------------------
+# Data_Collection
+#   Collection_Name: MT131
+#   First_Year: 1665
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RKD001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD001B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD001B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD003C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD003C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD006A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD006A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD006B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD006B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD008A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD008A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD008B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD008B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD009A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD009A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD009D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD009D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD010B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD010B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD011A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD011A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD011C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD011C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD013A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD013A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD013B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RKD013B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RKD014A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RK

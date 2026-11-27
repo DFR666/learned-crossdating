@@ -1,0 +1,131 @@
+# Woodhouse - Seedhouse - PSME - ITRDB CO581
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5336
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5336.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co581-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co581-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co581.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co581.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2003-06-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2003-06-02
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Seedhouse - PSME - ITRDB CO581
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.; Lukas, J.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Seedhouse
+#   Location: Colorado
+#   Northernmost_Latitude: 40.75
+#   Southernmost_Latitude: 40.75
+#   Easternmost_Longitude: -106.85
+#   Westernmost_Longitude: -106.85
+#   Elevation_m: 2377
+#--------------------
+# Data_Collection
+#   Collection_Name: CO581
+#   First_Year: 1539
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## see111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see242_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see242; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see251_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see251; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see252_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see252; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see261_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see261; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see262_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see262; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see271_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see271; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## see122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: see122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	see111_raw	see112_raw	see131_raw	see132_raw	see141_raw	see142_raw	see151_raw	see152_raw	see221_raw	see222_raw	see231_raw	see232_raw	see242_raw	see251_raw	see252_raw	see261_raw	see262_raw	see271_raw	see212_raw	see121_raw	see122_raw
+1539	NA	NA	0.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1540	NA	NA	0.642	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1541	NA	NA	1.024	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1542	NA	NA	0.921	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

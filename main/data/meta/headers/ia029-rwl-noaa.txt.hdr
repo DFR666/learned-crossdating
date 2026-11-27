@@ -1,0 +1,130 @@
+# Duvick - Yellow River State Forest - QUAL - ITRDB IA029
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3186
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3186.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia029-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ia029-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia029.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ia029.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Duvick - Yellow River State Forest - QUAL - ITRDB IA029
+#--------------------
+# Investigators
+#   Investigators: Duvick, D.N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Yellow River State Forest
+#   Location: Iowa
+#   Northernmost_Latitude: 43.18
+#   Southernmost_Latitude: 43.18
+#   Easternmost_Longitude: -91.25
+#   Westernmost_Longitude: -91.25
+#   Elevation_m: 330
+#--------------------
+# Data_Collection
+#   Collection_Name: IA029
+#   First_Year: 1651
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## YRF011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YRF122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YRF122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	YRF011_raw	YRF012_raw	YRF021_raw	YRF022_raw	YRF031_raw	YRF032_

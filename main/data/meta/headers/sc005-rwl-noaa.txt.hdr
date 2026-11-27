@@ -1,0 +1,127 @@
+# Stahle - Francis Beidler Swamp - QULY - ITRDB SC005
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4857
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4857.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sc005-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; sc005-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sc005.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/sc005.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Francis Beidler Swamp - QULY - ITRDB SC005
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Sierzchula, S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Francis Beidler Swamp
+#   Location: South Carolina
+#   Northernmost_Latitude: 33.18
+#   Southernmost_Latitude: 33.18
+#   Easternmost_Longitude: -80.42
+#   Westernmost_Longitude: -80.42
+#   Elevation_m: 12
+#--------------------
+# Data_Collection
+#   Collection_Name: SC005
+#   First_Year: 1639
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus lyrata Walter
+#   Common_Name: overcup oak
+#   Tree_Species_Code: QULY
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FBS02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBR03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBR03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBR03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBR03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBR04C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBR04C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBR05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBR05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS10C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBS18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBS18B; units are 0.01 mm if end-of

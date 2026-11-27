@@ -1,0 +1,112 @@
+# Andreu-Hayles - Ice Cut Dalton Highway - SASP - ITRDB AK175
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/29753
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-29753.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak175-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak175-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak175.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak175.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-05-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-05-13
+#--------------------
+# Title
+#   Study_Name: Andreu-Hayles - Ice Cut Dalton Highway - SASP - ITRDB AK175
+#--------------------
+# Investigators
+#   Investigators: Andreu-Hayles, L.(https://orcid.org/0000-0003-4185-681X); Anchukaitis, K.J.(https://orcid.org/0000-0002-8509-8080); Martin-Fernández, J.; D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: North Slope, Alaska 2010 shrub ring-width data. NOAA Template Raw Measurements file added 2020-07-07.
+#--------------------
+# Publication
+#   Authors: Laia Andreu-Hayles, Benjamin V. Gaglioti, Logan T. Berner, Mathieu Levesque, Kevin J. Anchukaitis, Scott J. Goetz and Rosanne D'Arrigo
+#   Journal_Name: Environmental Research Letters
+#   Published_Title: A narrow window of summer temperatures associated with shrub growth in Arctic Alaska
+#   Published_Date_or_Year: 2020
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1088/1748-9326/ab897f
+#   Full_Citation: Laia Andreu-Hayles, Benjamin V. Gaglioti, Logan T. Berner, Mathieu Levesque, Kevin J. Anchukaitis, Scott J. Goetz and Rosanne D'Arrigo. 2020 in press. A narrow window of summer temperatures associated with shrub growth in Arctic Alaska. Environmental Research Letters.  doi: 10.1088/1748-9326/ab897f
+#   Abstract: Warming in recent decades has triggered shrub expansion in arctic and alpine tundra, which is transforming these temperature-limited ecosystems and altering carbon and nutrient cycles, fire regimes, permafrost stability, land-surface climate-feedbacks, and wildlife habitat. Where and when Arctic shrub expansion happens in the future will depend in part on how different shrub communities respond to warming air temperatures. Here, we analyze a shrub ring-width network of 18 sites consisting of Salix spp. and Alnus viridis growing across the North Slope of Alaska (68-71N; 164-149W) to assess shrub temperature sensitivity and compare radial growth patterns with satellite NDVI (normalized difference vegetation index) data since 1982. All shrub sites and species shared a common year-to-year growth variability despite site differences and had a positive response, ~67% of which were significant (P < 0.05), to daily maximum air temperatures (Tmax) from ca. May 31 (i.e. Tmax ~6 C) to early July (i.e. Tmax ~12 C). Thus, the month of June had the highest shrub growth-temperature sensitivity and this period coincides with the seasonal increase in temperature and an green-up of tundra indicated by both field observations and the seasonal cycle of NDVI (~photosynthetic activity). Nearly all of the sampled shrubs (98%) initiated their growth after 1960, with 74% initiated since 1980. This post-1980 shrub-recruitment pulse coincided with ~2 C warmer June temperatures compared to prior periods and positive trends in shrub basal area increments (BAI) and peak summer NDVI. Significant correlations between shrub growth and peak summer NDVI indicate these radial growth patterns in shrubs reflect a broader trend of enhanced tundra productivity across the North Slope of Alaska.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: PLR-1504134, PLR-1603473, AGS-1502150
+#--------------------
+# Site_Information
+#   Site_Name: Ice Cut Dalton Highway
+#   Location: Alaska
+#   Northernmost_Latitude: 69.0
+#   Southernmost_Latitude: 69.0
+#   Easternmost_Longitude: -148.8
+#   Westernmost_Longitude: -148.8
+#   Elevation_m: 362
+#--------------------
+# Data_Collection
+#   Collection_Name: AK175
+#   First_Year: 1977
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Salix spp.
+#   Common_Name: willow
+#   Tree_Species_Code: SASP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ICA011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICA052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICA052; units are 0.01 mm if 

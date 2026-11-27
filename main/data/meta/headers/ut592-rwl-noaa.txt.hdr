@@ -1,0 +1,125 @@
+# DeRose - Mountain Mahogany All - CRLE - ITRDB UT592
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43757
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43757.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut592-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut592.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut592.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-06
+#--------------------
+# Title
+#   Study_Name: DeRose - Mountain Mahogany All - CRLE - ITRDB UT592
+#--------------------
+# Investigators
+#   Investigators: DeRose, Justin; Ex, Seth; Gardner, Richie; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: DeRose, R. Justin; Ryan Jess; Matthew F Bekker; James A Lutz; Joseph D Birch
+#   Published_Date_or_Year: 2025
+#   Published_Title: Dendrochronology of curl-leaf mountain mahogany (Cercocarpus ledifolius Nutt.)
+#   Journal_Name: Dendrochronologia
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.dendro.2025.126434
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Mountain Mahogany All
+#   Location: Utah
+#   Northernmost_Latitude: 41.81
+#   Southernmost_Latitude: 41.81
+#   Easternmost_Longitude: -111.55
+#   Westernmost_Longitude: -111.55
+#   Elevation_m: 2200
+#--------------------
+# Data_Collection
+#   Collection_Name: UT592
+#   First_Year: 1653
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Cercocarpus ledifolius Nutt.
+#   Common_Name: curlleaf mountain-mahogany
+#   Tree_Species_Code: CRLE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## M1-01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-19C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-19C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M1-19D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M1-19D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## M2-08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: M2-08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker i

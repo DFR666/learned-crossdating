@@ -1,0 +1,127 @@
+# Voelker - Current River Natural Area Update 2 - QUAL - ITRDB MO050
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15268
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15268.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo050-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo050-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo050.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo050.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-05-21
+#--------------------
+# Title
+#   Study_Name: Voelker - Current River Natural Area Update 2 - QUAL - ITRDB MO050
+#--------------------
+# Investigators
+#   Investigators: Voelker, S.L.; Guyette, R.P.; Muzika, R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Current River Natural Area Update 2
+#   Location: Missouri
+#   Northernmost_Latitude: 37.25
+#   Southernmost_Latitude: 37.25
+#   Easternmost_Longitude: -91.27
+#   Westernmost_Longitude: -91.27
+#   Elevation_m: 240
+#--------------------
+# Data_Collection
+#   Collection_Name: MO050
+#   First_Year: 1739
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CRNA05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA30_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA30; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA25_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA25; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA26_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA26; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA29_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA29; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA24_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA24; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRNA28_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRNA28; units are 0.01 mm if end-of-series

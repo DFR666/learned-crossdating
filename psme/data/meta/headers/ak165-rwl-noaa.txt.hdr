@@ -1,0 +1,127 @@
+# Soule - Murphy's Dome - PCMA - ITRDB AK165
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27373
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27373.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak165-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak165-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak165.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak165.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-07-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-07-17
+#--------------------
+# Title
+#   Study_Name: Soule - Murphy's Dome - PCMA - ITRDB AK165
+#--------------------
+# Investigators
+#   Investigators: Soule, Z.; Stewart, A.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Samples taken at tree line atop Murphy's Dome NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Murphy's Dome
+#   Location: Alaska
+#   Northernmost_Latitude: 64.9538
+#   Southernmost_Latitude: 64.9538
+#   Easternmost_Longitude: -148.3586
+#   Westernmost_Longitude: -148.3586
+#   Elevation_m: 877
+#--------------------
+# Data_Collection
+#   Collection_Name: AK165
+#   First_Year: 1971
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-ser

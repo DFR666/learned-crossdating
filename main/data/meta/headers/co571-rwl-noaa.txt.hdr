@@ -1,0 +1,189 @@
+# Woodhouse - Sheep Pen Canyon - PIED - ITRDB CO571
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5337
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5337.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co571-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co571-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co571.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co571.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-22
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Sheep Pen Canyon - PIED - ITRDB CO571
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Brown, P.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Sheep Pen Canyon
+#   Location: Colorado
+#   Northernmost_Latitude: 37.07
+#   Southernmost_Latitude: 37.07
+#   Easternmost_Longitude: -103.27
+#   Westernmost_Longitude: -103.27
+#   Elevation_m: 1580
+#--------------------
+# Data_Collection
+#   Collection_Name: CO571
+#   First_Year: 1837
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## spp011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spp091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spp091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	spp011_raw	spp021_raw	spp041_raw	spp051_raw	spp061_raw	spp071_raw	spp081_raw	spp091_raw
+1837	NA	NA	NA	NA	0.379	NA	NA	NA
+1838	NA	NA	NA	NA	0.486	NA	NA	NA
+1839	NA	NA	NA	NA	0.56	NA	NA	NA
+1840	NA	NA	NA	NA	0.557	NA	NA	NA
+1841	NA	NA	NA	NA	0.388	NA	NA	NA
+1842	NA	NA	NA	NA	0.377	NA	NA	NA
+1843	NA	NA	NA	NA	0.401	NA	NA	NA
+1844	NA	NA	NA	NA	0.447	NA	NA	NA
+1845	NA	NA	NA	NA	0.381	NA	NA	NA
+1846	NA	NA	NA	NA	0.61	NA	NA	NA
+1847	NA	NA	NA	NA	0.535	NA	NA	NA
+1848	NA	NA	NA	NA	0.591	NA	NA	NA
+1849	NA	NA	NA	NA	0.821	NA	NA	NA
+1850	NA	NA	NA	NA	0.607	NA	NA	NA
+1851	NA	NA	NA	NA	0	NA	NA	NA
+1852	NA	NA	NA	NA	1.014	NA	NA	NA
+1853	NA	NA	NA	NA	1.049	NA	NA	NA
+1854	NA	NA	NA	NA	0.993	NA	NA	NA
+1855	NA	NA	NA	NA	0.674	NA	NA	NA
+1856	NA	NA	NA	NA	0.666	NA	NA	NA
+1857	NA	NA	NA	NA	0.91	NA	NA	NA
+1858	NA	NA	NA	NA	0.592	NA	NA	NA
+1859	NA	NA	NA	NA	1.143	NA	NA	NA
+1860	NA	NA	NA	NA	0.835	NA	NA	0.669
+1861	NA	NA	NA	NA	0.38	NA	NA	0.44
+1862	NA	NA	NA	NA	1.05	NA	NA	1.317
+1863	NA	NA	NA	NA	0	NA	NA	0
+1864	NA	NA	NA	NA	1.072	NA	NA	1.467
+1865	NA	NA	NA	NA	1.146	NA	NA	1.489
+1866	NA	NA	NA	NA	0.76	NA	NA	0.807
+1867	NA	NA	NA	NA	0.816	NA	NA	0.796
+1868	NA	NA	NA	NA	0.458	NA	NA	0.565
+1869	NA	NA	NA	NA	0.831	NA	NA	0.822
+1870	NA	NA	NA	NA	0.966	NA	NA	0.956
+1871	NA	NA	NA	NA	0.861	NA	NA	0.809
+1872	NA	NA	NA	NA	1.159	NA	NA	1.215
+1873	NA	NA	NA	NA	0.575	NA	NA	0.654
+1874	NA	NA	NA	NA	0.645	NA	NA	0.853
+1875	NA	NA	NA	NA	0.666	NA	NA	1.159
+1876	NA	NA	NA	NA	0.458	NA	NA	0.583
+1877	NA	NA	NA	NA	0.559	NA	NA	0.774
+1878	NA	NA	NA	NA	1.296	NA	NA	1.651
+1879	NA	NA	NA	NA	0.935	NA	NA	0.614
+1880	NA	NA	NA	NA	0.475	NA	NA	0.541
+1881	NA	NA	NA	NA	0.892	NA	NA	1.154
+1882	NA	NA	NA	NA	0.67	NA	NA	0.569
+1883	NA	NA	NA	NA	0.27	NA	NA	0.119
+1884	NA	NA	NA	NA	0.687	NA	NA	0.637
+1885	NA	NA	NA	NA	0.975	NA	NA	0.857
+1886	NA	NA	NA	NA	0.861	NA	NA	0.895
+1887	NA	NA	NA	NA	1.198	NA	NA	0.848
+1888	NA	NA	NA	NA	0.594	NA	NA	0.581
+1889	NA	NA	NA	NA	0.748	NA	NA	0.857
+1890	NA	NA	NA	NA	0.858	NA	NA	1.031
+1891	NA	NA	NA	NA	0.701	NA	NA	0.982
+1892	NA	NA	NA	NA	0.744	NA	NA	0.842
+1893	NA	NA	NA	NA	0.125	0.99	NA	0.333
+1894	NA	NA	NA	NA	0.476	1.048	NA	0.666
+1895	NA	NA	NA	NA	0.972	2.746	NA	1.328
+1896	NA	NA	NA	NA	0.553	1.127	NA	0.525
+1897	NA	NA	NA	NA	0.546	1.473	NA	0.802
+1898	NA	NA	NA	NA	0.798	1.964	NA	1.114
+1899	NA	NA	NA	NA	0.492	2.065	NA	0.75
+1900	NA	NA	0.559	NA	0.695	2.071	NA	1.271
+1901	NA	NA	0.554	NA	0.602	2.192	NA	0.769
+1902	NA	NA	0.441	NA	0.701	1.812	NA	0.647
+1903	NA	NA	0.411	NA	0.671	2.033	NA	0.746
+1904	NA	NA	0.521	NA	0.491	1.402	NA	0.574
+1905	NA	NA	1.05	NA	0.64	2.364	NA	1.183
+1906	NA	NA	1.03	NA	0.748	1.95	NA	0.797
+1907	NA	NA	1.335	NA	0.5	1.508	NA	0.657
+1908	NA	NA	0.884	NA	0.15	1.183	NA	0.157
+1909	NA	NA	1.543	NA	0.64	3.048	NA	0.873
+1910	NA	1.162	0.961	NA	0.583	1.656	NA	0.385
+1911	NA	1.211	0.824	NA	0.492

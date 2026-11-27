@@ -1,0 +1,118 @@
+# Maxwell - Andrew Johnson Woods Update - QUAL - ITRDB OH007
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30580
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30580.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh007-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; oh007-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh007.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/oh007.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-07-01
+#--------------------
+# Title
+#   Study_Name: Maxwell - Andrew Johnson Woods Update - QUAL - ITRDB OH007
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Matheus, T.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: This is an update to ITRDB OH001, many of the trees were the exact same that Ed Cook collected. Cores with ID's beginning with AJW are the OH007 Maxwell and Matheus collection; Cores with ID's beginning with 124 are the original Cook OH001 measuremnts. NOAA Template Raw Measurements file added 2020-09-03.
+#--------------------
+# Publication
+#   Authors: Trevis J. Matheus and Justin T. Maxwell
+#   Journal_Name: Physical Geography
+#   Published_Title: Placing modern droughts in historical context in the Ohio Valley using tree-rings
+#   Published_Date_or_Year: 2018
+#   Volume: 39
+#   Pages: 343-353
+#   Issue: 4
+#   Report_Number: 
+#   DOI: 10.1080/02723646.2018.1426166
+#   Full_Citation: None
+#   Abstract: The temporal variability and severity of pre-instrument record summer droughts in the Ohio River Valley (Illinois, Indiana, and Ohio, USA) are not well understood. This study attempts to help fill this gap in Ohio Valley drought knowledge by using tree-ring chronologies from Illinois, Indiana, and Ohio to reconstruct summer (June through August) PDSI. We found that recent meteorological droughts of 1988 and 2012 are not unusual in the context of those reconstructed for the interval of 1680-2012. Droughts prior to 1895 (when the instrument-based record began) were more severe and lasted, on average, 1.5 times longer than those after 1895. The North American Drought Atlas represents droughts well for this region, but we found that drought severity was not homogeneous across the three sites. This indicates drought in the Ohio River Valley should be examined at a sub-regional level and suggests a need for a finer spatial representation of tree-ring chronologies in the Ohio Valley. Given the context of historical drought variability, the reconstructions suggest this region should be prepared for droughts that may be more severe and longer lasting than those recently observed.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Andrew Johnson Woods
+#   Location: Ohio
+#   Northernmost_Latitude: 40.88
+#   Southernmost_Latitude: 40.88
+#   Easternmost_Longitude: -81.75
+#   Westernmost_Longitude: -81.75
+#   Elevation_m: 200
+#--------------------
+# Data_Collection
+#   Collection_Name: OH007
+#   First_Year: 1626
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## AJW01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AJW09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AJW09B_raw	total ring width,,,mi

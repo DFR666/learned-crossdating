@@ -1,0 +1,138 @@
+# Larson - Pavick - QUSP - ITRDB WI047
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33949
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33949.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi047-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi047-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi047.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi047.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-03
+#--------------------
+# Title
+#   Study_Name: Larson - Pavick - QUSP - ITRDB WI047
+#--------------------
+# Investigators
+#   Investigators: Larson, E.R.(https://orcid.org/0000-0001-6628-1659); Allen, S.A.; Underwood, C.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Oak ring width data from the Driftless Area of southwest Wisconsin and northeast Iowa, USA, sampled from living oak trees, remnants, and archeological beams. NOAA Template Raw Measurements file added 2021-10-19.
+#--------------------
+# Publication
+#   Authors: Larson, Evan R., Sara A. Allen, Chris A. Underwood
+#   Journal_Name: Progress in Physical Geography
+#   Published_Title: The Driftless Oaks: A new network of tree-ring chronologies to improve regional perspectives of drought in the Upper Midwest, USA
+#   Published_Date_or_Year: 2021
+#   Volume: 45
+#   Pages: 375-406
+#   Issue: 3
+#   Report_Number: 
+#   DOI: 10.1177/0309133320960670
+#   Full_Citation: None
+#   Abstract: New and updated multi-century tree-ring chronologies from living oak trees, remnants, and archeological beams from across the Driftless Area of southwest Wisconsin and northeast Iowa, USA, were developed to fill a spatial gap in the network of available tree-ring chronologies. We produced a robust 303-year summer drought reconstruction (June-August Palmer's Modified Drought Index (PMDI): r2 = 0.45) that identified clusters of extreme droughts and pluvials (PMDI <= -4.0 or >= 4.0) in the early 1700s and more even distributions of drought conditions, with the exception of the post 1930s period when drought became relatively infrequent. Compared to the Living Blended Drought Atlas (LBDA) and the North American Drought Atlas (NADA), our reconstruction more accurately represented moderate moisture conditions across the Driftless Area, the NADA and LBDA more closely represented extreme pluvials, and our reconstruction and the LBDA better represented extreme drought years. The three reconstructions largely captured the same high-frequency variability in drought conditions and differed most at low frequencies. Significant correlations were identified between our reconstruction and corn (r = 0.30, n = 91, p = 0.002) and soybean (r = 0.25, n  = 81, p = 0.012) yields, with the strength of the correlations increasing over recent decades suggesting a tighter coupling of interannual climate variability and crop productivity in the region. Superposed epoch analyses indicated significantly wetter conditions in the Driftless Area two years after major volcanic eruptions. In the context of long-term climatic variability, the Driftless Oaks drought reconstruction demonstrated that drought and pluvial conditions more extreme than those experienced during the instrumental record have occurred in the past.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pavick
+#   Location: Wisconsin
+#   Northernmost_Latitude: 43.516
+#   Southernmost_Latitude: 43.516
+#   Easternmost_Longitude: -90.435
+#   Westernmost_Longitude: -90.435
+#   Elevation_m: 343
+#--------------------
+# Data_Collection
+#   Collection_Name: WI047
+#   First_Year: 1909
+#   Last_Year: 2014
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PVK001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PVK001B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK001B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PVK002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PVK002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PVK003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PVK004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PVK004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	PVK001A_raw	PVK001B_raw	PVK002A_raw	PVK002B_raw	PVK003A_raw	PVK004A_raw
+1909	2.511	NA	NA	NA	3.423	NA
+1910	1.504	NA	NA	NA	2.578	NA
+1911	1.353	NA	NA	NA	2.73	NA
+1912	1.426	NA	NA	NA	3.93	NA
+1913	1.909	NA	NA	NA	2.763	NA
+1914	2.057	NA	NA	NA	4.823	6.382
+1915	1.318	NA	NA	NA	3.919	4.262
+1916	1.185	NA	NA	NA	2.363	2.697
+1917	1.088	NA	NA	NA	3.852	4.669
+1918	1.176	NA	NA	NA	2.729	3.336
+1919	1.131	NA	NA	4.049	2.705	2.932
+1920	0.962	NA	NA	2.439	2.012	2.48
+1921	0.925	NA	NA	3.588	2.235	2.997
+1922	0.846	NA	NA	0.715	1.693	2.973
+1923	0.9	NA	NA	0.741	0.974	1.399
+1924	0.668	NA	NA	0.681	1.332	1.651
+1925	0.871	NA	NA	0.685	1.179	1.977
+1926	0.65	1.013	NA	0.484	0.89	1.961
+1927	0.645	1.222	NA	0.521	1.114	1.839
+1928	0.782	1.245	NA	0.689	0.783	1.375
+1929	0.773	1.256	NA	0.768	0.761	1.279
+1930	0.884	1.306	NA	0.773	0.995	1.22
+1931	0.898	0.823	NA	0.503	0.635	0.746
+1932	0.412	0.796	NA	0.381	1.31	1.01
+1933	0.702	1.053	NA	0.62	1.587	1.278
+1934	0.703	0

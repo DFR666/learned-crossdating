@@ -1,0 +1,137 @@
+# Stevenson - Water Plant - QUPA - ITRDB OK042
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/19645
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-19645.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok042-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok042-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok042.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok042.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-12-16
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-12-16
+#--------------------
+# Title
+#   Study_Name: Stevenson - Water Plant - QUPA - ITRDB OK042
+#--------------------
+# Investigators
+#   Investigators: Stevenson, D.; Hallgren, S.; Anderson, K.; Anderson, C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Water Plant
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.5
+#   Southernmost_Latitude: 35.5
+#   Easternmost_Longitude: -96.0
+#   Westernmost_Longitude: -96.0
+#   Elevation_m: 196
+#--------------------
+# Data_Collection
+#   Collection_Name: OK042
+#   First_Year: 1950
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus palustris Muenchh.
+#   Common_Name: pin oak
+#   Tree_Species_Code: QUPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LDF4001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4003C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4003C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4015A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4015A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4015B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4015B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4015C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4015C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LDF4015D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LDF4015D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	LDF4001_raw	LDF4002_raw	LDF4003_raw	LDF4004_raw	LDF4005_raw	LDF4006_raw	LDF4007_raw	LDF4009_raw	LDF4010_raw	LDF4011_raw	LDF4003A_raw	LDF4003B_raw	LDF4003C_raw	LDF4015A_raw	LDF4015B_raw	LDF4015C_raw	LDF4015D_raw
+1950	NA	NA	5.396	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1951	NA	NA	2.362	NA	NA	5.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1952	NA	NA	2.057	NA	NA	4.577	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1953	NA	NA	2.323	5.358	NA	4.192	NA	NA	NA	NA	NA	NA	NA	5.188	6.035	NA	NA
+1954	NA	NA	2.547	4.361	NA	5.113	NA	NA	NA	NA	NA	NA	NA	4.744	6.03	4.99	NA
+1955	NA	NA	2.704	3.304	NA	5.401	NA	NA	NA	NA	NA	NA	NA	4.73	5.911	5.97	NA
+1956	NA	NA	4.497	3.592	NA	3.516	NA	NA	NA	NA	NA	NA	NA	5.366	4.568	4.5	NA
+1957	NA	NA	1.966	4.228	NA	6.22	NA	NA	NA	NA	NA	NA	NA	6.615	5.864	5.532	NA
+1958	NA	NA	4.985	2.92	NA	6.431	NA	NA	NA	NA	NA	NA	NA	13.121	13.43	9.538	NA
+1959	NA	NA	4.57	4.911	NA	5.051	NA	NA	NA	NA	NA	NA	NA	12.194	12.822	10.987	NA
+1960	NA	NA	3.582	5.78	5.581	3.81	NA	NA	NA	NA	NA	NA	NA	9.546	8.51	8.323	5.581
+1961	NA	NA	1.965	4.26	3.7	2.71	NA	3.841	NA	3.773	NA	NA	NA	5.751	5.45	4.518	3.7
+1962	NA	NA	1.922	3.223	3.99	2.707	4.961	3.536	NA	3.597	NA	NA	NA	4.986	5.227	5.064	3.99
+1963	NA	NA	1.913	1.724	2.861	2.087	3.426	2.0

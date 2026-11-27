@@ -1,0 +1,135 @@
+# Wager - Big Cottonwood East - Days Fork - PSME - ITRDB UT566
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37962
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37962.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut566-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut566.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut566.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-04-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-04-17
+#--------------------
+# Title
+#   Study_Name: Wager - Big Cottonwood East - Days Fork - PSME - ITRDB UT566
+#--------------------
+# Investigators
+#   Investigators: Wager, David J.; DeRose, R. Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Wager, David J; F A Baker
+#   Published_Date_or_Year: 2003
+#   Published_Title: Potential effects of ozone, climate, and spruce budworm on Douglas-fir growth in the Wasatch Mountains
+#   Journal_Name: Can. J. For. Res.
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1139/x02-211
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Big Cottonwood East - Days Fork
+#   Location: Utah
+#   Northernmost_Latitude: 40.639
+#   Southernmost_Latitude: 40.639
+#   Easternmost_Longitude: -111.629
+#   Westernmost_Longitude: -111.629
+#   Elevation_m: 2250
+#--------------------
+# Data_Collection
+#   Collection_Name: UT566
+#   First_Year: 1912
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DAY-02E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-02E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-02W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-02W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-03E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-03E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-03W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-03W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-04E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-04E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-04W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-04W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-05E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-05E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-05W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-05W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-06E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-06E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-07W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-07W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-08E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-08E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-08W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-08W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-09E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-09E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-09W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-09W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAY-10W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAY-10W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	DAY-02E_raw	DAY-02W_raw	DAY-03E_raw	DAY-03W_raw	DAY-04E_raw	DAY-04W_raw	DAY-05E_raw	DAY-05W_raw	DAY-06E_raw	DAY-06W_raw	DAY-07E_raw	DAY-07W_raw	DAY-08E_raw	DAY-08W_raw	DAY-09E_raw	DAY-09W_raw	DAY-10E_raw	DAY-10W_raw
+1912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.565	NA	NA
+1913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.412	NA	NA
+1914	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.365	NA	NA
+1915	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.181	NA	NA
+1916	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.98	NA	NA
+1917	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.249	NA	NA
+1918	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.607	NA	NA
+1919	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.651	NA	NA
+1920	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.018	NA	NA
+1921	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.464	NA	NA
+1922	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.109	NA	NA
+1923	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	

@@ -1,0 +1,119 @@
+# Voelker - Bon Femme Creek - QUMA - ITRDB MO048
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15254
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15254.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo048-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo048-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo048.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo048.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-05-16
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-05-16
+#--------------------
+# Title
+#   Study_Name: Voelker - Bon Femme Creek - QUMA - ITRDB MO048
+#--------------------
+# Investigators
+#   Investigators: Voelker, S.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Cores Stored at:
+# # Oregon State University
+# # 
+# # These cores were taken to measure growth rates, wood anatomy and stable 
+# # isotope measurements from dominant and co-dominant trees across tree 
+# # ages. Two cores were taken for each tree but in most cases only one 
+# # was measured for ring-widths. The other was destructively sampled for 
+# # stable isotope measurements. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Voelker, Steven L., Paul-Emile Noirot-Cosson, Michael C. Stambaugh, Erin R. McMurry, Frederick C. Meinzer, Barbara Lachenbruch, and Richard P. Guyette
+#   Journal_Name: Ecological Monographs
+#   Published_Title: Spring temperature responses of oaks are synchronous with  North Atlantic conditions during the last deglaciation
+#   Published_Date_or_Year: 2012
+#   Volume: 82
+#   Pages: 169-187
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.1890/11-0848.1
+#   Full_Citation: 
+#   Abstract: Paleoclimate proxies based on the measurement of xylem cell anatomy have rarely been developed across the temperature range of a species or applied to wood predating the most recent millennium. Here we describe wood anatomy-based proxies for spring temperatures in central North America from modern bur oaks (Quercus macrocarpa Michx.). The strong coherence of temperature signals across the species range supports the use of these proxies across thousands of years of climatic change. We also used 79 subfossil oak log cross sections from northern Missouri, 14C-dated to 9.9 - 3.63 ka (ka is 1000 cal yr BP), to assess the frequency of oak deposition into alluvial sediments and a subset of these oaks for a wood anatomy-based reconstruction of spring paleotemperatures. Temperatures during the Younger Dryas cold period (YD) were up to 3.5°C lower than modern temperatures for that region, equivalent to or lower than those experienced at the northern edge of the modern species range. Compared to extant oaks growing at much higher [CO2], subfossil oaks had greater vessel frequencies. Besides very low theoretical (or estimated) xylem conductivity near the beginning of the oak record near 13.6 ka, vessel frequencies greater than modern trees compensated for reduced vessel dimensions so that theoretical xylem conductivity was consistently above that of modern trees at the cold northern sites. Significant correlations were found between the frequency of 14C-dated oaks and either d18O from the NGRIP (North Greenland Ice Core Project) ice core or from the Cariaco grayscale marine-sediment record from the southern Caribbean sea. Oak deposition into alluvial sediments during the YD was significantly lower than expected given the average sample depth of oaks from 9.9 to 13.6 ka. Reduced oak deposition during the YD suggests that an abrupt shift in climate reduced oak populations across the region and/or changed the rates of channel movement across drainages.# 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Bon Femme Creek
+#   Location: Missouri
+#   Northernmost_Latitude: 38.835
+#   Southernmost_Latitude: 38.835
+#   Easternmost_Longitude: -92.305
+#   Westernmost_Longitude: -92.305
+#   Elevation_m: 190
+#--------------------
+# Data_Collection
+#   Collection_Name: MO048
+#   First_Year: 1824
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BFC051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Bas211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Bas211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC060_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC060; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC070_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC070; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BFC081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BFC081; units are

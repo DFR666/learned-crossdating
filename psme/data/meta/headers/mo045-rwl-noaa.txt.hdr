@@ -1,0 +1,127 @@
+# Stambaugh - Missouri Ozark Forest Ecosystem Project - PIEC - ITRDB MO045
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4961
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4961.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo045-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo045-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo045.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo045.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-01-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-01-14
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Missouri Ozark Forest Ecosystem Project - PIEC - ITRDB MO045
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Guyette, R.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Missouri Ozark Forest Ecosystem Project
+#   Location: Missouri
+#   Northernmost_Latitude: 37.15
+#   Southernmost_Latitude: 37.15
+#   Easternmost_Longitude: -91.08
+#   Westernmost_Longitude: -91.08
+#   Elevation_m: 280
+#--------------------
+# Data_Collection
+#   Collection_Name: MO045
+#   First_Year: 1616
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## mf4007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf6009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf6009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4015_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4015; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf4014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf4014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf6006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf6006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf5007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf5007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mf3013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mf3013; units are 0.01 m

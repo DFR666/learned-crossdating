@@ -1,0 +1,129 @@
+# Woodhouse - Plug Hat Butte Update - PIED - ITRDB CO699
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44560
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44560.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co699-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co699.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co699.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-03-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-03-27
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Plug Hat Butte Update - PIED - ITRDB CO699
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.; Losleben, M.L.; Tintor, W.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: this is an update of CO616
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 2002060
+#--------------------
+# Site_Information
+#   Site_Name: Plug Hat Butte
+#   Location: Colorado
+#   Northernmost_Latitude: 40.78
+#   Southernmost_Latitude: 40.78
+#   Easternmost_Longitude: -108.967
+#   Westernmost_Longitude: -108.967
+#   Elevation_m: 2133
+#--------------------
+# Data_Collection
+#   Collection_Name: CO699
+#   First_Year: 1443
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PLU030A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU030A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU031A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU031A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU031B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU031B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU032A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU032A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU032B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU032B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU034A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU034A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU034B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU034B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU035A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU035A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU035B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU035B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU036A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU036A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU036B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU036B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU037A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU037A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU037B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU037B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU038A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU038A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU038B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU038B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU039A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU039A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU039B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU039B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU040A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU040A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU040B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU040B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU041A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU041A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU041B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU041B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLU042A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLU042A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	PLU030A1_raw	PLU031A1_raw	PLU031B1_raw	PLU032A1_raw	PLU032B1_raw	PLU034A1_raw	PLU034B1_raw	PLU035A1_raw	PLU035B1_raw	PLU036A1_raw	PLU036B1_raw	PLU037A1_raw	PLU037B1_raw	PLU038A1_raw	PLU038B1_raw	PLU039A1_raw	PLU039B1_raw	PLU040A1_raw	PLU040B1_raw	PLU041A1_raw	PLU041B1_raw	PLU042A1_raw
+1443	0.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+14

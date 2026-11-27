@@ -1,0 +1,127 @@
+# Carroll - Page Mountain - CHLA - ITRDB OR081
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2928
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2928.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or081-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or081-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or081.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or081.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-03-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-03-21
+#--------------------
+# Title
+#   Study_Name: Carroll - Page Mountain - CHLA - ITRDB OR081
+#--------------------
+# Investigators
+#   Investigators: Carroll, A.L.; Jules, E.S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Page Mountain
+#   Location: Oregon
+#   Northernmost_Latitude: 42.0
+#   Southernmost_Latitude: 42.0
+#   Easternmost_Longitude: -123.57
+#   Westernmost_Longitude: -123.57
+#   Elevation_m: 1070
+#--------------------
+# Data_Collection
+#   Collection_Name: OR081
+#   First_Year: 1420
+#   Last_Year: 2000
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Chamaecyparis lawsoniana (A. Murray bis) Parl.
+#   Common_Name: Port Orford cedar
+#   Tree_Species_Code: CHLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## POK691a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POK691a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POK630a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POK630a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POK631a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POK631a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POK628a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POK628a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POK065a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POK065a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L103732a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L103732a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L103697a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L103697a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E2066196_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E2066196; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E2064096_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E2064096; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E206T15c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E206T15c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P199002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P199002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P1990010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P1990010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P1490036_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P1490036; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E220006b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E220006b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E215014b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E215014b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E214007B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E214007B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E211002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E211002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E210011a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E210011a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## E210002b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: E210002b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L301015b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L301015b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L100003a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L100003a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L1033829_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L1033829; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L1033646_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L1033646; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L1033637_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: L1033637; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## L1033629_raw	total ring width,,,millimeter,,tree ring,,,N,Tree I

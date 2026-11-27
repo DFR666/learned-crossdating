@@ -1,0 +1,129 @@
+# Beier - Poison Cove Bog - CHNO - ITRDB AK157
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/23053
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-23053.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak157-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak157-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak157.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak157.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2017-11-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2017-11-08
+#--------------------
+# Title
+#   Study_Name: Beier - Poison Cove Bog - CHNO - ITRDB AK157
+#--------------------
+# Investigators
+#   Investigators: Beier, C.M.; Sink, S.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Colin M. Beier, Scott E. Sink, Paul E. Hennon, David V. D’Amore, Glenn P. Juday
+#   Journal_Name: Canadian Journal of Forest Research
+#   Published_Title: Twentieth-century warming and the dendroclimatology of declining yellow-cedar forests in southeastern Alaska
+#   Published_Date_or_Year: 2008
+#   Volume: 38
+#   Pages: 1319-1334
+#   Issue: 6
+#   Report_Number: 
+#   DOI: 10.1139/X07-240
+#   Full_Citation: None
+#   Abstract: Decline of yellow-cedar (Chamaecyparis nootkatensis ((D. Don) Spach) has occurred on 200 000 ha of temperate rainforests across southeastern Alaska. Because declining forests appeared soon after the Little Ice Age and are limited mostly to low elevations (whereas higher elevation forests remain healthy), recent studies have hypothesized a climatic mechanism involving early dehardening, reduced snowpack, and freezing injury. This hypothesis assumes that a specific suite of microclimatic conditions occurs during late winter and declining cedar populations across the region have responded similarly to these conditions. Based on the first geographically extensive tree ring chronologies constructed for southeastern Alaska, we tested these assumptions by investigating regional climatic trends and the growth responses of declining cedar populations to this climatic variation. Warming winter trends were observed for southeastern Alaska, resulting in potentially injurious conditions for yellow-cedar due to reduced snowfall and frequent occurrence of severe thaw-freeze events. Declining cedar forests shared a common regional chronology for which late-winter weather was the best predictor of annual growth of surviving trees. Overall, our findings verify the influence of elevational gradients of temperature and snow cover on exposure to climatic stressors, support the climatic hypothesis across large spatial and temporal scales, and suggest cedar decline may expand with continued warming.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Poison Cove Bog
+#   Location: Alaska
+#   Northernmost_Latitude: 57.5306
+#   Southernmost_Latitude: 57.5306
+#   Easternmost_Longitude: -135.5833
+#   Westernmost_Longitude: -135.5833
+#   Elevation_m: 64
+#--------------------
+# Data_Collection
+#   Collection_Name: AK157
+#   First_Year: 1700
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Chamaecyparis nootkatensis (D. Don) Spach
+#   Common_Name: Alaska yellow-cedar
+#   Tree_Species_Code: CHNO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## poi2t43a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t43a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t40a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t40a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t47a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t47a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t39a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t39a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t42a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t42a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t41a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t41a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t45a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t45a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t44a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t44a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t46a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t46a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## poi2t38a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: poi2t38a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	poi2t43a_raw	poi2t40a_raw	poi2t47a_raw	poi2t39a_raw	poi2t42a_raw	poi2t41a_raw	poi2t45a_raw	poi2t44a_raw	poi2t46a_raw	poi2t38a_raw
+1700	NA	NA	0.37	NA	0.095	NA	NA	NA	NA	0.486
+1701	NA	NA	0.342	NA	0.119	NA	NA	NA	NA	0.443
+1702	NA	NA	0.315	NA	0.166	NA	NA	NA	NA	0.422
+1703	NA	NA	0.224	NA	0.211	NA	NA	NA	NA	0.337
+1704	NA	NA	0.147	NA	0.152	NA	NA	NA	NA	0.377
+1705	NA	NA	0.152	NA	0.142	NA	NA	NA	NA	0.381
+1706	NA	NA	0.098	NA	0.092	NA	NA	NA	NA	0.357
+1707	NA	NA	0.089	NA	0.118	NA	NA	NA	NA	0.343
+1708	NA	NA	0.11	NA	0.093	NA	NA	NA	NA	0.392
+1709	NA	NA	0.134	NA	0.176	NA	NA	NA	NA	0.383
+1710	NA	NA	0.174	NA	0.247	NA	NA	NA	NA	0.563
+1711	NA	NA	0.154	NA	0.21	NA	NA	NA	NA	0.437
+1712	NA	NA	0.095	NA	0.

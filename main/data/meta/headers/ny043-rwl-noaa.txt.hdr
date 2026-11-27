@@ -1,0 +1,137 @@
+# Stewart - Crooked Lake - PIST - ITRDB NY043
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16777
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16777.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny043-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ny043-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny043.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ny043.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-04-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-04-09
+#--------------------
+# Title
+#   Study_Name: Stewart - Crooked Lake - PIST - ITRDB NY043
+#--------------------
+# Investigators
+#   Investigators: Stewart, A.K.; Serviss, S.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:
+# # Climatology - precipitation analyses
+# # 
+# # Detrending:
+# # Negative exponontial or linear regression with negative or 0 slope
+# # 
+# # Cores Stored at:
+# # St. Lawrence University Tree-Ring Laboratory (Department of Geology, Brown Hall)
+# # 
+# # Reference:
+# # Serviss, S. and Stewart, A.K. 2014. 
+# # Chronology development and climate response of Pinus strobus, Crooked Lake, Adirondacks, NY:  
+# # april showers bring narrow rings? 
+# # NE Geological Society of America, Abstracts with Programs, v 46, n 2. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Crooked Lake
+#   Location: New York
+#   Northernmost_Latitude: 44.3449
+#   Southernmost_Latitude: 44.3449
+#   Easternmost_Longitude: -74.7389
+#   Westernmost_Longitude: -74.7389
+#   Elevation_m: 455
+#--------------------
+# Data_Collection
+#   Collection_Name: NY043
+#   First_Year: 1916
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus strobus L.
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CL001a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL001a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL001b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL001b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL002b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL002b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL003a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL003a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL003b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL003b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL004b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL004b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL005a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL005a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL005b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL005b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL006a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL006a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL006b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL006b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL007a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL007a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL007b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL007b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL008a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL008a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL008b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL008b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL009a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL009a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL010a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL010a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL010b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL010b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL011a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL011a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL011b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL011b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL012a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL012a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CL012b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CL012b; units are 0.01 mm if end-of-series marker is 999 and 0.001 m

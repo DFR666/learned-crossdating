@@ -1,0 +1,127 @@
+# Hughes - Baker Lake - LALY - ITRDB MT115
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3563
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3563.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt115-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt115-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt115.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt115.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-06-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-06-03
+#--------------------
+# Title
+#   Study_Name: Hughes - Baker Lake - LALY - ITRDB MT115
+#--------------------
+# Investigators
+#   Investigators: Hughes, M.K.(https://orcid.org/0000-0003-1062-3167); Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Brown, P.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08. NOAA Template Chronology files added 2019-05-03.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Baker Lake
+#   Location: Montana
+#   Northernmost_Latitude: 45.88
+#   Southernmost_Latitude: 45.88
+#   Easternmost_Longitude: -114.27
+#   Westernmost_Longitude: -114.27
+#   Elevation_m: 2680
+#--------------------
+# Data_Collection
+#   Collection_Name: MT115
+#   First_Year: 12
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Larix lyallii Parl.
+#   Common_Name: subalpine larch
+#   Tree_Species_Code: LALY
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BA206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA206B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA206B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA206D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA206D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA210E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA210E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA213A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA213A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA213B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA213B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA213C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA213C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA214B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA214B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA214D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA214D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA215B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA215B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA217A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA217A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA227A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA227A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA227B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA227B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA229A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA229A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA229B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA229B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA229C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA229C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA245B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA245B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA246A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA246A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA246B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA246B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA2421_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA2421; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA2441_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA2441; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA2442_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BA2442; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BA2622_raw	total ring width,,,millimeter,,t

@@ -1,0 +1,112 @@
+# Cahoon - Tanana Valley - PPTR - ITRDB AK160
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/23632
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-23632.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak160-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak160-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak160.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak160.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2018-03-05
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2018-03-05
+#--------------------
+# Title
+#   Study_Name: Cahoon - Tanana Valley - PPTR - ITRDB AK160
+#--------------------
+# Investigators
+#   Investigators: Cahoon, S.; Sullivan, P.F.; Brownlee, A.H.; Pattison, R.; Andersen, H.-E.; Legner, K.; Hollingsworth, T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Sean M. P. Cahoon, Patrick F. Sullivan, Annalis H. Brownlee, Robert R. Pattison, Hans‐Erik Andersen, Kate Legner, Teresa N. Hollingsworth
+#   Journal_Name: Ecology
+#   Published_Title: Contrasting drivers and trends of coniferous and deciduous tree growth in interior Alaska
+#   Published_Date_or_Year: 2018
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1002/ecy.2223
+#   Full_Citation: None
+#   Abstract: The boreal biome represents approximately one third of the world's forested area and plays an important role in global biogeochemical and energy cycles. Numerous studies in boreal Alaska have concluded that growth of black and white spruce is declining as a result of temperature‐induced drought stress. The combined evidence of declining spruce growth and changes in the fire regime that favor establishment of deciduous tree species has led some investigators to suggest the region may be transitioning from dominance by spruce to dominance by deciduous forests and/or grasslands. Although spruce growth trends have been extensively investigated, few studies have evaluated long‐term radial growth trends of the dominant deciduous species (Alaska paper birch and trembling aspen) and their sensitivity to moisture availability. We used a large and spatially extensive sample of tree cores from interior Alaska to compare long‐term growth trends among contrasting tree species (white and black spruce vs. birch and aspen). All species showed a growth peak in the mid‐1940s, although growth following the peak varied strongly across species. Following an initial decline from the peak, growth of white spruce showed little evidence of a trend, while black spruce and birch growth showed slight growth declines from ~1970 to present. Aspen growth was much more variable than the other species and showed a steep decline from ~1970 to present. Growth of birch, black and white spruce was sensitive to moisture availability throughout most of the tree‐ring chronologies, as evidenced by negative correlations with air temperature and positive correlations with precipitation. However, a positive correlation between previous July precipitation and aspen growth disappeared in recent decades, corresponding with a rise in the population of the aspen leaf miner (Phyllocnistis populiella), an herbivorous moth, which may have driven growth to a level not seen since the early 20th century. Our results provide important historical context for recent growth and raise questions regarding competitive interactions among the dominant tree species and exchanges of carbon and energy in the warming climate of interior Alaska.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tanana Valley
+#   Location: Alaska
+#   Northernmost_Latitude: 63.9846
+#   Southernmost_Latitude: 63.9846
+#   Easternmost_Longitude: -144.2539
+#   Westernmost_Longitude: -144.2539
+#   Elevation_m: 200
+#--------------------
+# Data_Collection
+#   Collection_Name: AK160
+#   First_Year: 1825
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Populus tremuloides Michx.
+#   Common_Name: quaking aspen
+#   Tree_Species_Code: PPTR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BCEFPt01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCEFPt15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCEFPt15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if e

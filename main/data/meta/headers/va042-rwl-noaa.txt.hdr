@@ -1,0 +1,130 @@
+# Hedrick - Price Mountain - PIPU - ITRDB VA042
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33754
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33754.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va042-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va042-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va042.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va042.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-26
+#--------------------
+# Title
+#   Study_Name: Hedrick - Price Mountain - PIPU - ITRDB VA042
+#--------------------
+# Investigators
+#   Investigators: Hedrick, N.G.; Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Table Mountain pine included in this data set were impacted by a timber harvest in the late 1960s, and an ice storm in 1994. NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture Forest Service
+#   Grant: NIFA MSP 2018-38413-28144
+#--------------------
+# Site_Information
+#   Site_Name: Price Mountain 2
+#   Location: Virginia
+#   Northernmost_Latitude: 37.187222
+#   Southernmost_Latitude: 37.187222
+#   Easternmost_Longitude: -80.483056
+#   Westernmost_Longitude: -80.483056
+#   Elevation_m: 675
+#--------------------
+# Data_Collection
+#   Collection_Name: VA042
+#   First_Year: 1921
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus pungens Lamb.
+#   Common_Name: Table Mountain pine
+#   Tree_Species_Code: PIPU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FBTM11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FBTM09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FBTM09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	FBTM11B_raw	FBTM02B_raw	FBTM17A_raw	FBTM10A_raw	FBTM23A_raw	FBTM20A_raw	FBTM01A_raw	FBTM14A_raw	FBTM15B_raw	FBTM19A_raw	FBTM18B_raw	FBTM08A_raw	FBTM04A_raw	FBTM03B_raw	FBTM05B_raw	FBTM22B_raw	FBTM12B_raw	FBTM13B_raw	FBTM07B_raw	FBTM09B_raw
+1921	NA	NA	NA	NA	NA	NA	NA	3.956	NA	NA	6.416	NA	2.668	NA	NA	3.058	NA	NA	NA	NA
+1922	NA	NA	NA	NA	NA	NA	NA	2.794	NA	NA	5.616	NA	1.802	NA	NA	2.714	NA	NA	1.902	NA
+1923	NA	NA	NA	NA	NA	NA	NA	2.806	NA	NA	4.67	NA	1.552	NA	NA	2.616	NA	NA	1.62	NA
+1924	NA	NA	NA	NA	N

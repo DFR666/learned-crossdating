@@ -1,0 +1,131 @@
+# Stahle - Chickahominy River - TADI - ITRDB VA022
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4829
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4829.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va022-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va022-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va022.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va022.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stahle - Chickahominy River - TADI - ITRDB VA022
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Chickahominy River
+#   Location: Virginia
+#   Northernmost_Latitude: 37.38
+#   Southernmost_Latitude: 37.38
+#   Easternmost_Longitude: -76.93
+#   Westernmost_Longitude: -76.93
+#   Elevation_m: 8
+#--------------------
+# Data_Collection
+#   Collection_Name: VA022
+#   First_Year: 1662
+#   Last_Year: 1984
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Taxodium distichum (L.) Rich.
+#   Common_Name: baldcypress
+#   Tree_Species_Code: TADI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CHI01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CHI18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CHI18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	CHI01B_raw	CHI02B_raw	CHI03A_raw	CHI04A_raw	CHI05A_raw	CHI05B_raw	CHI06A_raw	CHI06B_raw	CHI08A_raw	CHI08B_raw	CHI09A_raw	CHI09B_raw	CHI10B_raw	CHI11A_raw	CHI13A_raw	CHI13B_raw	CHI14A_raw	CHI14B_raw	CHI15A_raw	CHI16A_raw	CHI17A_raw	CHI18A_raw
+1662	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.13	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1663	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.34	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1664	NA	NA	NA	NA	N

@@ -1,0 +1,131 @@
+# Fritts - Kassler - PIPO - ITRDB CO030
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3272
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3272.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co030-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co030-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co030.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co030.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Fritts - Kassler - PIPO - ITRDB CO030
+#--------------------
+# Investigators
+#   Investigators: Fritts, H.C.; Holmes, R.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Kassler
+#   Location: Colorado
+#   Northernmost_Latitude: 39.45
+#   Southernmost_Latitude: 39.45
+#   Easternmost_Longitude: -105.13
+#   Westernmost_Longitude: -105.13
+#   Elevation_m: 1828
+#--------------------
+# Data_Collection
+#   Collection_Name: CO030
+#   First_Year: 1690
+#   Last_Year: 1964
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 421411_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421411; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421412_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421412; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421431_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421431; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421432_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421432; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421451_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421451; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421452_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421452; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421461_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421461; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421462_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421462; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421591_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421591; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421592_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421592; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421621_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421621; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421622_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421622; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421641_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421641; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421642_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421642; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421661_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421661; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421662_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421662; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421681_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421681; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421682_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421682; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421701_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421701; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421702_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421702; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421721_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421721; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 421722_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 421722; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	421411_raw	421412_raw	421431_raw	421432_raw	421451_raw	421452_raw	421461_raw	421462_raw	421591_raw	421592_raw	421621_raw	421622_raw	421641_raw	421642_raw	421661_raw	421662_raw	421681_raw	421682_raw	421701_raw	421702_raw	421721_raw	421722_raw
+1690	0.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1691	0.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1692	0.93	NA	NA	NA	NA	

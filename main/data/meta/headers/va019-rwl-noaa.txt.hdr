@@ -1,0 +1,127 @@
+# Lawrence - Charlottesville Mt. Jefferson (Observatory Hill) - QUPR - ITRDB VA019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3873
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3873.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va019-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va019-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Lawrence - Charlottesville Mt. Jefferson (Observatory Hill) - QUPR - ITRDB VA019
+#--------------------
+# Investigators
+#   Investigators: Lawrence, D.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Charlottesville Mt. Jefferson (Observatory Hill)
+#   Location: Virginia
+#   Northernmost_Latitude: 38.0
+#   Southernmost_Latitude: 38.0
+#   Easternmost_Longitude: -78.42
+#   Westernmost_Longitude: -78.42
+#   Elevation_m: 245
+#--------------------
+# Data_Collection
+#   Collection_Name: VA019
+#   First_Year: 1881
+#   Last_Year: 1993
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus prinus L.
+#   Common_Name: chestnut oak
+#   Tree_Species_Code: QUPR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OBH011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OBH132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OBH141_raw	total ring width,,,millimete

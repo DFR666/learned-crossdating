@@ -1,0 +1,127 @@
+# Knapp - Rock Creek West - PIPO - ITRDB MT128
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17255
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17255.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt128-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt128-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt128.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt128.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-09-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-09-10
+#--------------------
+# Title
+#   Study_Name: Knapp - Rock Creek West - PIPO - ITRDB MT128
+#--------------------
+# Investigators
+#   Investigators: Knapp, P.A.(https://orcid.org/0000-0002-0783-7933); Soulé, P.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rock Creek West
+#   Location: Montana
+#   Northernmost_Latitude: 46.95
+#   Southernmost_Latitude: 46.95
+#   Easternmost_Longitude: -114.3283
+#   Westernmost_Longitude: -114.3283
+#   Elevation_m: 1555
+#--------------------
+# Data_Collection
+#   Collection_Name: MT128
+#   First_Year: 1602
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RCP01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCP24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCP24A; units are 0.01 mm if end-of-series marker 

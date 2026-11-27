@@ -1,0 +1,130 @@
+# Graybill - Rose Peak Recollection - PIPO - ITRDB AZ541
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3403
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3403.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az541-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az541-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az541.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az541.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Rose Peak Recollection - PIPO - ITRDB AZ541
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rose Peak Recollection
+#   Location: Arizona
+#   Northernmost_Latitude: 33.42
+#   Southernmost_Latitude: 33.42
+#   Easternmost_Longitude: -109.37
+#   Westernmost_Longitude: -109.37
+#   Elevation_m: 2316
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ541
+#   First_Year: 1660
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RPP011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RPP112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RPP112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	RPP011_raw	RPP012_raw	RPP021_raw	RPP022_raw	RPP031_raw	RPP032_raw	RPP041_raw	RPP042_raw	RPP051_raw	RPP052_raw	RPP061_raw	RPP062_raw	RPP071_raw	RPP072_raw	RPP081_raw	RPP082_raw	RPP091_raw	RPP092_raw	RPP101_raw	RPP102_raw	RPP111_raw	RPP112_raw
+1642	NA	NA	NA	NA	NA	2.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1643	NA	NA	NA	NA	NA	2.09	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA

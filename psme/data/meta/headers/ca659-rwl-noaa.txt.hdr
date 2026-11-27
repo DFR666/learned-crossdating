@@ -1,0 +1,127 @@
+# Stahle - North Fork Kaweah River - QUDG - ITRDB CA659
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8561
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8561.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca659-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca659-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca659.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca659.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-02-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-02-08
+#--------------------
+# Title
+#   Study_Name: Stahle - North Fork Kaweah River - QUDG - ITRDB CA659
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Griffin, R.D.; Edmondson, J.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: North Fork Kaweah River
+#   Location: California
+#   Northernmost_Latitude: 36.55
+#   Southernmost_Latitude: 36.55
+#   Easternmost_Longitude: -118.89
+#   Westernmost_Longitude: -118.89
+#   Elevation_m: 701
+#--------------------
+# Data_Collection
+#   Collection_Name: CA659
+#   First_Year: 1494
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## KAW02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KAW25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KAW25A

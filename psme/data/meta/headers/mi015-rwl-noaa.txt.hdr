@@ -1,0 +1,135 @@
+# Wyse - Platte Plains - PIST - ITRDB MI015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5358
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5358.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi015-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-05-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-05-25
+#--------------------
+# Title
+#   Study_Name: Wyse - Platte Plains - PIST - ITRDB MI015
+#--------------------
+# Investigators
+#   Investigators: Wyse, T.C.; Goebel, P.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Platte Plains
+#   Location: Michigan
+#   Northernmost_Latitude: 44.72
+#   Southernmost_Latitude: 44.72
+#   Easternmost_Longitude: -86.08
+#   Westernmost_Longitude: -86.08
+#   Elevation_m: 188
+#--------------------
+# Data_Collection
+#   Collection_Name: MI015
+#   First_Year: 1912
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus strobus L.
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 36-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 36-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13-3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13-3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 19-3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 19-3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 28-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 28-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 5-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 5-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 10-4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 10-4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 26-3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 26-3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12-4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12-4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1-4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1-4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 32-3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 32-3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 12-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 12-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 34-2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 34-2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6-4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6-4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 33-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 33-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 9-2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 9-2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7-2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7-2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 14-4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 14-4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 28-3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 28-3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6-2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6-2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 8-1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 8-1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	36-1_raw	13-3_raw	19-3_raw	28-1_raw	5-1_raw	10-4_raw	26-3_raw	12-4_raw	1-4_raw	2-1_raw	32-3_raw	12-1_raw	34-2_raw	6-4_raw	33-1_raw	9-2_raw	7-2_raw	14-4_raw	28-3_raw	6-2_raw	8-1_raw
+1912	NA	1.96	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1913	NA	2.17	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1914	NA	1.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1915	NA	1.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1916	NA	1.92	NA	NA	NA	NA	NA	NA	NA	NA	0.64	NA	NA	NA	NA	0.36	NA	NA	NA	NA	NA
+1917	NA	1.97	NA	NA	NA	NA	NA	NA	NA	NA	0.37	NA	NA	NA	0.39	0.18	NA	NA	NA	NA	NA
+1918	NA	2.28	NA	NA	NA	NA	NA	NA	NA	NA	0.26	NA	NA	NA	0.69	0.23	NA	NA	NA	NA	NA
+1919	NA	2.16	NA	NA	NA	NA	NA	NA	NA	NA	0.34	NA	

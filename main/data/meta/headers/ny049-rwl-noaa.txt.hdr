@@ -1,0 +1,126 @@
+# Anchukaitis - Minnewaska Lake - PIRI - ITRDB NY049
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27074
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27074.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny049-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ny049-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny049.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ny049.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-06-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-06-09
+#--------------------
+# Title
+#   Study_Name: Anchukaitis - Minnewaska Lake - PIRI - ITRDB NY049
+#--------------------
+# Investigators
+#   Investigators: Anchukaitis, K.J.(https://orcid.org/0000-0002-8509-8080)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collected during the 2013 North American Dendroecological Fieldweek (NADEF), climate group. NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Minnewaska Lake
+#   Location: New York
+#   Northernmost_Latitude: 41.4214
+#   Southernmost_Latitude: 41.4214
+#   Easternmost_Longitude: -74.2041
+#   Westernmost_Longitude: -74.2041
+#   Elevation_m: 698
+#--------------------
+# Data_Collection
+#   Collection_Name: NY049
+#   First_Year: 1616
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus rigida Mill.
+#   Common_Name: pitch pine
+#   Tree_Species_Code: PIRI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MLP01AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP01AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP01BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP01BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP02AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP02AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP02BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP02BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP03AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP03AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP03BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP03BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP05BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP05BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP06AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP06AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP06BA2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP06BA2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP08BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP08BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP11AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP11AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP11BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP11BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP12AA2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP12AA2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP14AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP14AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP16AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP16AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP17AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP17AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 017b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 017b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 26b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 26b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MLP28AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MLP28AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EHP03BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EHP03BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EHP06BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EHP06BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EHP07AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EHP07AA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EHP08BA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EHP08BA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EHP12AA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EHP12AA1; units are 0.01 mm if end-of-series marker is 999 and 0.0

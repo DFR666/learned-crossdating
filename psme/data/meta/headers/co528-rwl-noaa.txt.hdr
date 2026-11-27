@@ -1,0 +1,127 @@
+# Swetnam - Indian Creek - PIPO - ITRDB CO528
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5082
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5082.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co528-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co528-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co528.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co528.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Swetnam - Indian Creek - PIPO - ITRDB CO528
+#--------------------
+# Investigators
+#   Investigators: Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184); Lynch, A.M.; Raimo, B.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Indian Creek
+#   Location: Colorado
+#   Northernmost_Latitude: 39.37
+#   Southernmost_Latitude: 39.37
+#   Easternmost_Longitude: -105.13
+#   Westernmost_Longitude: -105.13
+#   Elevation_m: 2400
+#--------------------
+# Data_Collection
+#   Collection_Name: CO528
+#   First_Year: 1859
+#   Last_Year: 1983
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ICR041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ICR162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ICR171_raw	total ring width,,,millimeter,,tree ring,,,N,Tre

@@ -1,0 +1,127 @@
+# Stambaugh - Lazy S-B Ranch - QUST - ITRDB KS011
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5505
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5505.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ks011-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ks011-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ks011.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ks011.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-05-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-05-30
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Lazy S-B Ranch - QUST - ITRDB KS011
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Guyette, R.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lazy S - B Ranch
+#   Location: Kansas
+#   Northernmost_Latitude: 37.5
+#   Southernmost_Latitude: 37.5
+#   Easternmost_Longitude: -95.97
+#   Westernmost_Longitude: -95.97
+#   Elevation_m: 307
+#--------------------
+# Data_Collection
+#   Collection_Name: KS011
+#   First_Year: 1758
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## lsb026_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb026; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb26b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb26b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb43a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb43a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb43b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb43b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ls36Ba_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ls36Ba; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ls36Bb_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ls36Bb; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb16a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb16a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb16b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb16b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb42d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb42d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb35a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb35a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb37a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb37a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb37b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb37b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb37c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb37c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb23a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb23a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb23b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb23b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb38a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb38a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb38b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb38b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb36Aa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb36Aa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb36Ab_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb36Ab; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb6a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb6a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb6b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb6b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## lsb13b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: lsb13b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999

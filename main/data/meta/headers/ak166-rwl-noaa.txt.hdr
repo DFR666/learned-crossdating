@@ -1,0 +1,114 @@
+# Whitney - Wishbone Hill - BEAK - ITRDB AK166
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27374
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27374.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak166-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak166-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak166.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak166.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-07-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-07-17
+#--------------------
+# Title
+#   Study_Name: Whitney - Wishbone Hill - BEAK - ITRDB AK166
+#--------------------
+# Investigators
+#   Investigators: Whitney, R.E.; Stewart, A.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Samples taken from birch trees growing atop boulders in conjunction with landscape stability work NOAA Template Raw Measurements file added 2020-01-15.# # Whitney et al., 2021 was attached to the study on 5/19/2022.
+#--------------------
+# Publication
+#   Authors: Whitney, Riley E.; Stewart, Alexander K.; Hubbard, Trent D.; Kowalski, Anabella S.; and Wilkerson, Oscar A.
+#   Journal_Name: The Compass: Earth Science Journal of Sigma Gamma Epsilon
+#   Published_Title: Resolving a One-Year Ecesis Interval for Alaska Paper Birch: Dating a Rockfall Event, Wishbone Hill, Southcentral Alaska
+#   Published_Date_or_Year: 2021
+#   Volume: 91
+#   Pages: 
+#   Issue: 1
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: Numerous large boulders at the base of Wishbone Hill, northeast of Anchorage, Alaska, suggest a historic rockfall event and potential for future surface instability, putting lives and property at risk. The source of the rockfall-boulders is an exposed syncline with a cliff face composed of conglomerate. The age of trees growing atop boulders provides a minimum exposure-age of those boulders and, thus, the rockfall event. To determine when the rockfall occurred, we dated trees growing atop the boulders using tree-ring samples collected from 30 Alaska paper birch trees. After mounting and polishing, each tree-ring sample was dot-counted, and tree-ring widths were measured using Measure J2X software to generate a master chronology (1938-2017). To estimate the youngest age for the rockfall event, we recorded pith-year for each sample. For samples lacking a pith (n=21), we used pith indicators to match existing rings to diagrams of corresponding ring widths, projecting approximate pith for each sample. All samples we corrected for sampling height (mean=0.8m) using a low estimate growth rate (0.6m/yr). The oldest birch tree sampled included pith and, with height correction, we estimate a germination year of 1936. When using first-year growth as an event’s temporal marker, accounting for the ecesis interval, the time between the availability of a new surface (i.e., boulders) and germination provides a more representative date of the event than using the pith/germination date alone. Considering birch ecesis and primary observations recorded in 1935, we propose that the rockfall event most likely occurred in 1934-1935. This finding suggests an ecesis interval as low as one year for Alaska paper birch in fresh rockfall areas. The risk of another destabilizing event may prompt those utilizing this area for recreational and residential purposes to reconsider future use.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wishbone Hill
+#   Location: Alaska
+#   Northernmost_Latitude: 61.7277
+#   Southernmost_Latitude: 61.7277
+#   Easternmost_Longitude: -148.9448
+#   Westernmost_Longitude: -148.9448
+#   Elevation_m: 305
+#--------------------
+# Data_Collection
+#   Collection_Name: AK166
+#   First_Year: 1938
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Betula papyrifera var. neoalaskana (Sarg.) Raup
+#   Common_Name: Alaska paper birch
+#   Tree_Species_Code: BEAK
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WBH52a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH52a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH52b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH52b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH53a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH53a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH54a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH54a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH54b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH54b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH55a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH55a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH55b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH55b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH56a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH56a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH56b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH56b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH57a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH57a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH58a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBH58a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBH58b_raw	total r

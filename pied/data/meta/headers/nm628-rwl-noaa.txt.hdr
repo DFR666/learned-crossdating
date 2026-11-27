@@ -1,0 +1,127 @@
+# Margolis - Cerro de la Olla - PIPO - ITRDB NM628
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/41229
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-41229.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm628-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm628.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm628.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-04-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-04-23
+#--------------------
+# Title
+#   Study_Name: Margolis - Cerro de la Olla - PIPO - ITRDB NM628
+#--------------------
+# Investigators
+#   Investigators: Margolis, E.Q.; May, C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Cerro de la Olla
+#   Location: New Mexico
+#   Northernmost_Latitude: 36.745551
+#   Southernmost_Latitude: 36.745551
+#   Easternmost_Longitude: -105.793027
+#   Westernmost_Longitude: -105.793027
+#   Elevation_m: 2755
+#--------------------
+# Data_Collection
+#   Collection_Name: NM628
+#   First_Year: 930
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CDE1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE10C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE18C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE18C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDE9A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDE9A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CDO22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CDO24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree

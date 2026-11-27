@@ -1,0 +1,114 @@
+# D'Arrigo - NW North Alaska Composite - PCGL - ITRDB AK113
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13706
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13706.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak113-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak113-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak113.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak113.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-07-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-07-15
+#--------------------
+# Title
+#   Study_Name: D'Arrigo - NW North Alaska Composite - PCGL - ITRDB AK113
+#--------------------
+# Investigators
+#   Investigators: D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Wilson, R.J.S.(https://orcid.org/0000-0003-4486-8904); Jacoby, G.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Rosanne D'Arrigo, Rob Wilson, Gordon Jacoby
+#   Journal_Name: Journal of Geophysical Research: Atmospheres
+#   Published_Title: On the long-term context for late twentieth century warming
+#   Published_Date_or_Year: 2006
+#   Volume: 111
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1029/2005JD006352
+#   Full_Citation: D'Arrigo, R., R. Wilson, and G. Jacoby.  2006. On the long-term context for late twentieth century warming. Journal of Geophysical Research, 111, D03103, doi:10.1029/2005JD006352
+#   Abstract: Previous tree-ring-based Northern Hemisphere temperature reconstructions portray a varying amplitude range between the "Medieval Warm Period" (MWP), "Little Ice Age" (LIA) and present. We describe a new reconstruction, developed using largely different methodologies and additional new data compared to previous efforts. Unlike earlier studies, we quantify differences between more traditional (STD) and Regional Curve Standardization (RCS) methodologies, concluding that RCS is superior for retention of low-frequency trends. Continental North American versus Eurasian RCS series developed prior to merging to the hemispheric scale cohere surprisingly well, suggesting common forcing, although there are notable deviations (e.g., fifteenth to sixteenth century). Results indicate clear MWP (warm), LIA (cool), and recent (warm) episodes. Direct interpretation of the RCS reconstruction suggests that MWP temperatures were nearly 0.7C cooler than in the late twentieth century, with an amplitude difference of 1.14C from the coldest (1600-1609) to warmest (1937-1946) decades. However, we advise caution with this analysis. Although we conclude, as found elsewhere, that recent warming has been substantial relative to natural fluctuations of the past millennium, we also note that owing to the spatially heterogeneous nature of the MWP, and its different timing within different regions, present palaeoclimatic methodologies will likely "flatten out" estimates for this period relative to twentieth century warming, which expresses a more homogenous global "fingerprint." Therefore we stress that presently available paleoclimatic reconstructions are inadequate for making specific inferences, at hemispheric scales, about MWP warmth relative to the present anthropogenic period and that such comparisons can only still be made at the local/regional scale.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: NW North Alaska Composite
+#   Location: Alaska
+#   Northernmost_Latitude: 67.5
+#   Southernmost_Latitude: 67.5
+#   Easternmost_Longitude: -150.0
+#   Westernmost_Longitude: -150.0
+#   Elevation_m: 670
+#--------------------
+# Data_Collection
+#   Collection_Name: AK113
+#   First_Year: 952
+#   Last_Year: 2000
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DA01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA01W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA01W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA03W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA03W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA04N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA04N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA05NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA05NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA06NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA06NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA06SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA06SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA23S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA23S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA25E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA25E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA26N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA26N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA26NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA26NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DA28S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DA28S; units are 0.01 

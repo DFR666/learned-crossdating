@@ -1,0 +1,11 @@
+原项目：E:\research3\dendro
+重跑：E:\research3\rerun\dendro
+共 144 项：相同 137，旧版本报告（可忽略） 6，不比较 1
+
+【旧版本报告（可忽略）】
+  reports/step13_supplementary.txt：
+  reports/step6_queries.txt：
+  reports/step7_classical.txt：
+  reports/step7_classical_v2.txt：
+  reports/step8a_train_data.txt：
+  reports/step8b_results.txt：

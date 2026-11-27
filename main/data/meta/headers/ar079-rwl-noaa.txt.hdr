@@ -1,0 +1,136 @@
+# Stevenson - Pilot Knob - PIEC - ITRDB AR079
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17217
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17217.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar079-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar079-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar079.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar079.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-08-18
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-08-18
+#--------------------
+# Title
+#   Study_Name: Stevenson - Pilot Knob - PIEC - ITRDB AR079
+#--------------------
+# Investigators
+#   Investigators: Stevenson, D.; Lynch, T.B.; Heineman, R.; Holeman, R.; Wilson, D.; Anderson, K.; Guldin, J.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pilot Knob
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.0
+#   Southernmost_Latitude: 35.0
+#   Easternmost_Longitude: -94.05
+#   Westernmost_Longitude: -94.05
+#   Elevation_m: 244
+#--------------------
+# Data_Collection
+#   Collection_Name: AR079
+#   First_Year: 1943
+#   Last_Year: 2009
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## p246t026_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p246t026; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p247t040_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p247t040; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p248t065_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p248t065; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p265t001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p265t001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## p265t007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: p265t007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	p246t026_raw	p247t002_raw	p247t003_raw	p247t007_raw	p247t011_raw	p247t022_raw	p247t040_raw	p248t001_raw	p248t004_raw	p248t014_raw	p248t017_raw	p248t020_raw	p248t022_raw	p248t065_raw	p265t001_raw	p265t007_raw
+1943	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.018
+1944	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	5.186
+1945	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.543
+1946	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.963	3.257
+1947	NA	NA	4.548	NA	NA	5.266	NA	NA	NA	NA	NA	NA	NA	NA	2.598	2.925
+1948	NA	5.698	6.477	NA	NA	5.862	NA	5.627	3.263	NA	NA	NA	3.351	3.953	3.115	2.876
+1949	NA	4.593	5.404	NA	NA	5.083	2.909	5.122	3.985	NA	NA	NA	3.273	3.84	3.796	2.783
+1950	NA	6.285	5.203	NA	NA	6.301	2.759	7.432	4.707	NA	NA	NA	4.428	4.862	4.983	2.702
+1951	3.908	5.628	5.471	NA	3.161	4.629	1.855	6.071	3.291	NA	NA	NA	3.403	3.867	4.009	2.494
+1952	2.668	3.289	3.164	4.031	2.549	2.839	1.572	2.435	1.982	NA	NA	1.607	1.933	1.974	2.851	2.018
+1953	2.396	3.464	3.232	3.569	2.105	2.809	1.378	2.535	1.853	NA	NA	2.089	2.208	1.928	2.478	2.149
+1954	1.44	2.518	2.914	2.227	1.525	1.589	1.351	1.901	1.407	2.181	NA	1.987	1.28	1.853	1.841	1.635
+1955	2.146	4.036	2.75	2.479	1.907	2.722	1.277	3.153	2.041	2.279	1.771	2.201	2.311	3.193	3.05	1.852
+1956	1.164	2.297	1.662	1.851	1.959	1.3	1.364	1.698	1.137	1.664	0.814	1.26	1.477	1.308	1.6

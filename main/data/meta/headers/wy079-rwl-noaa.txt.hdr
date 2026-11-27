@@ -1,0 +1,125 @@
+# Allen - South Fork Creek - PSME - ITRDB WY079
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43745
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43745.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy079-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy079.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy079.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-06
+#--------------------
+# Title
+#   Study_Name: Allen - South Fork Creek - PSME - ITRDB WY079
+#--------------------
+# Investigators
+#   Investigators: Allen, Eric; DeRose, Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: DeRose, R. Justin; Ryan Jess; Matthew F Bekker; James A Lutz; Joseph D Birch
+#   Published_Date_or_Year: 2025
+#   Published_Title: Dendrochronology of curl-leaf mountain mahogany (Cercocarpus ledifolius Nutt.)
+#   Journal_Name: Dendrochronologia
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.dendro.2025.126434
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Bureau of Reclamation WaterSmart Grant
+#   Grant: R13AC80039
+#--------------------
+# Site_Information
+#   Site_Name: South Fork Creek
+#   Location: Wyoming
+#   Northernmost_Latitude: 42.4
+#   Southernmost_Latitude: 42.4
+#   Easternmost_Longitude: -111.02
+#   Westernmost_Longitude: -111.02
+#   Elevation_m: 1950
+#--------------------
+# Data_Collection
+#   Collection_Name: WY079
+#   First_Year: 1319
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SCD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SCD13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SCD13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of

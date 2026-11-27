@@ -1,0 +1,123 @@
+# Knight - Pine Mountain PMN - QUPR - ITRDB GA020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13813
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13813.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: drought
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ga020-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ga020-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ga020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ga020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-05-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-05-22
+#--------------------
+# Title
+#   Study_Name: Knight - Pine Mountain PMN - QUPR - ITRDB GA020
+#--------------------
+# Investigators
+#   Investigators: Knight, T.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: This collection of QUMO raw ring widths were made by T.A. Knight 
+# # at Pine Mountain, GA. These data are combined with N. Pederson?s 
+# # independent collection from the same property to create the chronology 
+# # used in the final reconstruction of the reference above. No chronology 
+# # was made from these samples, thus only the raw data are available here.
+# # 
+# # Some raw data here might have values of -8888 for years where the rings 
+# # were distorted or otherwise not useful for dendroclimatology. The latest 
+# # version of ARSTAN reads these as dummy variables and can in-fill these gaps. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Pederson, N., A.R. Bell, T.A. Knight, C. Leland, N. Malcomb, K.J. Anchukaitis, K. Tackett, J. Scheff, A. Brice, B. Catron, W. Blozan, and J. Riddle
+#   Journal_Name: Environmental Research Letters
+#   Published_Title: A long-term perspective on a modern drought in the American Southeast
+#   Published_Date_or_Year: 2012
+#   Volume: 7
+#   Pages: 
+#   Issue: 1
+#   Report_Number: 014034
+#   DOI: 10.1088/1748-9326/7/1/014034
+#   Full_Citation: None
+#   Abstract: The depth of the 2006-9 drought in the humid, southeastern US left several metropolitan areas with only a 60-120 day water supply. To put the region's recent drought variability in a long-term perspective, a dense and diverse tree-ring network-including the first records throughout the Apalachicola-Chattahoochee-Flint river basin - is used to reconstruct drought from 1665 to 2010 CE. The network accounts for up to 58.1% of the annual variance in warm-season drought during the 20th century and captures wet eras during the middle to late 20th century. The reconstruction shows that the recent droughts are not unprecedented over the last 346 years. Indeed, droughts of extended duration occurred more frequently between 1696 and 1820. Our results indicate that the era in which local and state water supply decisions were developed and the period of instrumental data upon which it is based are amongst the wettest since at least 1665. Given continued growth and subsequent industrial, agricultural and metropolitan demand throughout the southeast, insights from paleohydroclimate records suggest that the threat of water-related conflict in the region has potential to grow more intense in the decades to come.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pine Mountain PMN
+#   Location: Georgia
+#   Northernmost_Latitude: 32.83
+#   Southernmost_Latitude: 32.83
+#   Easternmost_Longitude: -84.83
+#   Westernmost_Longitude: -84.83
+#   Elevation_m: 366
+#--------------------
+# Data_Collection
+#   Collection_Name: GA020
+#   First_Year: 1794
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus prinus L.
+#   Common_Name: chestnut oak
+#   Tree_Species_Code: QUPR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## pmn02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn09a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn09a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn09b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn09b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn11b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn11b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pmn15a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pmn15a; units are 0.01 mm if end-of-series marker is 999 and 

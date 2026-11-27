@@ -1,0 +1,123 @@
+# Villalba - Mountain Research Station Site 7 - PCEN - ITRDB CO680
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/35295
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-35295.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co680-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co680-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co680.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co680.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-01-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-01-17
+#--------------------
+# Title
+#   Study_Name: Villalba - Mountain Research Station Site 7 - PCEN - ITRDB CO680
+#--------------------
+# Investigators
+#   Investigators: Villalba, R.(https://orcid.org/0000-0001-8183-0310); Veblen, T.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-04-04.
+#--------------------
+# Publication
+#   Authors: Ricardo Villalba, Thomas T. Veblen, John Ogden
+#   Journal_Name: Ecology
+#   Published_Title: Climatic Influences on the Growth of Subalpine Trees in the Colorado Front Range
+#   Published_Date_or_Year: 1994
+#   Volume: 75
+#   Pages: 1450-1462
+#   Issue: 5
+#   Report_Number: 
+#   DOI: 10.2307/1937468
+#   Full_Citation: None
+#   Abstract: We examined variations in tree growth responses to climatic variations among different tree species and habitat types in the subalpine zone of the Colorado Front Range. We constructed 25 tree ring site chronologies (11 of Picea engelmannii, 9 of Abies lasiocarpa, 4 of Pinus contorta var. latifolia, and 1 of Pinus flexilis) from a series of subalpine habitats ranging from xeric to wet. To establish tree growth responses to climatic variation, we used correlation and response function analyses to compare variations in ring widths with monthly temperature and precipitation records. At the driest sites, growth of Picea and Abies tracked climatic variation similarly. At mesic and wet sites, however, these species differed in their responses to climatic variation. The responses of Pinus contorta, sampled over a narrower range of habitat types, differed from those of Picea and Abies but did not differ among sites. Steep environmental gradients in the subalpine zone of the Front Range accounted for most of the observed differences in growth responses to climatic variation. Even at adjacent sites that differ only slightly in topographic position, tree growth responses to climatic variation were distinct. Interspecific differences in response to climatic variations generally were less important than site differences. Intersite differences in tree growth responses to climatic variation can be used as indicators of environmental differences among subalpine habitats.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Park Service
+#   Grant: Global Change Program
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: University of Colorado Council on Research and Creative Work and Program on Environmental Quality and Global Change
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mountain Research Station Site 7
+#   Location: Colorado
+#   Northernmost_Latitude: 40.033
+#   Southernmost_Latitude: 40.033
+#   Easternmost_Longitude: -105.56
+#   Westernmost_Longitude: -105.56
+#   Elevation_m: 3290
+#--------------------
+# Data_Collection
+#   Collection_Name: CO680
+#   First_Year: 1614
+#   Last_Year: 1983
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea engelmannii Parry ex Engelm.
+#   Common_Name: Engelmann spruce
+#   Tree_Species_Code: PCEN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 7E1139_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1139; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1186_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1186; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E119_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E119; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1200_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1200; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1214_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1214; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1269_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1269; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1279_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1279; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E128_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E128; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1280_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1280; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1281_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1281; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1285_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1285; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7E1287_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7E1287; units are 0.01 mm if end-of-series marker is 999 and 

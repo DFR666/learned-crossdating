@@ -1,0 +1,127 @@
+# Graybill - Grasshopper Recollection - PIPO - ITRDB AZ523
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3359
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3359.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az523-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az523-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az523.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az523.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Graybill - Grasshopper Recollection - PIPO - ITRDB AZ523
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Grasshopper Recollection
+#   Location: Arizona
+#   Northernmost_Latitude: 34.07
+#   Southernmost_Latitude: 34.07
+#   Easternmost_Longitude: -110.62
+#   Westernmost_Longitude: -110.62
+#   Elevation_m: 1798
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ523
+#   First_Year: 1700
+#   Last_Year: 1985
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GRS341_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS341; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS342_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS342; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS351_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS351; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS352_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS352; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS361_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS361; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS362_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS362; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS371_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS371; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS372_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS372; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS391_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS391; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS401_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS401; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS402_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS402; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS411_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS411; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS412_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS412; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS421_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS421; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS422_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS422; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS441_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS441; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS442_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS442; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS471_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS471; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS472_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS472; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS481_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS481; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS491_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS491; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS492_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS492; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS521_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS521; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS522_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS522; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GRS601_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GRS601; units are 0.0

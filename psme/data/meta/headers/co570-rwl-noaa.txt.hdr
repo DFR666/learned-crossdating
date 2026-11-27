@@ -1,0 +1,127 @@
+# Woodhouse - Sheep Pen Canyon - PIPO - ITRDB CO570
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5338
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5338.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co570-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co570-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co570.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co570.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-07-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-07-11
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Sheep Pen Canyon - PIPO - ITRDB CO570
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Brown, P.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Sheep Pen Canyon
+#   Location: Colorado
+#   Northernmost_Latitude: 37.07
+#   Southernmost_Latitude: 37.07
+#   Easternmost_Longitude: -103.27
+#   Westernmost_Longitude: -103.27
+#   Elevation_m: 1580
+#--------------------
+# Data_Collection
+#   Collection_Name: CO570
+#   First_Year: 1460
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## sh2811_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sh2811; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sh2812_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sh2812; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sh2821_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sh2821; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sh2831_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sh2831; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sha321_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sha321; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc271_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc271; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc272_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc272; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc361_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc361; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc391_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc391; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc441_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc441; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc502_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc502; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc522_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc522; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc531_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc531; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc532_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc532; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc541_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: spc541; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## spc542_raw	total ring width,,,millimeter,,tree ring,,,

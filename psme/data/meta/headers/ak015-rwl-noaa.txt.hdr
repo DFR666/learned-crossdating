@@ -1,0 +1,132 @@
+# Wiles - Ellsworth Glacier - TSME - ITRDB AK015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5240
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5240.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak015-rwl-noaa.txt
+#   Data_Download_Description:  Raw Measurements - NOAA Template File; ak015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Wiles - Ellsworth Glacier - TSME - ITRDB AK015
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Calkin, P.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Entire file divided by 10 (mean RW was 5.265695 ) NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Ellsworth Glacier
+#   Location: Alaska
+#   Northernmost_Latitude: 60.08
+#   Southernmost_Latitude: 60.08
+#   Easternmost_Longitude: -148.97
+#   Westernmost_Longitude: -148.97
+#   Elevation_m: 480
+#--------------------
+# Data_Collection
+#   Collection_Name: AK015
+#   First_Year: 1543
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## EL1NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL1NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL3SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL3SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL8NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL8NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL10SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL10SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL14SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL14SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL18NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL18NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL22SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL22SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL24SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL24SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL26NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL26NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL26SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL26SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL28NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL28NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL32NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL32NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL34NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL34NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL36NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL36NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL44SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL44SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL44SW1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL44SW1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL44SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL44SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL46SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL46SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL50NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL50NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	EL1NE_raw	EL3SW_raw	EL8NE_raw	EL10SW_raw	EL14SW_raw	EL18NW_raw	EL20NW_raw	EL22SE_raw	EL24SW_raw	EL26NE_raw	EL26SW_raw	EL28NE_raw	EL32NE_raw	EL34NE_raw	EL36NE_raw	EL44SW_raw	EL44SW1_raw	EL44SE_raw	EL46SE_raw	EL50NW_raw
+1543	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.13	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1544	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.28	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1545	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.19	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1546	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.74	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1547	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.34	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1548	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.58	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1549	NA	NA	N

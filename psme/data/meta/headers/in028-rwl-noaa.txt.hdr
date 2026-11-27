@@ -1,0 +1,117 @@
+# Maxwell - Wesselman Woods - LITU - ITRDB IN028
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30573
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30573.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in028-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in028-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in028.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in028.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-07-01
+#--------------------
+# Title
+#   Study_Name: Maxwell - Wesselman Woods - LITU - ITRDB IN028
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Strange, B.M.; Bregy, J.C.(https://orcid.org/0000-0002-3483-595X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Streamflow, Eastern Deciduous Forest NOAA Template Raw Measurements file added 2020-09-03.
+#--------------------
+# Publication
+#   Authors: Brandon M. Strange, Justin T. Maxwell, Scott M. Robeson, Grant L. Harley, Matthew D. Therrell, Darren L. Ficklin
+#   Journal_Name: Journal of Hydrology
+#   Published_Title: Comparing three approaches to reconstructing streamflow using tree rings in the Wabash River basin in the Midwestern, US.
+#   Published_Date_or_Year: 2020
+#   Volume: 573
+#   Pages: 829-840
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.jhydrol.2019.03.057
+#   Full_Citation: None
+#   Abstract: Tree-ring reconstructions of streamflow can provide long-term perspectives of flow variability that may be useful in management strategies for water resources. Relative to other portions of the United States, there is a dearth of tree-ring based streamflow reconstructions in the Midwest. The Wabash River is an important water resource in Indiana and Illinois where many sectors rely on it. Here, to better understand the historic hydroclimate within the Wabash River Basin, we reconstructed June-September streamflow for a tributary of the Wabash River using three statistical approaches: the traditional basin approach, and the recently-developed climate-footprint, and drought-reconstruction approaches. Our reconstructions explained 53-71% of the variance for the common period (1941-1984). We find that in our three reconstructions, there are extreme droughts and pluvials that exceed those during the instrumental period, including a sustained five-decade low-flow event in the early 19th century. Overall, we find that the traditional basin approach produced the most robust model but had the shortest reconstruction length of the three approaches, as it requires the predictor chronologies to be derived from within the basin. Our results indicate that there are merits and drawbacks to each approach with the general pattern of sacrificing variance explained for reconstruction length.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wesselman Woods
+#   Location: Indiana
+#   Northernmost_Latitude: 37.984732
+#   Southernmost_Latitude: 37.984732
+#   Easternmost_Longitude: -87.512485
+#   Westernmost_Longitude: -87.512485
+#   Elevation_m: 152
+#--------------------
+# Data_Collection
+#   Collection_Name: IN028
+#   First_Year: 1891
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WWT01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WWT08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WWT09A_raw	total ring width,,,millimeter,,tree

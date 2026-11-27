@@ -1,0 +1,136 @@
+# Peterson - Hoh Lake High - TSME - ITRDB WA097
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4139
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4139.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa097-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa097-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa097.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa097.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-08-25
+#--------------------
+# Title
+#   Study_Name: Peterson - Hoh Lake High - TSME - ITRDB WA097
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Hoh Lake High
+#   Location: Washington
+#   Northernmost_Latitude: 47.9
+#   Southernmost_Latitude: 47.9
+#   Easternmost_Longitude: -123.75
+#   Westernmost_Longitude: -123.75
+#   Elevation_m: 1465
+#--------------------
+# Data_Collection
+#   Collection_Name: WA097
+#   First_Year: 1570
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HHHL01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHHL20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHHL20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HHHL01A_raw	HHHL02A_raw	HHHL03A_raw	HHHL04B_raw	HHHL05B_raw	HHHL06A_raw	HHHL07B_raw	HHHL08A_raw	HHHL09A_raw	HHHL10A_raw	HHHL11B_raw	HHHL12B_raw	HHHL13A_raw	HHHL14A_raw	HHHL15A_raw	HHHL17B_raw	HHHL18B_raw	HHHL19B_raw	HHHL20A_raw
+1570	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1	NA	NA	NA	NA	NA
+1571	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.04	NA	NA	NA	NA	NA
+1572	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.94	NA	NA	NA	NA	NA
+1573	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.96	NA	NA	NA	NA	NA
+1574	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.73	NA	NA	NA	NA	NA
+1575	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.49	0.6	0.66	NA	NA	NA
+1576	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.4	0.5	0.17	NA	NA	NA
+1577	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.4	0.53	0.08	NA	NA	NA
+1578	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.54	0.49	0.46	NA	NA	NA
+1579	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.65	0.5	0.08	NA	NA	NA
+1580	NA	NA	NA	NA	NA	N

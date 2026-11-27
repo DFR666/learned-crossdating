@@ -1,0 +1,142 @@
+# Bigler - Cameron Pass - ABLA - ITRDB CO635
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5501
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5501.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co635-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co635-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co635.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co635.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-08-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-08-02
+#--------------------
+# Title
+#   Study_Name: Bigler - Cameron Pass - ABLA - ITRDB CO635
+#--------------------
+# Investigators
+#   Investigators: Bigler, C.; Veblen, T.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Entire file multiplied by 10 (mean DBH was too small,  1.8 cm) NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Cameron Pass
+#   Location: Colorado
+#   Northernmost_Latitude: 40.55
+#   Southernmost_Latitude: 40.55
+#   Easternmost_Longitude: -105.83
+#   Westernmost_Longitude: -105.83
+#   Elevation_m: 3100
+#--------------------
+# Data_Collection
+#   Collection_Name: CO635
+#   First_Year: 1709
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## C043012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043024_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043024; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043038_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043038; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043046_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043046; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043050_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043050; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044078_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044078; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044260_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044260; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044262_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044262; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044266_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044266; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044292_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044292; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044304_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044304; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044326_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044326; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	C043012_raw	C043016_raw	C043024_raw	C043038_raw	C043046_raw	C043050_raw	C044052_raw	C044078_raw	C044122_raw	C044192_raw	C044260_raw	C044262_raw	C044266_raw	C044292_raw	C044304_raw	C044326_raw
+1709	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.88	NA	NA	NA	NA	NA
+1710	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.88	NA	NA	NA	NA	NA
+1711	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.91	NA	NA	NA	NA	NA
+1712	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.05	NA	NA	NA	NA	NA
+1713	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.78	NA	NA	NA	NA	NA
+1714	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.98	NA	NA	NA	NA	NA
+1715	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.69	NA	NA	NA	NA	NA
+1716	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.79	NA	NA	NA	NA	NA
+1717	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86	NA	NA	NA	NA	NA
+1718	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.69	NA	NA	NA	NA	NA
+1719	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.93	NA	NA	NA	NA	NA
+1720	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.86	NA	NA	NA	NA	NA
+1721	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.72	NA	NA	NA	NA	NA
+1722	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.83	NA	NA	NA	NA	NA
+1723	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.61	NA	NA	NA	NA	NA
+1724	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.53	NA	NA	NA	NA	NA
+1725	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.94	NA	NA	NA	NA	NA
+1726	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.09	NA	NA	NA	NA	NA
+1727	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.53	0.86	NA	NA	NA	NA	NA
+1728	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.32	0.74	0.29	NA	NA	NA	NA
+1729	NA	NA	NA	NA

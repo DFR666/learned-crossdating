@@ -1,0 +1,134 @@
+# Graybill - North Slope - PISF - ITRDB AZ532
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3390
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3390.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az532-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az532-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az532.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az532.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Graybill - North Slope - PISF - ITRDB AZ532
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: North Slope
+#   Location: Arizona
+#   Northernmost_Latitude: 32.22
+#   Southernmost_Latitude: 32.22
+#   Easternmost_Longitude: -110.55
+#   Westernmost_Longitude: -110.55
+#   Elevation_m: 2441
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ532
+#   First_Year: 1700
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus strobiformis Engelm.
+#   Common_Name: southwestern white pine
+#   Tree_Species_Code: PISF
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NSW011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NSW102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NSW102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	NSW011_raw	NSW012_raw	NSW021_raw	NSW022_raw	NSW031_raw	NSW032_raw	NSW041_raw	NSW042_raw	NSW051_raw	NSW052_raw	NSW061_raw	NSW062_raw	NSW071_raw	NSW072_raw	NSW081_raw	NSW082_raw	NSW091_raw	NSW092_raw	NSW101_raw	NSW102_raw
+1693	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.71	NA	NA
+1694	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.7	NA	NA
+1695	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.69	NA	NA
+1696	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.99	NA	NA
+1697	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.61	1.78	NA	NA
+1698	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.68	1.47	NA	NA
+1699	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.97	2.14	NA	NA
+1700	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	

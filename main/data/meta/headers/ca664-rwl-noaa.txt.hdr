@@ -1,0 +1,127 @@
+# Stahle - San Joaquin Experimental Range - QUDG - ITRDB CA664
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8565
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8565.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca664-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca664-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca664.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca664.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-02-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-02-08
+#--------------------
+# Title
+#   Study_Name: Stahle - San Joaquin Experimental Range - QUDG - ITRDB CA664
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Griffin, R.D.; Edmondson, J.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: San Joaquin Experimental Range
+#   Location: California
+#   Northernmost_Latitude: 37.09
+#   Southernmost_Latitude: 37.09
+#   Easternmost_Longitude: -119.75
+#   Westernmost_Longitude: -119.75
+#   Elevation_m: 345
+#--------------------
+# Data_Collection
+#   Collection_Name: CA664
+#   First_Year: 1557
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SJR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SJR27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SJR28A_raw	total ring width,,,millimeter,,tree rin

@@ -1,0 +1,116 @@
+# Davi - Aquidneck Island (Newport) - QUAL - ITRDB RI002
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44645
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44645.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ri002-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ri002.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ri002.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-04-29
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-04-29
+#--------------------
+# Title
+#   Study_Name: Davi - Aquidneck Island (Newport) - QUAL - ITRDB RI002
+#--------------------
+# Investigators
+#   Investigators: Davi, Nicole; Andreu-Hayles, Laia; Leland, Caroline; Pacheco-Solana, Arturo; Rao, Mukund Palat; Cook, Edward R.; Pederson, Neil
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Total ring width
+#--------------------
+# Publication
+#   Authors: Nicole Davi, Laia Andreu-Hayles, Caroline Leland, Arturo Pacheco-Solana, Mukund Palat Rao, Edward R. Cook, Neil Pederson
+#   Published_Date_or_Year: 2026
+#   Published_Title: Identifying hurricane and sea-level rise signatures in coastal oak forests of the Northeastern United States using a multi-parameter approach
+#   Journal_Name: Global and Planetary Change
+#   Volume: 262
+#   Edition: 
+#   Issue: 
+#   Pages: 
+#   Report_Number: 105423
+#   DOI: 10.1016/j.gloplacha.2026.105423
+#   Online_Resource: https://www.sciencedirect.com/science/article/pii/S092181812600144X?via%3Dihub
+#   Full_Citation: 
+#   Abstract: Climate change is intensifying hurricanes. Understanding the occurrence and impact of past storm events on forests provides a critical historical context for recent and projected changes in hurricane activity. Strong winds, flooding, and saltwater inundation from hurricanes can damage the canopy and roots of trees that, in turn, can leave a distinct signature in different tree-ring parameters. Here, we evaluate hurricane impacts from major storms (Category 2–5) on tree-ring width records from three coastal oak forests from New York and Rhode Island, USA. We analyze additional parameters (earlywood/latewood width and anatomical traits) in Montauk, New York to better understand the mechanisms of how a storm signature manifests in different tree-ring features. We find a significant reduction of ring width (RW) and latewood (LW) width, and an increase in the ratio of lumen area to total ring area (LAR) in the year following major hurricane events. These results illustrate a significant impact of hurricanes on the growth and physiological functioning of coastal oak trees. Furthermore, when RW and LAR were used in a combined approach, the effectiveness of pinpointing hurricanes increased, suggesting potential to reconstruct hurricane events prior to the historical record. Our findings also show a negative association between tree radial growth and sea-level height anomalies over the last few decades, emphasizing the continuous rise in sea level as a serious threat to these coastal ecosystems.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: New Jersey Sea Grant Consortium
+#   Grant: NOAA's Office of Sea Grant NA22OAR4170095
+#--------------------
+# Site_Information
+#   Site_Name: Aquidneck Island (Newport)
+#   Location: Rhode Island
+#   Northernmost_Latitude: 41.557
+#   Southernmost_Latitude: 41.557
+#   Easternmost_Longitude: -71.261
+#   Westernmost_Longitude: -71.261
+#   Elevation_m: 64.0
+#--------------------
+# Data_Collection
+#   Collection_Name: RI002
+#   First_Year: 1778.0
+#   Last_Year: 1999.0
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NPQA24_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA24; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA23_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA23; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA??_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA??; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPQA04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPQA04; units are 0.01 mm if end-of-series marker is 999 a

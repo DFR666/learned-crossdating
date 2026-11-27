@@ -1,0 +1,112 @@
+# Villalba - Mountain Research Station Site 4 - PCEN - ITRDB CO678
+#-----------------------------------------------------------------------
+#               World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#-----------------------------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication,  NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using these data.
+# If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/35294
+#   Landing_Page_Description: NOAA Landing Page of study
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-35294.json
+#   Study_Level_JSON_Description: Raw Measurements - NOAA Template File
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI: 
+#
+# Science_Keywords: 
+#-------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co678-noaa.rwl
+#   Data_Download_Description: Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co678.rwl
+#   Data_Download_Description: Raw Measurements - Tucson Decadal File
+#-------------------
+# Contribution_Date
+#   Date: 2022-01-17
+#-------------------
+# File_Last_Modified_Date
+#   Date: 2022-04-04
+#-------------------
+# Title
+#   Study_Name: Villalba - Mountain Research Station Site 4 - PCEN - ITRDB CO678
+#-------------------
+# Investigators: Villalba, R.; Veblen, T.T.
+#-------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-04-04.
+#-------------------
+# Publication
+#   Authors: Ricardo Villalba, Thomas T. Veblen, John Ogden
+#   Journal_Name: Ecology
+#   Published_Title: Climatic Influences on the Growth of Subalpine Trees in the Colorado Front Range
+#   Published_Date_or_Year: 1994
+#   Volume: 75
+#   Pages: 1450-1462
+#   Report_Number: 
+#   DOI: 10.2307/1937468
+#   Full_Citation: 
+#   Abstract: We examined variations in tree growth responses to climatic variations among different tree species and habitat types in the subalpine zone of the Colorado Front Range. We constructed 25 tree ring site chronologies (11 of Picea engelmannii, 9 of Abies lasiocarpa, 4 of Pinus contorta var. latifolia, and 1 of Pinus flexilis) from a series of subalpine habitats ranging from xeric to wet. To establish tree growth responses to climatic variation, we used correlation and response function analyses to compare variations in ring widths with monthly temperature and precipitation records. At the driest sites, growth of Picea and Abies tracked climatic variation similarly. At mesic and wet sites, however, these species differed in their responses to climatic variation. The responses of Pinus contorta, sampled over a narrower range of habitat types, differed from those of Picea and Abies but did not differ among sites. Steep environmental gradients in the subalpine zone of the Front Range accounted for most of the observed differences in growth responses to climatic variation. Even at adjacent sites that differ only slightly in topographic position, tree growth responses to climatic variation were distinct. Interspecific differences in response to climatic variations generally were less important than site differences. Intersite differences in tree growth responses to climatic variation can be used as indicators of environmental differences among subalpine habitats.
+#-------------------
+# Site Information
+#   Site_Name:  Mountain Research Station Site 4
+#   Location: Colorado
+#   Northernmost_Latitude: 40.03
+#   Southernmost_Latitude: 40.03
+#   Easternmost_Longitude: -105.57
+#   Westernmost_Longitude: -105.57
+#   Elevation_m: 3170
+#-------------------
+# Data Collection
+#   Collection_Name:  CO678
+#   Earliest_Year: 1637
+#    Most_Recent_Year: 1983
+#   Time_Unit: CE
+#   Parameter_Keywords: width
+#   Core_Length_m:
+#   Notes: 
+#-------------------
+# Species
+#
+# Tree_Species_Download_Resource:  https://www.ncei.noaa.gov/pub/data/paleo/templates/tree-species-code.csv
+#   Tree_Species_Download_Description:  List of accepted tree species names and codes.
+#
+#   Species_Name: Picea engelmannii Parry ex Engelm.
+#   Common_Name: Engelmann spruce
+#    Tree_Species_Code: PCEN
+#-------------------
+# Chronology_Information 
+#   Chronology: 
+#---------------------
+# Variables 
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/PaST-thesaurus/SKOS/past-thesaurus-v1.0.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables list, one per line; shortname-tab- components: what, material, error, units, seasonality, data_type, detail, method, C or N for Character or Numeric data,additional information)
+## age_CE	age,,,,,tree ring,,,N,
+## ee118_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee118; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee118R_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee118R; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee13_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee222_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee229R_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee229R; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee23_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee23; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee25_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee25; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee262R_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee262R; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee27_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee27; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee278_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee278; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee344_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee344; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee415_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee415; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee416_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee416; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee437_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee437; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee45_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee45; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee46_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee46; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ee590_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: ee590; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-ser

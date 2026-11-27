@@ -1,0 +1,125 @@
+# Allen - Westin-Baldy Peak - PSME - ITRDB ID046
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43747
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43747.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id046-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/id046.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/id046.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-06
+#--------------------
+# Title
+#   Study_Name: Allen - Westin-Baldy Peak - PSME - ITRDB ID046
+#--------------------
+# Investigators
+#   Investigators: Allen, Eric; DeRose, Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: DeRose, R. Justin; Ryan Jess; Matthew F Bekker; James A Lutz; Joseph D Birch
+#   Published_Date_or_Year: 2025
+#   Published_Title: Dendrochronology of curl-leaf mountain mahogany (Cercocarpus ledifolius Nutt.)
+#   Journal_Name: Dendrochronologia
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.dendro.2025.126434
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Bureau of Reclamation WaterSmart Grant
+#   Grant: R13AC80039
+#--------------------
+# Site_Information
+#   Site_Name: Westin-Baldy Peak
+#   Location: Idaho
+#   Northernmost_Latitude: 42.15
+#   Southernmost_Latitude: 42.15
+#   Easternmost_Longitude: -112.07
+#   Westernmost_Longitude: -112.07
+#   Elevation_m: 2350
+#--------------------
+# Data_Collection
+#   Collection_Name: ID046
+#   First_Year: 1617
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WBD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WBD13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WBD13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end

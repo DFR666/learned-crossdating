@@ -1,0 +1,119 @@
+# DeRose - Maguire Canyon - PSME - ITRDB UT536
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16813
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16813.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut536-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut536-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut536.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut536.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-05-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-05-12
+#--------------------
+# Title
+#   Study_Name: DeRose - Maguire Canyon - PSME - ITRDB UT536
+#--------------------
+# Investigators
+#   Investigators: DeRose, R.J.(https://orcid.org/0000-0002-4849-7744); Allen, E.B.; Britton, J.; Nam, L.C.; Kershner, M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: R. Justin DeRose, Shih-Yu Wang, Brendan M. Buckley, and Matthew F. Bekker
+#   Journal_Name: The Holocene
+#   Published_Title: Tree-ring reconstruction of the level of Great Salt Lake, USA
+#   Published_Date_or_Year: 2014
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1177/0959683614530441
+#   Full_Citation: None
+#   Abstract: Utah's Great Salt Lake (GSL) is a closed-basin remnant of the larger Pleistocene-age Lake Bonneville. The modern instrumental record of the GSL-level (i.e. elevation) change is strongly modulated by Pacific Ocean coupled ocean/atmospheric oscillations at low frequency, and therefore reflects the decadal-scale wet/dry cycles that characterize the region. A within-basin network of seven tree-ring chronologies was developed to reconstruct the GSL water year (September-August) level, based upon the instrumental record of GSL level from 1876 to 2005. The result was a 576-year reconstruction of the GSL level that extends from 1429 to 2005; all calibration-verification tests commonly used in dendroclimatology were passed. The reconstruction explains 48% of the variance in the instrumental GSL level and exhibits significant periodicity at sub-decadal scales over the past six centuries. Meanwhile, predominance of multi-decadal periodicity in the early half of the record shifted to quasi-decadal dominance in the latter half, and this is consistent with that of proxy reconstructions of the Pacific Decadal Oscillation. The GSL-level reconstruction is a crucial component to improving our insight into the possible controls of coupled ocean-atmosphere interactions on precipitation delivery.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Maguire Canyon
+#   Location: Utah
+#   Northernmost_Latitude: 41.35
+#   Southernmost_Latitude: 41.35
+#   Easternmost_Longitude: -111.9667
+#   Westernmost_Longitude: -111.9667
+#   Elevation_m: 2133
+#--------------------
+# Data_Collection
+#   Collection_Name: UT536
+#   First_Year: 1370
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MCD3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD5A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD5A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD6A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD6A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD6B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD6B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD6C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD6C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD7A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD7A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD7B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD7B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD8A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD8A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD8B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD9A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD9A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD9B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD9B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCD12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCD26A_raw	t

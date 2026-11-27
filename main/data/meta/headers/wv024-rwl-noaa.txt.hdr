@@ -1,0 +1,136 @@
+# de Graauw - McCoy Fort - QUAL - ITRDB WV024
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28240
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28240.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv024-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv024-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv024.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv024.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - McCoy Fort - QUAL - ITRDB WV024
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (McCoy Fort; MCF). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: McCoy Fort
+#   Location: West Virginia
+#   Northernmost_Latitude: 37.99
+#   Southernmost_Latitude: 37.99
+#   Easternmost_Longitude: -80.48
+#   Westernmost_Longitude: -80.48
+#   Elevation_m: 675
+#--------------------
+# Data_Collection
+#   Collection_Name: WV024
+#   First_Year: 1684
+#   Last_Year: 1871
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MCF003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF021A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF021A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF019B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF019B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF015B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF015B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF017A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF017A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF006A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF006A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF016A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF016A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mcf009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mcf009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF022A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF022A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF013A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF013A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCF001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCF001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mcf018A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mcf018A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MCF003A_raw	MCF021A_raw	MCF019B_raw	MCF015B_raw	MCF017A_raw	MCF006A_raw	MCF010A_raw	MCF004A_raw	MCF016A_raw	MCF002A_raw	mcf009_raw	MCF022A_raw	MCF005A_raw	MCF012A_raw	MCF013A_raw	MCF001A_raw	mcf018A_raw
+1684	NA	NA	NA	NA	NA	NA	NA	1.868	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1685	NA	NA	NA	NA	NA	NA	NA	1.326	2.32	NA	NA	NA	NA	NA	NA	NA	NA
+1686	NA	NA	NA	NA	NA	NA	NA	0.876	0.972	NA	NA	NA	NA	NA	NA	NA	NA
+1687	NA	NA	NA	NA	NA	NA	NA	1.123	1.361	NA	NA	NA	NA	NA	NA	NA	NA
+1688	NA	NA	NA	NA	NA	NA	NA	0.917	1.673	NA	NA	NA	NA	NA	NA	NA	NA
+1689	NA	NA	NA	NA	NA	NA	NA	1.259	2.339	NA	NA	NA	NA	NA	NA	NA	NA
+1690	NA	NA	NA	NA	NA	NA	NA	0.467	0.883	NA	NA	NA	NA	NA	NA	NA	NA
+1691	NA	NA	NA	NA	NA	NA	NA	1.674	1.189	NA	NA	NA	NA	NA	NA	NA	NA
+1692	NA	NA	NA	NA	NA	NA	NA	1.721	1.41	NA	NA	NA	NA	NA	NA	NA	NA
+1693	NA	NA	NA	NA	NA	NA	NA	1.331	1.122	NA	NA	NA	NA	NA	NA	NA	NA
+1694	NA	NA	NA	NA	NA	NA	2.383	1.71	1.601	NA	NA	NA	NA	NA	NA	NA	NA
+1695	NA	NA	NA	NA	NA	NA	2.344	1.402	1.663	NA	NA	NA	NA	NA	NA	NA	NA
+1696	NA	NA	NA	NA	NA	NA	2.095	1.643	1

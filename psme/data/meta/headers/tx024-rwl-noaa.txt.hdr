@@ -1,0 +1,127 @@
+# Stahle - Red Rock Creek - QUST - ITRDB TX024
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4931
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4931.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tx024-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tx024-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tx024.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tx024.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stahle - Red Rock Creek - QUST - ITRDB TX024
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Red Rock Creek
+#   Location: Texas
+#   Northernmost_Latitude: 30.83
+#   Southernmost_Latitude: 30.83
+#   Easternmost_Longitude: -98.52
+#   Westernmost_Longitude: -98.52
+#   Elevation_m: 350
+#--------------------
+# Data_Collection
+#   Collection_Name: TX024
+#   First_Year: 1735
+#   Last_Year: 1982
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RED01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED21C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED21C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED27C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED27C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RED28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RED28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of

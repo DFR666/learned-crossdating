@@ -1,0 +1,126 @@
+# McTague - Northway Junction Update - PCMA - ITRDB AK211
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/39719
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-39719.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak211-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak211.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak211.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-07-29
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-07-29
+#--------------------
+# Title
+#   Study_Name: McTague - Northway Junction Update - PCMA - ITRDB AK211
+#--------------------
+# Investigators
+#   Investigators: McTague, L.; Stewart, A.K.; Hubbard, T.D.; Heinrich, C.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: samples collected for reaction-wood analysis
+#--------------------
+# Publication
+#   Authors: Stewart, A.K., Heinrich, C.E., and Hubbard, T.D.
+#   Published_Date_or_Year: 2017
+#   Published_Title: Dendrogeomorphic evidence of frequent mass movement using reaction wood in black spruce: Alaska Highway milepost 1267, Northway Junction, Alaska
+#   Journal_Name: Alaska Division of Geological & Geophysical Surveys Report of Investigation
+#   Volume: 2017-7
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI: 10.14509/29734
+#   Full_Citation: Stewart, A.K., Heinrich, C.E., and Hubbard, T.D., 2017, Dendrogeomorphic evidence of frequent mass movement using reaction wood in black spruce: Alaska Highway milepost 1267, Northway Junction, Alaska. Alaska Division of Geological & Geophysical Surveys Report of Investigation, 2017-7, 24 p. DOI: http://doi.org/10.14509/29734
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: St. Lawrence University
+#   Grant: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:  Alaska Departments of Geological and Geophysical Surveys
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Northway Junction Update
+#   Location: Alaska
+#   Northernmost_Latitude: 63.0465
+#   Southernmost_Latitude: 63.0465
+#   Easternmost_Longitude: -141.8289
+#   Westernmost_Longitude: -141.8289
+#   Elevation_m: 550
+#--------------------
+# Data_Collection
+#   Collection_Name: AK211
+#   First_Year: 1841
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NWJ01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ11b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NWJ11b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NWJ12a_raw	total ring widt

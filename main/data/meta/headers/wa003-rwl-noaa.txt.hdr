@@ -1,0 +1,130 @@
+# Brubaker - Big Boulder Creek - PSME - ITRDB WA003
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2879
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2879.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa003-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa003-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa003.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa003.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Brubaker - Big Boulder Creek - PSME - ITRDB WA003
+#--------------------
+# Investigators
+#   Investigators: Brubaker, L.B.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Big Boulder Creek
+#   Location: Washington
+#   Northernmost_Latitude: 48.83
+#   Southernmost_Latitude: 48.83
+#   Easternmost_Longitude: -118.3
+#   Westernmost_Longitude: -118.3
+#   Elevation_m: 976
+#--------------------
+# Data_Collection
+#   Collection_Name: WA003
+#   First_Year: 1743
+#   Last_Year: 1975
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 241091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241182_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 241202_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 241202; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	241091_raw	241092_raw	241101_raw	241102_raw	241111_

@@ -1,0 +1,127 @@
+# Stambaugh - Grand River Basin - QUSP - ITRDB MO047
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8572
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8572.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo047-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo047-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo047.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo047.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Grand River Basin - QUSP - ITRDB MO047
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Guyette, R.P.; McMurry, E.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Grand River Basin
+#   Location: Missouri
+#   Northernmost_Latitude: 40.08
+#   Southernmost_Latitude: 40.08
+#   Easternmost_Longitude: -93.58
+#   Westernmost_Longitude: -93.58
+#   Elevation_m: 240
+#--------------------
+# Data_Collection
+#   Collection_Name: MO047
+#   First_Year: 986
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LM018a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM018a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM021a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM021a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM009a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM009a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM003a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM003a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM008a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM008a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM016a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM016a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM005a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM005a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM013a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM013a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM012a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM012a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM015a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM015a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM007a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM007a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM019a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM019a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM004a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM004a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM014a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM014a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM011a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM011a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM020a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM020a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM006a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM006a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LM017a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LM017a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT002a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT002a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT006a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT006a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT001a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT001a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT004a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT004a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT011a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT011a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LT008a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LT008a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marke

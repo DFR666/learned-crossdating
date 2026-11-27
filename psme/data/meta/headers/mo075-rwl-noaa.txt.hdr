@@ -1,0 +1,113 @@
+# Voelker - MOFEP - PIEC - ITRDB MO075
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15290
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15290.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo075-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo075-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo075.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo075.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-05-21
+#--------------------
+# Title
+#   Study_Name: Voelker - MOFEP - PIEC - ITRDB MO075
+#--------------------
+# Investigators
+#   Investigators: Voelker, S.L.; Muzika, R.; Guyette, R.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Data were collected on tagged trees from MOFEP plots that were #  dominated by black oak, scarlet oak and shortleaf pine. The trees were #  dominant or co-dominant. Each series ID represents the site (first #  digit) plot (second two digits) and tree (last three digits). NOAA Template Raw Measurements file added 2019-02-08.# #  Publication DOI: 10.1890/0012-9615(2006)076[0549:HCGEDW]2.0.CO;2
+#--------------------
+# Publication
+#   Authors: Steven L. Voelker, Rose-Marie Muzika, Richard P. Guyette, and Michael C. Stambaugh
+#   Journal_Name: Ecological Monographs
+#   Published_Title: Historical CO2 growth enhancement declines with age in Quercus and Pinus
+#   Published_Date_or_Year: 2006
+#   Volume: 76
+#   Pages: 549-564
+#   Issue: 4
+#   Report_Number: 
+#   DOI: 10.1890/0012-9615(2006)076[0549:HCGEDW]2.0.CO;2
+#   Full_Citation: 
+#   Abstract: Despite experimental evidence showing that elevated CO2 levels increase growth in most plants, the isolation of a signal consistent with anthropogenically caused increases in atmospheric CO2 from the dendrochronological record has shown mixed results. Our extensive sets of tree ring data from the Ozark Mountains in Missouri showed that since 1850, Quercus velutina Lam., Quercus coccinea Muench., and Pinus echinata Mill. trees increased in stem growth coincidently with increases in atmospheric CO2. Those long-term increases in radial growth appear unrelated to historical disturbance levels for the region, to long-term changes in relevant climatic variables, or to productivity of sites sampled for the purpose of creating a time sequence of tree ring growth. It is still unclear what the potential role of nitrogen deposition might have been for tree growth. We cross-dated a large number of increment cores and aligned the ring width data by pith date for accurate age constant assessments of growth over the past 150 years. Thus, we circumvented changes in growth trend associated with differences in physiological functioning during development, as well as the need for statistical detrending that removes an unknown degree of long-term environmental signal, the so called segment length curse that applies to standard dendrochronological investigations. When the positive relationship between CO2 and ring width was examined at different ages, an ontogenetic decline in the rate of growth stimulation was found. Specifically, both the pooled Quercus spp. and P. echinata were characterized by a negative exponential pattern of response over a developmental sequence through age 50. Further knowledge of an intrinsic decline in CO2 sensitivity with tree age or size such as this may be important for increased accuracy in estimating terrestrial carbon stocks across successional landscapes.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: MOFEP
+#   Location: Missouri
+#   Northernmost_Latitude: 37.1
+#   Southernmost_Latitude: 37.1
+#   Easternmost_Longitude: -91.1
+#   Westernmost_Longitude: -91.1
+#   Elevation_m: 250
+#--------------------
+# Data_Collection
+#   Collection_Name: MO075
+#   First_Year: 1815
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 102002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102056_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102056; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102058_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102058; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102075_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102075; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102086_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102086; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102087_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102087; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102090_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102090; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 111063_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 111063; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 111064_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 111064; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 112037_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 112037; units are 0.01 mm if end-of-series marker is

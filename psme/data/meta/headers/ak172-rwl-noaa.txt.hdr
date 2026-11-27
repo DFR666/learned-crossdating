@@ -1,0 +1,117 @@
+# Barclay - Copper River Delta Spruce B - TSME - ITRDB AK172
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27973
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27973.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak172-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak172-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak172.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak172.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-12
+#--------------------
+# Title
+#   Study_Name: Barclay - Copper River Delta Spruce B - TSME - ITRDB AK172
+#--------------------
+# Investigators
+#   Investigators: Barclay, D.; Yager, E.M.; Graves, J.; Kloczko, M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2020-05-12.
+#--------------------
+# Publication
+#   Authors: David J. Barclay, Elowyn M. Yager, Jason Graves, Michael Kloczko, Parker E. Calkin
+#   Journal_Name: Quaternary Science Reviews
+#   Published_Title: Late Holocene glacial history of the Copper River Delta, coastal south-central Alaska, and controls on valley glacier fluctuations
+#   Published_Date_or_Year: 2013
+#   Volume: 81
+#   Pages: 74-89
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.quascirev.2013.10.001
+#   Full_Citation: None
+#   Abstract: Fluctuations of four valley glaciers in coastal south-central Alaska are reconstructed for the past two millennia. Tree-ring crossdates on 216 glacially killed stumps and logs provide the primary age control, and are integrated with glacial stratigraphy, ages of living trees on extant landforms, and historic forefield photographs to constrain former ice margin positions. Sheridan Glacier shows four distinct phases of advance: in the 530s to c.640s in the First Millennium A.D., and the 1240s to 1280s, 1510s to 1700s, and c.1810s to 1860s during the Little Ice Age (LIA). The latter two LIA advances are also recorded on the forefields of nearby Scott, Sherman and Saddlebag glaciers. Comparison of the Sheridan record with other two-millennia long tree-ring constrained valley glacier histories from south-central Alaska and Switzerland shows the same four intervals of advance. These expansions were coeval with decreases in insolation, supporting solar irradiance as the primary pacemaker for centennial-scale fluctuations of mid-latitude valley glaciers prior to the 20th century. Volcanic aerosols, coupled atmospheric-oceanic systems, and local glacier-specific effects may be important to glacier fluctuations as supplemental forcing factors, for causing decadal-scale differences between regions, and as a climatic filter affecting the magnitude of advances.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 9912124, 9905493
+#--------------------
+# Site_Information
+#   Site_Name: Copper River Delta
+#   Location: Alaska
+#   Northernmost_Latitude: 60.545
+#   Southernmost_Latitude: 60.545
+#   Easternmost_Longitude: -145.25
+#   Westernmost_Longitude: -145.25
+#   Elevation_m: 60
+#--------------------
+# Data_Collection
+#   Collection_Name: AK172
+#   First_Year: 235
+#   Last_Year: 599
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea sitchensis (Bong.) Carrière
+#   Common_Name: Sitka spruce
+#   Tree_Species_Code: PCSI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SH52B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH52B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH55C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH55C1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH55C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH55C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH55M1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH55M1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH55M2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH55M2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH71A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH71A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH71B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH71B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81C1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SH81G_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SH81G; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of

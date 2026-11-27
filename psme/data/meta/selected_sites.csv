@@ -1,0 +1,189 @@
+﻿file,site,site_name,location,lat,lon,elev_m,first_year,last_year,species_code,species_name,genus,parameter,region
+az023-rwl-noaa.txt,az023,Navajo National Monument,Arizona,36.67,-110.5,2012.0,1304.0,1962.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az027-rwl-noaa.txt,az027,Mogollon Rim,Arizona,34.38,-111.0,2284.0,1593.0,1965.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az033-rwl-noaa.txt,az033,Galiuro Mountains Site A,Arizona,32.58,-110.28,2134.0,1650.0,1965.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az040-rwl-noaa.txt,az040,Clark Peak Saddle Pinaleno Mountains,Arizona,32.7,-109.98,2682.0,1630.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az046-rwl-noaa.txt,az046,Defiance West (Defiance/Nazlini),Arizona,35.87,-109.43,2134.0,1474.0,1965.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az050-rwl-noaa.txt,az050,Walnut Canyon Site A,Arizona,35.18,-111.5,1981.0,1646.0,1966.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az052-rwl-noaa.txt,az052,Alpine San Francisco River Watershed,Arizona,33.9,-109.17,2743.0,1666.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az056-rwl-noaa.txt,az056,Ladybug Peak Pinaleno Mountains,Arizona,32.62,-109.82,2652.0,1625.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az060-rwl-noaa.txt,az060,Dragon Creek  Bright Angel Creek Watershed,Arizona,36.25,-112.13,2560.0,1695.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az062-rwl-noaa.txt,az062,Upper Watershed Bright Angel Creek,Arizona,36.33,-112.07,2774.0,1613.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az063-rwl-noaa.txt,az063,Point Imperial Bright Angel Creek Watershed,Arizona,36.28,-111.97,2682.0,1617.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az080-rwl-noaa.txt,az080,Spider Rock Canyon de Chelly,Arizona,36.1,-109.35,1905.0,1598.0,1971.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az082-rwl-noaa.txt,az082,Canyon de Chelly,Arizona,36.1,-109.38,1828.0,1376.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az105-rwl-noaa.txt,az105,Escudilla-Paddy Creek,Arizona,33.95,-109.13,3200.0,1599.0,1973.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az109-rwl-noaa.txt,az109,Hualapai Peak,Arizona,35.0,-113.0,1900.0,1598.0,1971.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az501-rwl-noaa.txt,az501,Santa Catalina Mountains High,Arizona,32.42,-110.77,2774.0,1526.0,1968.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az503-rwl-noaa.txt,az503,Nantack Gap,Arizona,33.3,-109.75,2027.0,1650.0,1966.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az504-rwl-noaa.txt,az504,Santa Rita Mountains High (Florida Canyon),Arizona,31.72,-110.85,2438.0,1645.0,1966.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az505-rwl-noaa.txt,az505,Saddle Mountain Road,Arizona,36.42,-112.0,2745.0,1693.0,1975.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az514-rwl-noaa.txt,az514,Black River Arizona,Arizona,33.8,-109.32,2438.0,1580.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az515-rwl-noaa.txt,az515,Bear Wallow AZ,Arizona,32.42,-110.73,2484.0,1610.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az519-rwl-noaa.txt,az519,Green Mountain,Arizona,32.38,-110.68,2194.0,1550.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az531-rwl-noaa.txt,az531,North Slope,Arizona,32.22,-110.55,2441.0,1640.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az534-rwl-noaa.txt,az534,Pinery Canyon,Arizona,31.93,-109.27,2286.0,1650.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az535-rwl-noaa.txt,az535,San Francisco Peaks B,Arizona,35.32,-111.72,2682.0,1770.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az536-rwl-noaa.txt,az536,Post Creek,Arizona,32.68,-109.88,2727.0,1610.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az537-rwl-noaa.txt,az537,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1640.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az544-rwl-noaa.txt,az544,Santa Rita,Arizona,31.72,-110.83,2407.0,1600.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az548-rwl-noaa.txt,az548,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1680.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az549-rwl-noaa.txt,az549,Peter's Flat Pinaleno Mountains,Arizona,32.7,-109.93,2950.0,1557.0,1991.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az551-rwl-noaa.txt,az551,Fly Peak Chiricahua Mountains,Arizona,31.85,-109.3,2790.0,1703.0,1983.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az554-rwl-noaa.txt,az554,Baldy Peak,Arizona,33.97,-109.55,2940.0,1556.0,1983.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az555-rwl-noaa.txt,az555,Mt. Lemon,Arizona,32.45,-110.78,2700.0,1568.0,1983.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az556-rwl-noaa.txt,az556,Scheelite Canyon Huachuca Mountains,Arizona,31.45,-110.35,1750.0,1630.0,1995.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az557-rwl-noaa.txt,az557,Reef of Rocks,Arizona,32.45,-110.78,2550.0,1321.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az558-rwl-noaa.txt,az558,Webb Peak  Pinalenos,Arizona,32.7,-109.92,3025.0,1464.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az559-rwl-noaa.txt,az559,Webb Peak LTRR 2001,Arizona,32.72,-109.92,3020.0,1571.0,2001.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az566-rwl-noaa.txt,az566,Bear Canyon,Arizona,32.377,-110.685,1877.0,1698.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az568-rwl-noaa.txt,az568,Black River Arizona,Arizona,33.8,-109.32,2438.0,1565.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az571-rwl-noaa.txt,az571,Douglas Canyon,Arizona,32.627,-110.298,2074.0,1652.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az573-rwl-noaa.txt,az573,Florida Low,Arizona,31.726,-110.84,2278.0,1628.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az574-rwl-noaa.txt,az574,Florida Saddle,Arizona,31.723,-110.839,2385.0,1490.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az579-rwl-noaa.txt,az579,Ladybug Peak,Arizona,32.622,-109.819,2667.0,1626.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az580-rwl-noaa.txt,az580,Onion Saddle,Arizona,31.924,-109.263,2316.0,1608.0,2010.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az581-rwl-noaa.txt,az581,Paddys River,Arizona,32.586,-110.283,2252.0,1605.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az582-rwl-noaa.txt,az582,Potato Patch,Arizona,35.09,-113.9,2300.0,1797.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az583-rwl-noaa.txt,az583,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1618.0,2010.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az584-rwl-noaa.txt,az584,Reef of Rocks,Arizona,32.45,-110.78,2550.0,1150.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az586-rwl-noaa.txt,az586,Rincon Peak,Arizona,32.12,-110.52,2200.0,1591.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az587-rwl-noaa.txt,az587,Santa Catalina High,Arizona,32.442,-110.784,2746.0,1536.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az588-rwl-noaa.txt,az588,Scheelite Canyon,Arizona,31.461,-110.355,1812.0,1630.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az589-rwl-noaa.txt,az589,Navajo Mountain 2,Arizona,36.6833,-110.5333,,340.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az590-rwl-noaa.txt,az590,Wahl Knoll,Arizona,33.992,-109.381,2969.0,1458.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az591-rwl-noaa.txt,az591,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1645.0,2010.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az593-rwl-noaa.txt,az593,Webb Peak,Arizona,32.712,-109.922,3014.0,1464.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az609-rwl-noaa.txt,az609,San Francisco Peaks B,Arizona,35.32,-111.72,2682.0,1763.0,2016.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+az624-rwl-noaa.txt,az624,South Canyon,Arizona,36.352,-112.101,2775.0,1850.0,2018.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+co021-rwl-noaa.txt,co021,Schulman Old Tree Number 1 Mesa Verde,Colorado,37.2,-108.5,2103.0,1400.0,1963.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co033-rwl-noaa.txt,co033,El Dorado Canyon,Colorado,39.93,-105.28,1981.0,1610.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co036-rwl-noaa.txt,co036,Big Thompson,Colorado,40.42,-105.28,1890.0,1700.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co039-rwl-noaa.txt,co039,Horsetooth Summit,Colorado,40.57,-105.2,2073.0,1580.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co045-rwl-noaa.txt,co045,Colorado Transect (522009  492009  412009  452009),Colorado,39.0,-105.0,1920.0,1855.0,1960.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co046-rwl-noaa.txt,co046,Antonito Site A,Colorado,37.07,-106.18,2637.0,1684.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co050-rwl-noaa.txt,co050,New North Park,Colorado,40.92,-106.33,2469.0,1354.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co052-rwl-noaa.txt,co052,Eagle CO,Colorado,39.65,-106.87,1951.0,1107.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co053-rwl-noaa.txt,co053,Black Canyon of the Gunnison River,Colorado,38.57,-107.7,2426.0,1478.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co055-rwl-noaa.txt,co055,Salida,Colorado,38.48,-105.93,2195.0,1328.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co060-rwl-noaa.txt,co060,Chicago Creek,Colorado,39.68,-105.63,2835.0,1441.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co061-rwl-noaa.txt,co061,Upper Gunnison,Colorado,38.68,-106.87,2530.0,1322.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co066-rwl-noaa.txt,co066,Dolores,Colorado,37.58,-108.55,2195.0,1457.0,1978.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co076-rwl-noaa.txt,co076,Bobcat Canyon,Colorado,37.17,-108.52,2042.0,1389.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co502-rwl-noaa.txt,co502,Wagon Wheel Gap,Colorado,37.8,-106.83,2743.0,1452.0,1940.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co509-rwl-noaa.txt,co509,Spruce Canyon,Colorado,37.18,-108.48,2115.0,1373.0,1978.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co533-rwl-noaa.txt,co533,Eldorado Canyon,Colorado,39.93,-105.27,1889.0,1550.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co537-rwl-noaa.txt,co537,Horsetooth Reservior B,Colorado,40.53,-105.2,2097.0,1800.0,1987.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co540-rwl-noaa.txt,co540,Kassler Recollect,Colorado,39.45,-105.13,1828.0,1800.0,1988.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co566-rwl-noaa.txt,co566,Valley View Ranch,Colorado,39.07,-104.43,2170.0,1534.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co572-rwl-noaa.txt,co572,Lily Lake,Colorado,40.32,-105.55,2800.0,894.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co580-rwl-noaa.txt,co580,Land's End,Colorado,39.0,-108.15,2987.0,1135.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co581-rwl-noaa.txt,co581,Seedhouse,Colorado,40.75,-106.85,2377.0,1539.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co589-rwl-noaa.txt,co589,Almont Triangle,Colorado,38.73,-106.8,2926.0,1319.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co592-rwl-noaa.txt,co592,Big Thompson Recollection,Colorado,40.42,-105.28,1890.0,1550.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co593-rwl-noaa.txt,co593,Cathedral Creek,Colorado,38.08,-107.0,2895.0,1372.0,2002.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co597-rwl-noaa.txt,co597,Dillon,Colorado,39.6,-105.9,2880.0,1372.0,2002.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co599-rwl-noaa.txt,co599,Douglas Pass,Colorado,39.6,-108.8,2591.0,1382.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co603-rwl-noaa.txt,co603,Eldorado Canyon Recollection,Colorado,39.93,-105.27,1889.0,1541.0,2002.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co604-rwl-noaa.txt,co604,Green Mountain Reservoir,Colorado,39.85,-106.23,2514.0,1378.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co606-rwl-noaa.txt,co606,Hot Sulphur Springs,Colorado,40.07,-106.13,2499.0,1571.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co609-rwl-noaa.txt,co609,McGee Gulch,Colorado,38.85,-106.02,2743.0,1541.0,1997.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co613-rwl-noaa.txt,co613,New North Park Recollection,Colorado,40.92,-106.33,2469.0,1486.0,2001.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co617-rwl-noaa.txt,co617,Princeton,Colorado,38.8,-106.23,2956.0,1169.0,2002.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co619-rwl-noaa.txt,co619,Peak to Peak,Colorado,40.02,-105.52,2746.0,1192.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co620-rwl-noaa.txt,co620,Red Creek,Colorado,38.53,-107.22,2835.0,1525.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co624-rwl-noaa.txt,co624,Sargents,Colorado,38.4,-106.43,2621.0,1275.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co628-rwl-noaa.txt,co628,Stultz Trail,Colorado,38.33,-105.27,2465.0,1480.0,1997.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co630-rwl-noaa.txt,co630,Vasquez Mountain,Colorado,40.03,-106.07,2865.0,1454.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co632-rwl-noaa.txt,co632,Wet Mountains,Colorado,37.9,-105.15,2690.0,1336.0,1997.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co644-rwl-noaa.txt,co644,Eagle 11,Colorado,39.65,-106.8667,1950.0,379.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co646-rwl-noaa.txt,co646,Green Mountain Reservoir,Colorado,39.85,-106.23,2514.0,602.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co647-rwl-noaa.txt,co647,Navajo Canyon,Colorado,37.2,-108.5,2134.0,1230.0,2005.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co651-rwl-noaa.txt,co651,Mancos River,Colorado,37.2739,-108.3478,2226.0,722.0,2011.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co652-rwl-noaa.txt,co652,Mancos River,Colorado,37.2739,-108.3478,2226.0,480.0,2011.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co658-rwl-noaa.txt,co658,Almont Triangle,Colorado,38.73,-106.8,2926.0,1319.0,2013.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co662-rwl-noaa.txt,co662,Eagle CO,Colorado,39.65,-106.87,1951.0,203.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co665-rwl-noaa.txt,co665,Mount Hermon,Colorado,39.066667,-104.933333,2410.0,1561.0,2003.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co667-rwl-noaa.txt,co667,Land's End,Colorado,39.0,-108.15,2987.0,380.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co668-rwl-noaa.txt,co668,Monarch Pass,Colorado,38.45,-106.38333,3650.0,1634.0,2000.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+co671-rwl-noaa.txt,co671,New North Park Recollection,Colorado,40.92,-106.33,2469.0,635.0,2005.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm004-rwl-noaa.txt,nm004,Silver Springs Canyon,New Mexico,33.0,-105.67,2438.0,1542.0,1965.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm010-rwl-noaa.txt,nm010,Luna San Francisco River Watershed,New Mexico,33.9,-108.92,2697.0,1666.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm011-rwl-noaa.txt,nm011,Fox Mountain San Francisco River Watershed,New Mexico,34.03,-108.75,2713.0,1628.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm012-rwl-noaa.txt,nm012,Rainy Mesa San Francisco River Watershed,New Mexico,33.53,-108.63,2741.0,1520.0,1967.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm020-rwl-noaa.txt,nm020,Organ Mountains Site 3,New Mexico,32.35,-106.55,2438.0,1597.0,1970.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm022-rwl-noaa.txt,nm022,Ditch Canyon,New Mexico,37.0,-107.82,2073.0,1660.0,1971.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm024-rwl-noaa.txt,nm024,Pueblito Canyon,New Mexico,36.68,-107.32,2103.0,1643.0,1971.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm025-rwl-noaa.txt,nm025,Satan Pass,New Mexico,35.6,-108.13,2286.0,1381.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm026-rwl-noaa.txt,nm026,Echo Amphitheater,New Mexico,36.35,-106.52,2042.0,1362.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm039-rwl-noaa.txt,nm039,Ruidosa Ridge,New Mexico,35.53,-105.57,2286.0,1690.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm046-rwl-noaa.txt,nm046,Los Alamos New Mexico,New Mexico,35.87,-106.3,2164.0,1681.0,1969.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm063-rwl-noaa.txt,nm063,White Creek,New Mexico,33.25,-108.5,2134.0,1636.0,1980.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm097-rwl-noaa.txt,nm097,Wofford Lookout Tower,New Mexico,32.98,-105.7,2791.0,1663.0,1965.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm112-rwl-noaa.txt,nm112,Gallinas Mountains,New Mexico,34.23,-105.78,2170.0,1644.0,1982.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm503-rwl-noaa.txt,nm503,Ditch Canyon B,New Mexico,36.98,-107.07,2073.0,1487.0,1978.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm520-rwl-noaa.txt,nm520,Crystal,New Mexico,35.97,-108.8,2755.0,1540.0,1978.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm537-rwl-noaa.txt,nm537,Pueblita Canyon,New Mexico,36.68,-107.32,2073.0,1570.0,1978.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm565-rwl-noaa.txt,nm565,Black Mountain NM,New Mexico,33.38,-108.23,2651.0,1470.0,1986.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm570-rwl-noaa.txt,nm570,Sierra Blanca Ruidoso,New Mexico,33.33,-105.67,3120.0,1554.0,1983.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm571-rwl-noaa.txt,nm571,Sandia Crest,New Mexico,35.25,-107.5,3000.0,1735.0,1983.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm572-rwl-noaa.txt,nm572,El Malpais National Monument,New Mexico,34.97,-108.1,2423.0,-130.0,1992.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm579-rwl-noaa.txt,nm579,Sunspot,New Mexico,32.8,-105.8,2865.0,1627.0,1992.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm580-rwl-noaa.txt,nm580,El Malpais update,New Mexico,34.97,-108.18,2375.0,-136.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm583-rwl-noaa.txt,nm583,Echo Amphitheater,New Mexico,36.35,-106.52,2042.0,1295.0,2007.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm584-rwl-noaa.txt,nm584,Mesa Alta,New Mexico,36.2833,-106.6166,2525.0,644.0,2007.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm586-rwl-noaa.txt,nm586,Bear Canyon West,New Mexico,35.9167,-106.6833,2561.0,1298.0,2007.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm587-rwl-noaa.txt,nm587,Fenton Lake,New Mexico,35.88,-106.67,2560.0,1304.0,2007.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm590-rwl-noaa.txt,nm590,Black Mountain 2,New Mexico,33.355,-108.259,2489.0,1304.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm592-rwl-noaa.txt,nm592,Ditch Canyon 2,New Mexico,36.996,-107.801,2036.0,1610.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm593-rwl-noaa.txt,nm593,Echo Amphitheater 2,New Mexico,36.357,-106.526,2029.0,1295.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm594-rwl-noaa.txt,nm594,Emory Pass,New Mexico,32.914,-107.765,2540.0,1801.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm596-rwl-noaa.txt,nm596,Fox Mountain,New Mexico,34.069,-108.702,2707.0,1591.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm599-rwl-noaa.txt,nm599,Luna South,New Mexico,33.733,-108.958,2600.0,1665.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm600-rwl-noaa.txt,nm600,Magdalena Mountains,New Mexico,33.984,-107.167,3044.0,622.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm601-rwl-noaa.txt,nm601,Organ Mountains,New Mexico,32.349,-106.564,2475.0,1597.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm602-rwl-noaa.txt,nm602,Pueblita Canyon 2,New Mexico,36.701,-107.32,2005.0,1643.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm606-rwl-noaa.txt,nm606,Sandia Mountain,New Mexico,35.25,-107.5,,785.0,1995.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm608-rwl-noaa.txt,nm608,Satan Pass,New Mexico,35.6,-108.13,2286.0,1313.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm609-rwl-noaa.txt,nm609,Sunspot,New Mexico,32.8,-105.8,2865.0,1627.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm611-rwl-noaa.txt,nm611,Wolf Hollow,New Mexico,33.407,-108.216,2532.0,1669.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm615-rwl-noaa.txt,nm615,El Malpais National Monument,New Mexico,34.97,-108.1,2423.0,0.0,2004.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+nm616-rwl-noaa.txt,nm616,Gallinas Mountains 2,New Mexico,34.244,-105.796,2439.0,1616.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+tx046-rwl-noaa.txt,tx046,Guadalupe Peak,Texas,31.9,-104.85,2438.0,1537.0,1992.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+tx056-rwl-noaa.txt,tx056,Guadalupe Peak,Texas,31.9,-104.85,2438.0,1362.0,2008.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut023-rwl-noaa.txt,ut023,White Canyon,Utah,37.62,-110.02,1859.0,1347.0,1972.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut501-rwl-noaa.txt,ut501,Uinta Mountains Site C,Utah,40.57,-109.95,2289.0,1635.0,1971.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut505-rwl-noaa.txt,ut505,Nine Mile Canyon High,Utah,39.78,-110.3,1920.0,1194.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut513-rwl-noaa.txt,ut513,Bryce Point,Utah,37.6,-112.15,2500.0,1336.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut514-rwl-noaa.txt,ut514,Upper Henderson Canyon,Utah,37.72,-111.93,3000.0,1259.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut515-rwl-noaa.txt,ut515,Yovimpa Point,Utah,37.47,-112.25,2750.0,1436.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut523-rwl-noaa.txt,ut523,Salt Lake Tabernacle basement timbers,Utah,40.8,-111.9,2835.0,1702.0,1862.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut529-rwl-noaa.txt,ut529,Beef Basin,Utah,37.9333,-109.8,2431.0,350.0,2005.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut530-rwl-noaa.txt,ut530,Harmon Canyon,Utah,39.6,-110.333,2134.0,-322.0,2005.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut536-rwl-noaa.txt,ut536,Maguire Canyon,Utah,41.35,-111.9667,2133.0,1370.0,2012.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut537-rwl-noaa.txt,ut537,Willard Ridge,Utah,41.3667,-111.95,2750.0,1133.0,2011.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut538-rwl-noaa.txt,ut538,Naomi Peak,Utah,41.91,-111.65,2730.0,1274.0,2010.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut544-rwl-noaa.txt,ut544,White Canyon,Utah,37.62,-110.02,1859.0,1347.0,2009.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut548-rwl-noaa.txt,ut548,Cedar Breaks National Monument,Utah,37.6596,-112.856,3069.0,1395.0,2019.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut551-rwl-noaa.txt,ut551,Bear Lake Summit,Utah,41.899,-111.476,2420.0,1840.0,2019.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+ut563-rwl-noaa.txt,ut563,Big Cottonwood East,Utah,40.64,-111.63,2250.0,1886.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut564-rwl-noaa.txt,ut564,Big Cottonwood West,Utah,40.632,-111.71,2150.0,1846.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut565-rwl-noaa.txt,ut565,Blacksmith Fork,Utah,41.623,-111.664,1750.0,1865.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut566-rwl-noaa.txt,ut566,Big Cottonwood East - Days Fork,Utah,40.639,-111.629,2250.0,1912.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut567-rwl-noaa.txt,ut567,Ferguson Canyon,Utah,40.612,-111.776,1830.0,1898.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut568-rwl-noaa.txt,ut568,Green Canyon North,Utah,41.803,-111.708,2000.0,1842.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut569-rwl-noaa.txt,ut569,Green Canyon South,Utah,41.773,-111.737,1750.0,1802.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut570-rwl-noaa.txt,ut570,Logan Canyon,Utah,41.765,-111.667,1700.0,1886.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut571-rwl-noaa.txt,ut571,Millcreek Alexander Basin,Utah,40.693,-111.673,2150.0,1854.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut572-rwl-noaa.txt,ut572,Millcreek Bowman Fork,Utah,40.699,-111.717,1850.0,1878.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut573-rwl-noaa.txt,ut573,Millcreek Box Canyon,Utah,40.707,-111.69,2060.0,1832.0,1999.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut574-rwl-noaa.txt,ut574,Millcreek Mouth,Utah,40.69,-111.75,1850.0,1881.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut575-rwl-noaa.txt,ut575,Mill D South,Utah,40.68,-111.65,2300.0,1873.0,1998.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut584-rwl-noaa.txt,ut584,Crawford Mountain,Utah,41.65,-111.11,2330.0,944.0,2018.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut586-rwl-noaa.txt,ut586,Jardine Juniper Trail,Utah,41.81,-111.63,1845.0,1511.0,2010.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut593-rwl-noaa.txt,ut593,Right Hand Fork,Utah,41.75,-111.59,2000.0,1535.0,2012.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut596-rwl-noaa.txt,ut596,Richards Hollow,Utah,41.68,-111.67,2000.0,1364.0,2013.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+ut597-rwl-noaa.txt,ut597,Schulman Logan,Utah,41.96,-111.48,2540.0,1567.0,2013.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,width,SW
+wy010-rwl-noaa.txt,wy010,Laramie Site A Woods Creek,Wyoming,41.1,-106.08,2591.0,1444.0,1964.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+wy019-rwl-noaa.txt,wy019,Sheep Mountain Wyoming,Wyoming,41.13,-106.05,2375.0,1412.0,1990.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW
+wy031-rwl-noaa.txt,wy031,Encampment,Wyoming,41.15,-106.78,2500.0,1380.0,2001.0,PSME,Pseudotsuga menziesii (Mirb.) Franco,Pseudotsuga,ring width,SW

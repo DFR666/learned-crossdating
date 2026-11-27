@@ -1,0 +1,126 @@
+# Waggoner - Yellow Mountain Ridge 1-Entire Bark Trees - PIFL - ITRDB MT113
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5212
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5212.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: PAGES NAmerica 2k, PAGES 2k Network
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt113-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt113-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt113.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt113.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2003-10-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2003-10-31
+#--------------------
+# Title
+#   Study_Name: Waggoner - Yellow Mountain Ridge 1-Entire Bark Trees - PIFL - ITRDB MT113
+#--------------------
+# Investigators
+#   Investigators: Waggoner, L.; Graumlich, L.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Yellow Mountain Ridge 1 - Entire Bark Trees
+#   Location: Montana
+#   Northernmost_Latitude: 45.3
+#   Southernmost_Latitude: 45.3
+#   Easternmost_Longitude: -111.32
+#   Westernmost_Longitude: -111.32
+#   Elevation_m: 2500
+#--------------------
+# Data_Collection
+#   Collection_Name: MT113
+#   First_Year: -77
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus flexilis E. James
+#   Common_Name: limber pine
+#   Tree_Species_Code: PIFL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## YMR190A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR190A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR190B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR190B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR116B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR116B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR133A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR133A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR158A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR158A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR174B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR174B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR100A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR100A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR158B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR158B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR151A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR151A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR107A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR107A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR138A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR138A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR176A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR176A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR101C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR101C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR120A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR120A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR123B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR123B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR109B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR109B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR304_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR304; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR150A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR150A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR119A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR119A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR119B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR119B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR601_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR601; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR208_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR208; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## YMR602_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: YMR602; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm

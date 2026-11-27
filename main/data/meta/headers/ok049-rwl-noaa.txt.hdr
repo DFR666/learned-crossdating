@@ -1,0 +1,127 @@
+# Cancalosi-Dean - Linson Creek - PIEC - ITRDB OK049
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38921
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38921.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok049-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok049.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok049.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-01-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-01-12
+#--------------------
+# Title
+#   Study_Name: Cancalosi-Dean - Linson Creek - PIEC - ITRDB OK049
+#--------------------
+# Investigators
+#   Investigators: Cancalosi-Dean, Nicholas; Stahle, David W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Linson Creek
+#   Location: Oklahoma
+#   Northernmost_Latitude: 34.295161
+#   Southernmost_Latitude: 34.295161
+#   Easternmost_Longitude: -94.654183
+#   Westernmost_Longitude: -94.654183
+#   Elevation_m: 250
+#--------------------
+# Data_Collection
+#   Collection_Name: OK049
+#   First_Year: 1744
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LIN01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN29A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN29A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIN32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIN34A_raw	total ring width,,,millimeter,,tree ring

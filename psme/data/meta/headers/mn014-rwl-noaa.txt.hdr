@@ -1,0 +1,132 @@
+# Stockton - Coddington Lake - PIRE - ITRDB MN014
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4969
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4969.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn014-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mn014-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn014.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn014.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stockton - Coddington Lake - PIRE - ITRDB MN014
+#--------------------
+# Investigators
+#   Investigators: Stockton, C.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Coddington Lake
+#   Location: Minnesota
+#   Northernmost_Latitude: 47.77
+#   Southernmost_Latitude: 47.77
+#   Easternmost_Longitude: -94.08
+#   Westernmost_Longitude: -94.08
+#   Elevation_m: 402
+#--------------------
+# Data_Collection
+#   Collection_Name: MN014
+#   First_Year: 1800
+#   Last_Year: 1982
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus resinosa Aiton
+#   Common_Name: red pine
+#   Tree_Species_Code: PIRE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## COD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## COD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: COD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	COD01A_raw	COD01B_raw	COD02A_raw	COD02B_raw	COD03A_raw	COD03B_raw	COD04A_raw	COD04B_raw	COD05A_raw	COD05B_raw	COD06A_raw	COD06B_raw	COD07A_raw	COD07B_raw	COD08A_raw	COD08B_raw	COD09A_raw	COD09B_raw	COD10B_raw	COD11A_raw	COD11B_raw
+1777	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.94	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1778	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.84	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1779	NA	NA	NA	NA	NA	3.88	NA	NA	NA	3.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1780	NA	NA	NA	NA	NA	5.51	NA	4.31	4.14	3.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1781	NA	NA	NA	NA	NA	4.62	NA	4.13	2.92	3.01	NA	NA	NA	NA	NA	NA	NA	NA	NA

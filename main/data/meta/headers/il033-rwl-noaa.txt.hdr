@@ -1,0 +1,115 @@
+# Lhotka - Humiston Woods Nature Center - QUAL - ITRDB IL033
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44040
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44040.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il033-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il033.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/il033.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-01-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-01-08
+#--------------------
+# Title
+#   Study_Name: Lhotka - Humiston Woods Nature Center - QUAL - ITRDB IL033
+#--------------------
+# Investigators
+#   Investigators: Lhotka, John; Parrott, David; Ruffner, Charles
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Lhotka, John M.; David L. Parrott; Charles M. Ruffner
+#   Published_Date_or_Year: 2016
+#   Published_Title: A Dendroecological Investigation of an Upland Oak-Dominated Forest within the Grand Prairie Region of Illinois
+#   Journal_Name: Natural Areas Journal
+#   Volume: 36
+#   Edition:
+#   Issue: 3
+#   Pages: 310-322
+#   DOI: 10.3375/043.036.0311
+#   Full_Citation:
+#   Abstract: We studied an upland forest located within the Grand Prairie region of Illinois and utilized tree-ring analysis to document tree cohort development and radial growth in relation to stand disturbance and climate. The overstory within the Humiston Woods Nature Center (Livingston County, Illinois) study area was dominated by oak (Quercus spp.), hickory (Carya spp.), and ash (Fraxinus spp.), while the subordinate crown classes were principally composed of elm (Ulmus spp.) and sugar maple (Acer saccharum). The study area contained tree cohorts originating during two recruitment periods. Overstory oaks and hickories primarily established between 1865 and 1900. A second tree cohort was associated with a timber harvest occurring in the late 1960s. In contrast to the 1865–1900 recruitment period, trees within the 1965–1980 cohort were primarily ash, elm, sugar maple, and black cherry (Prunus serotina). RWI values were most strongly correlated with Palmer Drought Severity Index, precipitation, and temperature in June of the current growth year. RWI and radial increment data for overstory oaks highlighted a sustained growth increase following a late 1960s timber harvest that remained high relative to predisturbance growth rates even in pronounced drought years. Data provide needed insight into oak woodland recruitment patterns relating to disturbance regimes that are difficult to recreate at the landscape level but often serve as ecological restoration objectives. Our findings help extend the foundational knowledge regarding forest composition, stand level dynamics, and radial growth relationships present among upland forests and changing disturbance patterns in the Grand Prairie region of Illinois.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Humiston Woods Nature Center
+#   Location: Illinois
+#   Northernmost_Latitude: 40.935
+#   Southernmost_Latitude: 40.935
+#   Easternmost_Longitude: -88.716
+#   Westernmost_Longitude: -88.716
+#   Elevation_m: 192
+#--------------------
+# Data_Collection
+#   Collection_Name: IL033
+#   First_Year: 1851
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 6BWO189_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6BWO189; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLWO315_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLWO315; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 4BWO127_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 4BWO127; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2AWO182_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2AWO182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6BWO173_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6BWO173; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 4AWO189_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 4AWO189; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7AWO249_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7AWO249; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1BWO192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1BWO192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1CWO222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1CWO222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 1AWO181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1AWO181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 5AWO178_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 5AWO178; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 4AWO200_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 4AWO200; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 2AWO188_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 2AWO188; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 6CWO158_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 6CWO158; units are 0.01 mm if end-of-series marker is 999 and

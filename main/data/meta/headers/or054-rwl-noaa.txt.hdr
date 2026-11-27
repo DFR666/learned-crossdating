@@ -1,0 +1,133 @@
+# Speer - Diamond Lake - PIPO - ITRDB OR054
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4777
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4777.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or054-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or054-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or054.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or054.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Speer - Diamond Lake - PIPO - ITRDB OR054
+#--------------------
+# Investigators
+#   Investigators: Speer, J.H.; Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Diamond Lake
+#   Location: Oregon
+#   Northernmost_Latitude: 43.08
+#   Southernmost_Latitude: 43.08
+#   Easternmost_Longitude: -121.95
+#   Westernmost_Longitude: -121.95
+#   Elevation_m: 1510
+#--------------------
+# Data_Collection
+#   Collection_Name: OR054
+#   First_Year: 1513
+#   Last_Year: 1995
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DLK02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK05C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK05C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK06C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK06C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DLK12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DLK12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	DLK02B_raw	DLK05A_raw	DLK05B_raw	DLK05C_raw	DLK06A_raw	DLK06B_raw	DLK06C_raw	DLK07A_raw	DLK07B_raw	DLK07C_raw	DLK08A_raw	DLK08B_raw	DLK09A_raw	DLK09B_raw	DLK10A_raw	DLK10B_raw	DLK11A_raw	DLK11B_raw	DLK12A_raw	DLK12B_raw
+1513	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.81	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1514	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.92	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1515	NA	NA	NA	NA	NA	NA	NA	NA	2.65	NA	2.45	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1516	NA	NA	NA	NA	NA	NA	NA	NA	2.15	NA	2.19	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1517	NA	NA	NA	NA	NA	NA	NA	0.87	1.22	NA	1.41	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1518	NA	NA	NA	NA	NA	NA	NA	0.24	0.62	NA	0.97	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1519	NA	NA	NA	NA	NA	NA	NA	0.24	0.91	0.24	0.94	NA	NA	NA	NA	NA	NA	NA

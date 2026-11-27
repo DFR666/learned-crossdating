@@ -1,0 +1,133 @@
+# O'Neill - Orderville Canyon - PIPO - ITRDB AZ622
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38244
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38244.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az622-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az622.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az622.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-19
+#--------------------
+# Title
+#   Study_Name: O'Neill - Orderville Canyon - PIPO - ITRDB AZ622
+#--------------------
+# Investigators
+#   Investigators: O'Neill, Leo; Fulé, Peter
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Yang, Ying; Kangning Xiong; Huiqiong Huang; Jie Xiao; Biliang Yang; Yu Zhang
+#   Published_Date_or_Year: 2023
+#   Published_Title: A Commented Review of Eco-Product Value Realization and Ecological Industry and Its Enlightenment for Agroforestry Ecosystem Services in the Karst Ecological Restoration
+#   Journal_Name: Forests
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.3390/f14030448
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Orderville Canyon
+#   Location: Arizona
+#   Northernmost_Latitude: 36.768
+#   Southernmost_Latitude: 36.768
+#   Easternmost_Longitude: -112.182
+#   Westernmost_Longitude: -112.182
+#   Elevation_m: 2300
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ622
+#   First_Year: 1650
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OR-001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-015_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-015; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-018_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-018; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-019_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-019; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OR-020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OR-020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	OR-001_raw	OR-002_raw	OR-003_raw	OR-004_raw	OR-005_raw	OR-006_raw	OR-008_raw	OR-009_raw	OR-010_raw	OR-011_raw	OR-012_raw	OR-013_raw	OR-014_raw	OR-015_raw	OR-016_raw	OR-017_raw	OR-018_raw	OR-019_raw	OR-020_raw
+1650	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.18	NA	NA	NA	NA	NA	NA	NA	NA
+1651	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.83	NA	NA	NA	NA	NA	NA	NA	NA
+1652	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.96	NA	NA	NA	NA	NA	NA	NA	NA
+1653	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.95	NA	NA	NA	NA	NA	NA	NA	NA
+1654	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.55	NA	NA	NA	NA	NA	NA	NA	NA
+1655	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.99	NA	NA	NA	NA	NA	NA	NA	NA
+1656	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.68	NA	NA	NA	NA	NA	NA	NA	NA
+1657	NA	NA	NA	NA	NA	NA	NA	2.31	NA	NA	4.04	NA	NA	NA	NA	NA	NA	NA	NA
+1658	NA	NA	NA	NA	NA	N

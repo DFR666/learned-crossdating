@@ -1,0 +1,139 @@
+# Birch - Lakewood Laona - FRAM - ITRDB WI062
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43980
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43980.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi062-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi062.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi062.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-12-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-12-01
+#--------------------
+# Title
+#   Study_Name: Birch - Lakewood Laona - FRAM - ITRDB WI062
+#--------------------
+# Investigators
+#   Investigators: Birch, Joseph D. (0000-0001-8644-7345); Raymond, Patricia (0000-0002-1835-5139); Kern, Christel (0000-0003-4923-6180); McGraw, Amanda (0000-0001-9472-0129); Hayes, Kenneth; Pearson, Teresa (0000-0002-1743-955X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Tree-rings sampled from live Fraxinus americana in fall of 2023 from the Lakewood Laona site in WI, USA. Cores were taken at the end of the growing season from visibly healthy trees. Site bounding box: 45.33629 to 45.34777 N; -88.74163 to -88.73487 W
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Lakewood Laona
+#   Location: Wisconsin
+#   Northernmost_Latitude: 45.342
+#   Southernmost_Latitude: 45.342
+#   Easternmost_Longitude: -88.738
+#   Westernmost_Longitude: -88.738
+#   Elevation_m: 470
+#--------------------
+# Data_Collection
+#   Collection_Name: WI062
+#   First_Year: 1940
+#   Last_Year: 2023
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Fraxinus americana L.
+#   Common_Name: white ash
+#   Tree_Species_Code: FRAM
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LL101.01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL101.01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL202.03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL202.03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL209.04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL209.04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL310.09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL310.09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL304.18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL304.18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL201.05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL201.05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL212.09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL212.09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL303.02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL303.02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL302.01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL302.01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL203.09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL203.09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL304.04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL304.04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL102.02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL102.02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LL204.06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LL204.06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	LL101.01_raw	LL202.03_raw	LL209.04_raw	LL310.09_raw	LL304.18_raw	LL201.05_raw	LL212.09_raw	LL303.02_raw	LL302.01_raw	LL203.09_raw	LL304.04_raw	LL102.02_raw	LL204.06_raw
+1939	NA	NA	NA	NA	NA	NA	NA	NA	NA	4.527	NA	NA	NA
+1940	NA	NA	NA	NA	NA	2.784	NA	NA	NA	5.518	NA	NA	NA
+1941	NA	NA	NA	NA	NA	2.89	NA	NA	1.72	4.82	NA	NA	NA
+1942	NA	NA	NA	NA	NA	3.753	NA	NA	3.219	3.672	3.152	NA	NA
+1943	NA	NA	NA	NA	3.911	2.828	NA	NA	2.549	3.037	4.034	NA	NA
+1944	2.405	NA	NA	NA	2.623	2.263	NA	2.473	1.964	4.15	3.307	NA	NA
+1945	2.131	NA	NA	NA	2.021	2.145	NA	3.666	1.991	3.652	3.05	NA	NA
+1946	1.914	2.833	NA	NA	2.095	1.707	NA	3.996	1.449	2.642	2.927	NA	NA
+1947	1.744	3.459	6.901	NA	1.379	1.965	NA	3.209	1.415	2.844	3.002	NA	NA
+1948	1.433	2.618	5.078	NA	1.362	1.735	NA	2.251	1.33	2.087	1.888	2.279	5.272
+1949	1.873	3.015	6.787	NA	1.85	1.261	NA	2.134	1.48	1.868	2.653	1.967	5.328
+1950	2.285	3.445	6.944	NA	2.435	1.779	NA	2.85	2.495	2.712	3.703	4.784	6.983
+1951	2.922	4.234	7.281	NA	2.272	2.186	NA	3.436	2.744	3.993	3.315	5.022	6.817
+1952	2.883	3.774	6.716	NA	2.003	2.077	NA	3.168	2.63	4.153	2.825	4.466	5.698
+1953	2.832	4.127	5.667	NA	2.161	2.081	NA	3.186	2.44	4.685	2.701	3.804	5.099
+1954	3.197	3.493	4.463	NA	3.485	2.738	NA	2.81	2.489	3.594	3.184	4.398	4.848
+1955	3.304	3.151	3.816	NA	1.79	1.689	NA	2.615	2.624	4.129	3.428	5.702	4.257
+1956	2.978	2.949	3.68	NA	1.52	3.667	NA	2.56	2.511	4.165	2.779	5.608	4.622
+1957	2.49	2.547	3.741	NA	3.284	2.41	NA	2.52	2.487	3.902	2.034	4.87	4.075
+1958	3.232	2.681	3.745	NA	2.321	3.227	NA	2.282	2.352	4.049	1.796	4.286	5.11
+1959	2.765	2.228	2.967	4.461	2.442	2.769	NA	2.34	1.402	3.694	2.

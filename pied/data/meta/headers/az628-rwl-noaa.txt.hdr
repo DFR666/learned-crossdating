@@ -1,0 +1,126 @@
+# Schmied - Beaver Creek Update - PIPO - ITRDB AZ628
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/40423
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-40423.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az628b-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az628b.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az628b.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-01-06
+#--------------------
+# Title
+#   Study_Name: Schmied - Beaver Creek Update - PIPO - ITRDB AZ628
+#--------------------
+# Investigators
+#   Investigators: Schmied, Gerhard; Kappen, Jonas
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: Eva Mayr-Stihl Foundation
+#   Grant: #200102
+#--------------------
+# Site_Information
+#   Site_Name: Beaver Creek
+#   Location: Arizona
+#   Northernmost_Latitude: 34.741633
+#   Southernmost_Latitude: 34.741633
+#   Easternmost_Longitude: -111.5042
+#   Westernmost_Longitude: -111.5042
+#   Elevation_m: 2055
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ628
+#   First_Year: 1845
+#   Last_Year: 2022
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ppbc01e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc01e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc01n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc01n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc02e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc02e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc02n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc02n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc03e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc03e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc03n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc03n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc04e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc04e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc04n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc04n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc05e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc05e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc05n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc05n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc06e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc06e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc06n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc06n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc07e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc07e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc07n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc07n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc08e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc08e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc08n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc08n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc09e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc09e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc09n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc09n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc10e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc10e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc10n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc10n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc11e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc11e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc11n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc11n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc12e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc12e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc12n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc12n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ppbc13e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ppbc13e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm 

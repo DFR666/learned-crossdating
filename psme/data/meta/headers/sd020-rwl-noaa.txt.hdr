@@ -1,0 +1,127 @@
+# King - Moreau River - PPDE - ITRDB SD020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3714
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3714.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd020-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; sd020-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/sd020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/sd020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-04-04
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-04-04
+#--------------------
+# Title
+#   Study_Name: King - Moreau River - PPDE - ITRDB SD020
+#--------------------
+# Investigators
+#   Investigators: King, J.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Moreau River
+#   Location: South Dakota
+#   Northernmost_Latitude: 45.28
+#   Southernmost_Latitude: 45.28
+#   Easternmost_Longitude: -100.73
+#   Westernmost_Longitude: -100.73
+#   Elevation_m: 501
+#--------------------
+# Data_Collection
+#   Collection_Name: SD020
+#   First_Year: 1840
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Populus deltoides Bartr. ex Marsh.
+#   Common_Name: eastern cottonwood
+#   Tree_Species_Code: PPDE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## mra101a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra101a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra101b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra101b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra102a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra102a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra102b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra102b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra103a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra103a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra103b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra103b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra105a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra105a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra106a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra106a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra106b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra106b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra107b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra107b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mra108b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mra108b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb101b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb101b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb102b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb102b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb104a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb104a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb105a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb105a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb106b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb106b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb107b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb107b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb108b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb108b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb109a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb109a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb111a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb111a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrb112a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrb112a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrc101b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrc101b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrc102a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrc102a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrc105b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrc105b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## mrc106a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: mrc106a; units

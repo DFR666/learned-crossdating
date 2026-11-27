@@ -1,0 +1,131 @@
+# Graybill - Bear Wallow - PSME - ITRDB AZ515
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3341
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3341.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az515-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az515-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az515.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az515.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Bear Wallow - PSME - ITRDB AZ515
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Bear Wallow AZ
+#   Location: Arizona
+#   Northernmost_Latitude: 32.42
+#   Southernmost_Latitude: 32.42
+#   Easternmost_Longitude: -110.73
+#   Westernmost_Longitude: -110.73
+#   Elevation_m: 2484
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ515
+#   First_Year: 1610
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BWF011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWF131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWF131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BWF011_raw	BWF012_raw	BWF021_raw	BWF022_raw	BWF031_raw	BWF032_raw	BWF041_raw	BWF042_raw	BWF051_raw	BWF052_raw	BWF061_raw	BWF062_raw	BWF071_raw	BWF072_raw	BWF081_raw	BWF082_raw	BWF091_raw	BWF101_raw	BWF102_raw	BWF111_raw	BWF121_raw	BWF131_raw
+1600	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.83	NA	NA	NA	NA	NA	NA	NA
+1601	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.57	NA	NA	NA	NA	NA	NA	NA
+1602	NA	NA	NA	NA	NA

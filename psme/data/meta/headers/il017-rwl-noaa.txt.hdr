@@ -1,0 +1,127 @@
+# Therrell - Beall Woods - QUSP - ITRDB IL017
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28190
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28190.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il017-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; il017-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/il017.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/il017.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-29
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-29
+#--------------------
+# Title
+#   Study_Name: Therrell - Beall Woods - QUSP - ITRDB IL017
+#--------------------
+# Investigators
+#   Investigators: Therrell, M.D.; Meko, D.M.(https://orcid.org/0000-0002-5171-2724)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Beall Woods, December 17th, 2014, Q. alba, Q. bicolor, Q. macrocarpa and Q. muehlenbergii NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 1359801
+#--------------------
+# Site_Information
+#   Site_Name: Beall Woods
+#   Location: Illinois
+#   Northernmost_Latitude: 38.355
+#   Southernmost_Latitude: 38.355
+#   Easternmost_Longitude: -87.8233
+#   Westernmost_Longitude: -87.8233
+#   Elevation_m: 141
+#--------------------
+# Data_Collection
+#   Collection_Name: IL017
+#   First_Year: 1727
+#   Last_Year: 2014
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BLW01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLW14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLW14B_raw	total ri

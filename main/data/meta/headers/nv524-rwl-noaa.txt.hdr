@@ -1,0 +1,125 @@
+# Patterson - Lower Truckee River Site MRE - PPFR - ITRDB NV524
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38300
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38300.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv524-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv524.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nv524.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-07-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-07-13
+#--------------------
+# Title
+#   Study_Name: Patterson - Lower Truckee River Site MRE - PPFR - ITRDB NV524
+#--------------------
+# Investigators
+#   Investigators: Patterson, Noelle(https://orcid.org/0000-0002-6418-5548); Dong, Xiaoli(https://orcid.org/0000-0003-3303-0735); Lane, Belize(https://orcid.org/0000-0003-2331-7038); Csank, Adam(https://orcid.org/0000-0002-7001-4470); Rood, Stewart(https://orcid.org/0000-0003-1340-1172); Sandoval-Solis, Samuel (https://orcid.org/0000-0003-0329-3243)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: UC Davis College of Agricultural and Environmental Sciences
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Lower Truckee River
+#   Location: Nevada
+#   Northernmost_Latitude: 39.7262
+#   Southernmost_Latitude: 39.5255
+#   Easternmost_Longitude: -119.3043
+#   Westernmost_Longitude: -119.6133
+#   Elevation_m: 1250
+#--------------------
+# Data_Collection
+#   Collection_Name: NV524
+#   First_Year: 1964
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Populus fremontii Wats.
+#   Common_Name: Fremont cottonwood
+#   Tree_Species_Code: PPFR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MRE121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE41_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE41; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE42_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE42; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE61_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE61; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE62_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE62; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE9_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE9; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE8_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE8; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MRE181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MRE182_raw	total ring width,,,millimeter,,tree ring,,,N

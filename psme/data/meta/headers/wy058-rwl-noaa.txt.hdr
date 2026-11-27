@@ -1,0 +1,144 @@
+# Wise - Brokenback Canyon - PIPO - ITRDB WY058
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27621
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27621.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy058-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wy058-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy058.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy058.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Wise - Brokenback Canyon - PIPO - ITRDB WY058
+#--------------------
+# Investigators
+#   Investigators: Wise, E.K.; Knight, T.A.; Bigio, E.R.(https://orcid.org/0000-0002-6530-9493)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Brokenback Canyon
+#   Location: Wyoming
+#   Northernmost_Latitude: 44.13
+#   Southernmost_Latitude: 44.13
+#   Easternmost_Longitude: -107.4
+#   Westernmost_Longitude: -107.4
+#   Elevation_m: 1750
+#--------------------
+# Data_Collection
+#   Collection_Name: WY058
+#   First_Year: 1567
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BBC24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC19C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC19C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC31B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC31B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBC22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBC22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BBC24A_raw	BBC13A_raw	BBC19B_raw	BBC24B_raw	BBC17A_raw	BBC17B_raw	BBC19C_raw	BBC15A_raw	BBC19A_raw	BBC05A_raw	BBC16B_raw	BBC31B_raw	BBC31A_raw	BBC05B_raw	BBC01A_raw	BBC22B_raw
+1567	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.294	NA	NA	NA	NA	NA
+1568	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.955	NA	NA	NA	NA	NA
+1569	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.75	NA	NA	NA	NA	NA
+1570	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.553	NA	NA	NA	NA	NA
+1571	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.499	NA	NA	NA	NA	NA
+1572	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.349	NA	NA	NA	NA	NA
+1573	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.319	NA	NA	NA	NA	NA
+1574	NA	NA	0.461	NA	NA	NA	NA	NA	NA	NA	0.371	NA	NA	NA	NA	NA
+1575	NA	NA	0.568	NA	NA	NA	NA	NA	NA	NA	0.365	NA	NA	NA	NA	NA
+1576	NA	NA	0.377	NA	NA	NA	NA	NA	NA	NA	0.404	NA	NA	NA	NA	NA
+1577	NA	NA	0.455	NA	NA	NA	NA	NA	NA	NA	0.41	NA	NA	NA	NA	NA
+1578	NA	NA	0.537	NA	NA	NA	NA	NA	NA	NA	1.177	NA	NA	NA	NA	NA
+1579	NA	NA	1.088	NA	NA	NA	NA	NA	NA	NA	1.479	NA	NA	NA	NA	NA
+1580	NA	NA	1.307	NA	NA	NA	NA	NA	NA	NA	1.143	NA	NA	NA	NA	NA
+1581	NA	NA	0.886	NA	NA	NA	NA	NA	NA	NA	0.493	NA	NA	NA	NA	NA
+1582	NA	NA	0.394	NA	NA	NA	NA	NA	NA	NA	1.083	NA	NA	NA	NA	NA
+1583	NA	NA	0.456	NA	NA	NA	NA	NA	NA	NA	1.437	NA	NA	NA	NA	NA
+1584	NA	NA	0.566	NA	NA	NA	NA	NA	NA	NA	1.116	NA	NA	NA	NA	NA
+1585	NA	NA	0.329	NA	NA	NA	NA	NA	NA	NA	1.214	NA	NA	NA	NA	NA
+1586	NA	NA	0.646	NA	NA	NA	NA	NA	NA	NA	1.492	NA	NA	NA	NA	NA
+1587	NA	NA	0.86	NA	NA	NA	NA	NA	NA	NA	1.683	NA	NA	NA	NA	NA
+1588	

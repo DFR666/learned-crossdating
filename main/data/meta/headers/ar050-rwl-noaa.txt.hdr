@@ -1,0 +1,127 @@
+# Stahle - Black Swamp - TADI - ITRDB AR050
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4815
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4815.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar050-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar050-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar050.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar050.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-07-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-07-10
+#--------------------
+# Title
+#   Study_Name: Stahle - Black Swamp - TADI - ITRDB AR050
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Black Swamp
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.15
+#   Southernmost_Latitude: 35.15
+#   Easternmost_Longitude: -91.3
+#   Westernmost_Longitude: -91.3
+#   Elevation_m: 55
+#--------------------
+# Data_Collection
+#   Collection_Name: AR050
+#   First_Year: 1019
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Taxodium distichum (L.) Rich.
+#   Common_Name: baldcypress
+#   Tree_Species_Code: TADI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BSW01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW05C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW05C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW05D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW05D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW11C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW11C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW19C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW19C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BSW22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BSW22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-s

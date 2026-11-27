@@ -1,0 +1,138 @@
+# Graybill - Gila Cliff Dwellings - PIPO - ITRDB NM567
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3357
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3357.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm567-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm567-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm567.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm567.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Graybill - Gila Cliff Dwellings - PIPO - ITRDB NM567
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Gila Cliff Dwellings
+#   Location: New Mexico
+#   Northernmost_Latitude: 33.22
+#   Southernmost_Latitude: 33.22
+#   Easternmost_Longitude: -108.27
+#   Westernmost_Longitude: -108.27
+#   Elevation_m: 1767
+#--------------------
+# Data_Collection
+#   Collection_Name: NM567
+#   First_Year: 1530
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GCP011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GCP101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GCP101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	GCP011_raw	GCP021_raw	GCP022_raw	GCP031_raw	GCP032_raw	GCP041_raw	GCP042_raw	GCP051_raw	GCP052_raw	GCP061_raw	GCP062_raw	GCP071_raw	GCP072_raw	GCP081_raw	GCP082_raw	GCP091_raw	GCP092_raw	GCP101_raw
+1529	NA	NA	NA	NA	2.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1530	NA	NA	NA	NA	2.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1531	NA	NA	NA	NA	2.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1532	NA	NA	NA	NA	2.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1533	NA	NA	NA	NA	3.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1534	NA	NA	NA	NA	2.28	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1535	NA	NA	NA	1.27	1.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1536	NA	NA	NA	1.61	2.79	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1537	NA	NA	NA	1.51	3.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1538	NA	NA	NA	1.24	2.82	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1539	NA	NA	NA	0.9	2.81	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1540	NA	NA	NA	1.18	2.97	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1541	NA	NA	NA	0.66	2.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1542	NA	NA	NA	0.43	1.79	NA	NA	NA	NA	NA	NA	NA	

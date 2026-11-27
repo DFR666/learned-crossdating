@@ -1,0 +1,134 @@
+# Copenheaver - Craig Creek - QUAL - ITRDB VA029
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/9961
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-9961.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: drought
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va029-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va029-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va029.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va029.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-07-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-07-14
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Craig Creek - QUAL - ITRDB VA029
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection: 
+# # Climatology - precipitation analyses NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Craig Creek
+#   Location: Virginia
+#   Northernmost_Latitude: 37.35
+#   Southernmost_Latitude: 37.35
+#   Easternmost_Longitude: -80.3667
+#   Westernmost_Longitude: -80.3667
+#   Elevation_m: 550
+#--------------------
+# Data_Collection
+#   Collection_Name: VA029
+#   First_Year: 1722
+#   Last_Year: 2001
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ccrwo11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ccrwo18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ccrwo18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ccrwo11_raw	ccrwo10_raw	ccrwo09_raw	ccrwo12_raw	ccrwo07_raw	ccrwo08_raw	ccrwo13_raw	ccrwo14_raw	ccrwo19_raw	ccrwo15_raw	ccrwo02_raw	ccrwo01_raw	ccrwo03_raw	ccrwo04_raw	ccrwo16_raw	ccrwo17_raw	ccrwo20_raw	ccrwo05_raw	ccrwo06_raw	ccrwo18_raw
+1722	0.941	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1723	0.916	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1724	0.996	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1725	0.891	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1726	0.585	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1727	0.75	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1728	0.92	NA	NA

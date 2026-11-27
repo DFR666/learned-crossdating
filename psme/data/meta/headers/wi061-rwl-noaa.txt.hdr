@@ -1,0 +1,115 @@
+# Copenheaver - Woods Creek State Natural Area - ACSH - ITRDB WI061
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/34013
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-34013.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi061-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi061-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi061.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi061.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-08-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-08-27
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Woods Creek State Natural Area - ACSH - ITRDB WI061
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593); Shumaker, K.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: In the Dendrochronologia publication this site was called Long Lake, WI NOAA Template Raw Measurements file added 2021-10-19.
+#--------------------
+# Publication
+#   Authors: Carolyn A. Copenheaver, Ketia L. Shumaker, Brittany M. Butcher, George E.Hahn, La'Portia J. Perkins
+#   Journal_Name: Dendrochronologia
+#   Published_Title: Dendroclimatology of sugar maple (Acer saccharum): Climate-growth response in a late-successional species
+#   Published_Date_or_Year: 2020
+#   Volume: 63
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.dendro.2020.125747
+#   Full_Citation: None
+#   Abstract: Sugar maple (Acer saccharum) is a shade-tolerant, late successional dominant species in the North American eastern deciduous forest. The objective of this study was to quantify the relationship between climate and radial growth in sugar maple and to identify spatial and temporal patterns in dendroclimatic response. We used a combination of archived sugar maple tree-ring chronologies and newly sampled sites to calculate dendroclimatic response of sugar maple at 13 sites in the United States and Canada. At all sites, sugar maple growth was significantly correlated to monthly temperature, precipitation, or Palmer Drought Severity Index. However, there were no generalizable patterns in sugar maple's growth response to climate. Individual sites had unique dendroclimatic responses with respect to: a) which climatic variables were correlated to radial growth; b) what months had significant correlations between climate and radial growth; and c) what years had significant correlations between climate and radial growth. The individualistic dendroclimatic response of sugar maple appears to reflect a plastic response of the species to changes in climate perhaps related to its status as a strong competitor in late-successional forests. This ability to survive a wide range of environmental conditions may bode well for the species persistence under variable future climatic conditions. It also points to the need for more research on late-successional species in examining forest response to potential climate change scenarios because these species may be more resilient than early-successional species.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: 2016-67003-24944
+#--------------------
+# Site_Information
+#   Site_Name: Woods Creek State Natural Area
+#   Location: Wisconsin
+#   Northernmost_Latitude: 45.833
+#   Southernmost_Latitude: 45.833
+#   Easternmost_Longitude: -88.5667
+#   Westernmost_Longitude: -88.5667
+#   Elevation_m: 453
+#--------------------
+# Data_Collection
+#   Collection_Name: WI061
+#   First_Year: 1903
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Acer saccharum Marsh.
+#   Common_Name: sugar maple
+#   Tree_Species_Code: ACSH
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WCSM05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WCSM12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WCSM12A; units are 0.01 mm if end-of-series marker

@@ -1,0 +1,127 @@
+# Stambaugh - Nickel Preserve - PIEC - ITRDB OK034
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8573
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8573.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok034-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok034-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok034.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok034.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Nickel Preserve - PIEC - ITRDB OK034
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Marschall, J.M.; Guyette, R.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Nickel Preserve
+#   Location: Oklahoma
+#   Northernmost_Latitude: 36.03
+#   Southernmost_Latitude: 36.03
+#   Easternmost_Longitude: -94.83
+#   Westernmost_Longitude: -94.83
+#   Elevation_m: 370
+#--------------------
+# Data_Collection
+#   Collection_Name: OK034
+#   First_Year: 1580
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DOG03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DOG03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TEL02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TEL02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY14C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY14C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DOG001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DOG001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TEL1BC_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TEL1BC; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY17D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY17D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL26Aa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL26Aa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Ty42ba_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Ty42ba; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMK3Ba_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMK3Ba; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cdh06d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: cdh06d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DOG02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DOG02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL30BB_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL30BB; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMK03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMK03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TY15CD_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TY15CD; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cdh02e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: cdh02e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY10C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PMK01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PMK01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TLY25a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TLY25a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-ser

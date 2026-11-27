@@ -1,0 +1,126 @@
+# Dannenberg - Lake Ahquabi State Park Update - QUAL - ITRDB IA039
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44561
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44561.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia039-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia039.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ia039.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-03-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-03-27
+#--------------------
+# Title
+#   Study_Name: Dannenberg - Lake Ahquabi State Park Update - QUAL - ITRDB IA039
+#--------------------
+# Investigators
+#   Investigators: Dannenberg, M.P.; Martin, E.; Eckley, G.; Pearson, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: this is an update of ia025
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 2001753
+#--------------------
+# Site_Information
+#   Site_Name: Lake Ahquabi State Park
+#   Location: Iowa
+#   Northernmost_Latitude: 41.2918828
+#   Southernmost_Latitude: 41.2918828
+#   Easternmost_Longitude: -93.5851633
+#   Westernmost_Longitude: -93.5851633
+#   Elevation_m: 339
+#--------------------
+# Data_Collection
+#   Collection_Name: IA039
+#   First_Year: 1740
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 463011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463043_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463043; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463063_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463063; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463073_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463073; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463083_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463083; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 463102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 463102; units are 0.01 mm if end-of-series marker is 99

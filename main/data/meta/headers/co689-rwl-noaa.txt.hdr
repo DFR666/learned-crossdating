@@ -1,0 +1,102 @@
+# Brunstein - Black Mountain - PIAR - ITRDB CO689
+#-----------------------------------------------------------------------
+#               World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#-----------------------------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication,  NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using these data.
+# If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36113
+#   Landing_Page_Description: NOAA Landing Page of study
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36113.json
+#   Study_Level_JSON_Description: Raw Measurements - NOAA Template File
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI: 
+#
+# Science_Keywords: 
+#-------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co689-noaa.rwl
+#   Data_Download_Description: Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co689.rwl
+#   Data_Download_Description: Raw Measurements - Tucson Decadal File
+#-------------------
+# Contribution_Date
+#   Date: 2022-03-07
+#-------------------
+# File_Last_Modified_Date
+#   Date: 2022-04-04
+#-------------------
+# Title
+#   Study_Name: Brunstein - Black Mountain - PIAR - ITRDB CO689
+#-------------------
+# Investigators: Brunstein, F.C.; Woodhouse, C.A.; Losleben, M.V.; Lukas, J.J.; Miller, K.
+#-------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-04-04.
+#-------------------
+# Site Information
+#   Site_Name:  Black Mountain
+#   Location: Colorado
+#   Northernmost_Latitude: 38.7167
+#   Southernmost_Latitude: 38.7167
+#   Easternmost_Longitude: -105.6833
+#   Westernmost_Longitude: -105.6833
+#   Elevation_m: 3460
+#-------------------
+# Data Collection
+#   Collection_Name:  
+#   Earliest_Year: 
+#    Most_Recent_Year: 
+#   Time_Unit: 
+#   Parameter_Keywords: width
+#   Core_Length_m:
+#   Notes: 
+#-------------------
+#---------------------
+# Variables 
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/PaST-thesaurus/SKOS/past-thesaurus-v1.0.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables list, one per line; shortname-tab- components: what, material, error, units, seasonality, data_type, detail, method, C or N for Character or Numeric data,additional information)
+## age_CE	age,,,,,tree ring,,,N,
+## cb904c_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb904c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk122_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901a_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk181_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk172_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk161_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk201_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk182_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk141_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9010f_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9010f; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9011e_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9011e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901a_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901g_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901g; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9130_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9130; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk151a_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk151a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9010a_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9010a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9010d_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9010d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9011c_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9011c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9011f_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9011f; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb9011g_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb9011g; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901ea_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901ea; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901eb_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901eb; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb901ec_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb901ec; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb904a_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb904a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb904b_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb904b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## cb904d_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: cb904d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blk173_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blk173; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blx12_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blx12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blx13_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blx13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## blx15_raw	total ring width ,,,millimeter,,tree ring,,,N,Tree ID: blx15; units are 0.01 mm if end-of-series

@@ -1,0 +1,139 @@
+# de Graauw - Mallow Church - QUAL - ITRDB WV023
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28239
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28239.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv023-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv023-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv023.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv023.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - Mallow Church - QUAL - ITRDB WV023
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (Mallow Church; MC). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mallow Church
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.77
+#   Southernmost_Latitude: 38.77
+#   Easternmost_Longitude: -79.26
+#   Westernmost_Longitude: -79.26
+#   Elevation_m: 483
+#--------------------
+# Data_Collection
+#   Collection_Name: WV023
+#   First_Year: 1586
+#   Last_Year: 1794
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MCN105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCN105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCE105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCE105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCN104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCN104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCS104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCS104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCW106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCW106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCW206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCW206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCN203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCN203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCE106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCE106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCW105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCW105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCE203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCE203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCN205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCN205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCS205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCS205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCS105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCS105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCW204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCW204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCE205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCE205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCS203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCS203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MCN105A_raw	MCE105A_raw	MCN104A_raw	MCS104A_raw	MCW106A_raw	MCW206A_raw	MCN203A_raw	MCE106A_raw	MCW105A_raw	MCE203A_raw	MCN205A_raw	MCS205A_raw	MCS105A_raw	MCW204A_raw	MCE205A_raw	MCS203A_raw
+1586	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.051	NA	NA
+1587	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.766	NA	NA
+1588	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.04	NA	NA
+1589	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.056	NA	NA
+1590	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.127	NA	NA
+1591	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.668	NA	NA
+1592	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.648	NA	NA
+1593	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.804	NA	NA
+1594	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.714	NA	NA
+1595	1.052	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.67	NA	NA
+1596	1.041	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.575	NA	NA
+1597	1.028	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.642	NA	NA
+1598	0.454	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.492	NA	NA
+1599	0.479	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.583	NA	NA
+1600	0.383	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.37	NA	NA
+1601	0.279	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.262	NA	NA
+1602	0.468	NA	NA	NA	NA	NA	NA	NA	NA

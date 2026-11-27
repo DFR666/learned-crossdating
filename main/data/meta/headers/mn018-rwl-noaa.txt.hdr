@@ -1,0 +1,150 @@
+# Stockton - Wolsfeld Woods - ACSH - ITRDB MN018
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4998
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4998.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn018-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mn018-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn018.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn018.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stockton - Wolsfeld Woods - ACSH - ITRDB MN018
+#--------------------
+# Investigators
+#   Investigators: Stockton, C.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wolsfeld Woods
+#   Location: Minnesota
+#   Northernmost_Latitude: 45.0
+#   Southernmost_Latitude: 45.0
+#   Easternmost_Longitude: -93.57
+#   Westernmost_Longitude: -93.57
+#   Elevation_m: 308
+#--------------------
+# Data_Collection
+#   Collection_Name: MN018
+#   First_Year: 1820
+#   Last_Year: 1983
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Acer saccharum Marsh.
+#   Common_Name: sugar maple
+#   Tree_Species_Code: ACSH
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WOL01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WOL26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WOL26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	WOL01A_raw	WOL01B_raw	WOL17A_raw	WOL17B_raw	WOL18A_raw	WOL18B_raw	WOL20A_raw	WOL20B_raw	WOL23A_raw	WOL23B_raw	WOL24A_raw	WOL24B_raw	WOL26A_raw	WOL26B_raw
+1820	NA	NA	NA	NA	NA	NA	1.92	1.99	NA	NA	NA	1.97	NA	NA
+1821	NA	NA	NA	NA	NA	NA	2.09	2.4	NA	NA	NA	1.78	NA	NA
+1822	NA	NA	NA	NA	NA	NA	2.5	3.18	NA	NA	NA	1.45	NA	NA
+1823	NA	NA	NA	NA	NA	NA	1.26	1.23	NA	NA	NA	1.07	NA	NA
+1824	NA	NA	NA	NA	NA	NA	2.57	3.07	NA	NA	NA	2.31	NA	NA
+1825	NA	NA	NA	NA	NA	NA	3.15	3.46	NA	NA	NA	2.32	NA	NA
+1826	NA	NA	NA	NA	NA	NA	3.23	3.63	NA	NA	NA	2.65	NA	NA
+1827	NA	NA	NA	NA	NA	NA	3.64	4.24	NA	NA	NA	3.27	NA	NA
+1828	NA	NA	NA	NA	NA	NA	3.32	4.16	NA	NA	3.48	3.63	NA	NA
+1829	NA	NA	NA	NA	NA	NA	3.24	4.24	NA	NA	3.06	3.23	NA	NA
+1830	NA	NA	NA	NA	NA	NA	3.4	4.31	NA	NA	2.75	3.6	NA	NA
+1831	NA	NA	NA	NA	NA	NA	2.15	2.49	NA	NA	2.69	2.97	NA	NA
+1832	1.3	NA	NA	NA	NA	NA	2.63	2.42	NA	NA	1.03	0.94	NA	NA
+1833	2.02	NA	NA	NA	NA	NA	2.92	2.95	NA	NA	1.38	1.94	NA	NA
+1834	2.05	NA	NA	NA	NA	NA	3.37	3.28	NA	NA	2.08	2.58	NA	NA
+1835	1.81	NA	NA	NA	NA	NA	2.35	2.35	NA	NA	1.57	1.98	NA	NA
+1836	2.18	NA	NA	NA	NA	NA	2.52	2.93	NA	NA	2.85	2.18	NA	NA
+1837	1.75	NA	NA	NA	NA	NA	2.57	2.32	NA	NA	2.84	2.39	NA	NA
+1838	1.61	NA	NA	NA	NA	NA	2.07	1.61	NA	NA	2.6	2.16	NA	NA
+1839	1.94	NA	NA	NA	NA	NA	1.24	2.33	NA	NA	2.49	2.07	NA	NA
+1840	1.66	NA	NA	NA	NA	NA	2.55	3.01	NA	NA	2.9	2.75	NA	NA
+1841	1.57	NA	NA	NA	NA	NA	3.12	3.07	NA	NA	3.42	2.92	NA	NA
+1842	1.65	NA	NA	NA	NA	NA	1.9	3	NA	NA	2.86	2.34	NA	NA
+1843	0.98	NA	NA	NA	NA	NA	0.99	2.1	NA	NA	1.77	1.69	NA	NA
+1844	1.09	NA	NA	NA	NA	NA	1.57	3.06	NA	NA	2.21	2.33	NA	NA
+1845	1.61	NA	NA	NA	NA	NA	2.33	2.94	NA	NA	2.79	2.06	NA	NA
+1846	1.71	NA	NA	NA	NA	NA	1.72	1.67	NA	NA	1.97	1.33	NA	NA
+1847	1.43	NA	NA	NA	NA	NA	1.62	1.85	2.4	NA	1.9	1.85	NA	NA
+1848	1.5	NA	NA	NA	NA	NA	1.98	2.09	1.56	NA	1.95	2.26	NA	NA
+1849	0.89	NA

@@ -1,0 +1,128 @@
+# Wiles - Deer Mountain - TSME - ITRDB AK098
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12445
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12445.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak098-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak098-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak098.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak098.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-08-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-08-31
+#--------------------
+# Title
+#   Study_Name: Wiles - Deer Mountain - TSME - ITRDB AK098
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Jacoby, G.C.; Davi, N.K.(https://orcid.org/0000-0002-4529-5418)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: # # 
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Deer Mountain Alaska
+#   Location: Alaska
+#   Northernmost_Latitude: 55.3333
+#   Southernmost_Latitude: 55.3333
+#   Easternmost_Longitude: -131.6
+#   Westernmost_Longitude: -131.6
+#   Elevation_m: 815
+#--------------------
+# Data_Collection
+#   Collection_Name: AK098
+#   First_Year: 1550
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DM01S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM01S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM01NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM01NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM05E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM05E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM09W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM09W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM11E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM11E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM12W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM12W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM13SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM13SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM14W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM14W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM15E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM15E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM15SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM15SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM17S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM17S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM18W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM18W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM21SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM21SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM23NN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM23NN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM23NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM23NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM27SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM27SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM27SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM27SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM29SEa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM29SEa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM29SWa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM29SWa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM29SWb_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM29SWb; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM30NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM30NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM30SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM30SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM31SE_raw	total ring width,,,millimeter,,

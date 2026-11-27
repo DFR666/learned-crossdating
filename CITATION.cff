@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Learned versus classical tree-ring crossdating: code, data and results of a four-species benchmark"
+authors:
+  - family-names: Dong
+    given-names: Fengrui
+    orcid: "https://orcid.org/0009-0003-2466-3765"
+    affiliation: "College of Information Science and Engineering, Shandong Agricultural University"
+version: 1.0.0
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/DFR666/learned-crossdating"
+keywords:
+  - dendrochronology
+  - crossdating
+  - tree rings
+  - deep learning
+  - selective prediction

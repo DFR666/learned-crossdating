@@ -1,0 +1,128 @@
+# Cook - Door Peninsula - THOC - ITRDB WI007
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12717
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12717.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi007-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi007-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi007.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi007.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-09-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-09-01
+#--------------------
+# Title
+#   Study_Name: Cook - Door Peninsula - THOC - ITRDB WI007
+#--------------------
+# Investigators
+#   Investigators: Cook, E.R.(https://orcid.org/0000-0001-7478-4176); Buckley, B.M.; Krusic, P.J.; Grissino-Mayer, H.D.; Pederson, N.(https://orcid.org/0000-0003-3830-263X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:  
+# # US National Science Foundation Eastnet Project 
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: Eastnet Project
+#--------------------
+# Site_Information
+#   Site_Name: Door Peninsula
+#   Location: Wisconsin
+#   Northernmost_Latitude: 44.9167
+#   Southernmost_Latitude: 44.9167
+#   Easternmost_Longitude: -87.2333
+#   Westernmost_Longitude: -87.2333
+#   Elevation_m: 140
+#--------------------
+# Data_Collection
+#   Collection_Name: WI007
+#   First_Year: 1385
+#   Last_Year: 2000
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Thuja occidentalis L.
+#   Common_Name: northern white-cedar
+#   Tree_Species_Code: THOC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## EL01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELO4A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELO4A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL33A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL41A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL41A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL41B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL41B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL41C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL41C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELC2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELC2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELC07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELC07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELDK06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELDK06B; uni

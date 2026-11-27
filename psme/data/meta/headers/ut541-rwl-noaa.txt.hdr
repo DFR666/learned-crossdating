@@ -1,0 +1,115 @@
+# Bekker - South Fork Chalk Creek - JUOS - ITRDB UT541
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/19359
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-19359.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut541-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut541-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut541.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut541.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-10-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-10-12
+#--------------------
+# Title
+#   Study_Name: Bekker - South Fork Chalk Creek - JUOS - ITRDB UT541
+#--------------------
+# Investigators
+#   Investigators: Bekker, M.F.; DeRose, R.J.(https://orcid.org/0000-0002-4849-7744); Gray, H.; Nielsen, C.; Wheeler, S.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:
+# # Climatology-streamflow NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: R.J. DeRose, M.F. Bekker, S.-Y. Wang, B.M. Buckley, R.K. Kjelgren, T. Bardsley, T.M. Rittenour, E.B. Allen
+#   Journal_Name: Journal of Hydrology
+#   Published_Title: A millennium-length reconstruction of Bear River stream flow, Utah
+#   Published_Date_or_Year: 2015
+#   Volume: 529
+#   Pages: 524-534
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.1016/j.jhydrol.2015.01.014
+#   Full_Citation: None
+#   Abstract: The Bear River contributes more water to the eastern Great Basin than any other river system. It is also the most significant source of water for the burgeoning Wasatch Front metropolitan area in northern Utah. Despite its importance for water resources for the region's agricultural, urban, and wildlife needs, our understanding of the variability of Bear River's stream flow derives entirely from the short instrumental record (1943-2010). Here we present a 1200-year calibrated and verified tree-ring reconstruction of stream flow for the Bear River that explains 67% of the variance of the instrumental record over the period from 1943 to 2010. Furthermore, we developed this reconstruction from a species that is not typically used for dendroclimatology, Utah juniper (Juniperus osteosperma). We identify highly significant periodicity in our reconstruction at quasi-decadal (7-8 year), multi-decadal (30 year), and centennial (>50 years) scales. The latter half of the 20th century was found to be the 2nd wettest (~40-year) period of the past 1200 years, while the first half of the 20th century marked the 4th driest period. The most severe period of reduced stream flow occurred during the Medieval Warm Period (ca. mid-1200s CE) and persisted for ~70 years. Upper-level circulation anomalies suggest that atmospheric teleconnections originating in the western tropical Pacific are responsible for the delivery of precipitation to the Bear River watershed during the October-December (OND) season of the previous year. The Bear River flow was compared to recent reconstructions of the other tributaries to the Great Salt Lake (GSL) and the GSL level. Implications for water management could be drawn from the observation that the latter half of the 20th century was the 2nd wettest in 1200 years, and that management for future water supply should take into account the stream flow variability over the past millennium.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: South Fork Chalk Creek
+#   Location: Utah
+#   Northernmost_Latitude: 40.92
+#   Southernmost_Latitude: 40.92
+#   Easternmost_Longitude: -111.21
+#   Westernmost_Longitude: -111.21
+#   Elevation_m: 2130
+#--------------------
+# Data_Collection
+#   Collection_Name: UT541
+#   First_Year: 736
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Juniperus osteosperma (Torr.) Little
+#   Common_Name: Utah juniper
+#   Tree_Species_Code: JUOS
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SFC2A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC2A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC3A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC3A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC5A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC5A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC8A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC8A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC8B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC9A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC9A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC9B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC9B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SFC10B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SFC10B2; units are 0.01

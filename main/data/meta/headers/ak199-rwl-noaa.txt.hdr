@@ -1,0 +1,131 @@
+# Wiles - Bushwack Basin Yellow Cedar (BBYC) - CHNO - ITRDB AK199
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37060
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37060.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak199-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak199-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak199.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak199.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-11-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-11-14
+#--------------------
+# Title
+#   Study_Name: Wiles - Bushwack Basin Yellow Cedar (BBYC) - CHNO - ITRDB AK199
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Davi, N.K.(https://orcid.org/0000-0002-4529-5418); Jacoby, G.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: AGS-1502186
+#--------------------
+# Site_Information
+#   Site_Name: Bushwack Basin Yellow Cedar (BBYC)
+#   Location: Alaska
+#   Northernmost_Latitude: 56.187
+#   Southernmost_Latitude: 56.187
+#   Easternmost_Longitude: -132.164
+#   Westernmost_Longitude: -132.164
+#   Elevation_m: 35
+#--------------------
+# Data_Collection
+#   Collection_Name: AK199
+#   First_Year: 1550
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Chamaecyparis nootkatensis (D. Don) Spach
+#   Common_Name: Alaska yellow-cedar
+#   Tree_Species_Code: CHNO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BB24SS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB24SS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB37S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB37S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB30N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB30N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB38SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB38SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB42Na_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB42Na; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB27S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB27S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB40SS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB40SS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB37N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB37N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB24NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB24NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB24S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB24S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB22NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB22NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB33SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB33SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB34NN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB34NN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB35N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB35N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB36N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB36N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB38N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB38N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB40S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB40S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB40N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB40N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB42SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB42SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB46W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB46W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB??_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB??; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BB24SS_raw	BB37S_raw	BB30N_raw	BB38SW_raw	BB42Na_raw	BB27S_raw	BB40SS_raw	BB37N_raw	BB24NW_raw	BB24S_raw	BB22NW_raw	BB33SW_raw	BB34NN_raw	BB35N_raw	BB36N_raw	BB38N_raw	BB40S_raw	BB40N_raw	BB42SW_raw	BB46W_raw	BB??_raw
+1550	0.274	NA	NA	NA	1.759	NA	NA	NA	0.206	0.322	NA	0.978	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1551	0.196	NA	NA	NA	1.754	NA	NA	NA	0.138	0.238	NA	0.973	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1552	0.166	NA	NA	NA	1.679	NA	NA	NA	0.214	0.331	NA	0.737	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1553	0.273	NA	NA	NA	1.997

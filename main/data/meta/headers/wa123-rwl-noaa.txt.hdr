@@ -1,0 +1,127 @@
+# Peterson - Klahhane Ridge Medium - ABLA - ITRDB WA123
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4144
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4144.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa123-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa123-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa123.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa123.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-12-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-12-09
+#--------------------
+# Title
+#   Study_Name: Peterson - Klahhane Ridge Medium - ABLA - ITRDB WA123
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Klahhane Ridge Medium
+#   Location: Washington
+#   Northernmost_Latitude: 48.0
+#   Southernmost_Latitude: 48.0
+#   Easternmost_Longitude: -123.42
+#   Westernmost_Longitude: -123.42
+#   Elevation_m: 1560
+#--------------------
+# Data_Collection
+#   Collection_Name: WA123
+#   First_Year: 1850
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## KR0316B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0316B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0321B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0321B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0323B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0323B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0325B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0325B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0326B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0326B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0327A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0327A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0328A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0328A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0329A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0329A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0330A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0330A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0331A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0331A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0332B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0332B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0333B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0333B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0336A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0336A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0337B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0337B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0340B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0340B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0341A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0341A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0343B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0343B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0344A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0344A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0346A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0346A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0347A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0347A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0348A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0348A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0349B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0349B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0350A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0350A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0351B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0351B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KR0352A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KR0352A; units are 

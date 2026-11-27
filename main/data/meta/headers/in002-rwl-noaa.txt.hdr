@@ -1,0 +1,115 @@
+# Speer - Greene-Sullivan State Forest - QUVE - ITRDB IN002
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/18198
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-18198.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in002-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in002-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in002.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in002.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-12-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-12-02
+#--------------------
+# Title
+#   Study_Name: Speer - Greene-Sullivan State Forest - QUVE - ITRDB IN002
+#--------------------
+# Investigators
+#   Investigators: Speer, J.H.; Clay, K.; Bishop, G.; Creech, M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: James H. Speer, Keith Clay, Graham Bishop, and Michelle Creech
+#   Journal_Name: American Midland Naturalist
+#   Published_Title: The Effect of Periodical Cicadas on Growth of Five Tree Species in Midwestern Deciduous Forests Full Access
+#   Published_Date_or_Year: 2010
+#   Volume: 164
+#   Pages: 173-186
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.1674/0003-0031-164.2.173
+#   Full_Citation: None
+#   Abstract: Periodical cicada emergences in the eastern United States are one of the largest biomass fluctuations in the world, providing a unique opportunity to study if a root parasite can affect broad-scale patterns of forest growth and succession. We used dendrochronology to examine the direct effect of Brood X (17 y cicada) and Brood XXIII (13 y cicada) periodical cicadas on 89 individual trees from five species (Acer saccharum, Fraxinus americana, Quercus palustris, Q. velutina and Sassafras albidum) in Indiana. Standard dendrochronological techniques were used to date the tree-ring samples and our chronologies ranged from 63-98 y in age, spanning from four to eight cicada emergences. We removed the main climate variable from each species chronology by conducting a regression analysis and using the residuals for the remainder of the analysis. Significant climate models were developed for all five species. Acer saccharum growth correlated highest with Jun. temperature (r  =  -0.392), Fraxinus americana growth correlated with summer Palmer Drought Severity Index (PDSI) (r  =  0.338), Quercus palustris growth correlated with summer precipitation (r  =  0.366), Q. velutina growth correlated with Jul. PDSI (r  =  0.527) and Sassafras albidum growth correlated the highest with Jun. precipitation (r  =  0.406). A superposed epoch analysis was used to examine the effect of periodical cicadas on each tree species before, during and after multiple emergences on the stand level. No effect from root parasitism prior to emergence was evident in any of the species, but three of the species chronologies showed a significant reduction in growth the year of or the year after the emergence year. Three chronologies showed an increase in growth 5 y following the cicada emergence event.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Greene-Sullivan State Forest
+#   Location: Indiana
+#   Northernmost_Latitude: 39.0333
+#   Southernmost_Latitude: 39.0333
+#   Easternmost_Longitude: -87.25
+#   Westernmost_Longitude: -87.25
+#   Elevation_m: 179
+#--------------------
+# Data_Collection
+#   Collection_Name: IN002
+#   First_Year: 1907
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus velutina Lam.
+#   Common_Name: black oak
+#   Tree_Species_Code: QUVE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GSF 01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GSF 06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GSF 07A_raw	total ring width,,,millimeter,,tree ring,,,N,T

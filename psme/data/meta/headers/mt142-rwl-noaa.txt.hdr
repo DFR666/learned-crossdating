@@ -1,0 +1,127 @@
+# Pederson - Boundary Mountain - PSME - ITRDB MT142
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27516
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27516.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt142-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt142-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt142.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt142.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Pederson - Boundary Mountain - PSME - ITRDB MT142
+#--------------------
+# Investigators
+#   Investigators: Pederson, G.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Missouri River Basin Streamflow project NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Boundary Mountain
+#   Location: Montana
+#   Northernmost_Latitude: 48.9833
+#   Southernmost_Latitude: 48.9833
+#   Easternmost_Longitude: -114.25
+#   Westernmost_Longitude: -114.25
+#   Elevation_m: 1710
+#--------------------
+# Data_Collection
+#   Collection_Name: MT142
+#   First_Year: 1499
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BMS002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS006A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS006A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS006B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS006B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS007A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS007A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS007B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS007B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS008A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS008A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS008B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS008B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS009A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS009A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS009C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS009C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS011A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS011A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS011B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS011B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS013A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS013A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS013B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS013B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS014A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS014A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS014B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BMS014B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BMS015A_raw	total ring width,,,millimeter,,tree ring,,,N,T

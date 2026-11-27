@@ -1,0 +1,144 @@
+# Wolf - Pleasant Prairie - QUAL - ITRDB WI006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5278
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5278.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2004-08-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2004-08-31
+#--------------------
+# Title
+#   Study_Name: Wolf - Pleasant Prairie - QUAL - ITRDB WI006
+#--------------------
+# Investigators
+#   Investigators: Wolf, J.J.; Stanton, M.; Eckert, C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pleasant Prairie
+#   Location: Wisconsin
+#   Northernmost_Latitude: 42.67
+#   Southernmost_Latitude: 42.67
+#   Easternmost_Longitude: -87.9
+#   Westernmost_Longitude: -87.9
+#   Elevation_m: 217
+#--------------------
+# Data_Collection
+#   Collection_Name: WI006
+#   First_Year: 1807
+#   Last_Year: 2000
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PlPr01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PLPr08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PLPr08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PlPr17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PlPr17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	PlPr01_raw	PlPr02_raw	PlPr03_raw	PlPr04_raw	PlPr05_raw	PlPr06_raw	PlPr07_raw	PLPr08_raw	PlPr09_raw	PlPr10_raw	PlPr11_raw	PlPr12_raw	PlPr13_raw	PlPr15_raw	PlPr17_raw
+1807	1.789	NA	2.527	NA	NA	NA	NA	NA	NA	NA	0.858	NA	NA	NA	NA
+1808	1.408	NA	1.41	NA	NA	NA	NA	NA	NA	NA	1.039	NA	NA	NA	NA
+1809	0.79	NA	1.763	NA	NA	NA	NA	NA	NA	NA	1.181	NA	NA	NA	NA
+1810	2.186	NA	1.738	NA	NA	NA	NA	NA	NA	NA	1.34	NA	NA	NA	NA
+1811	0.901	NA	0.732	NA	NA	NA	NA	NA	NA	NA	0.619	NA	NA	NA	NA
+1812	0.557	NA	0.659	NA	NA	NA	NA	NA	NA	NA	1.067	NA	NA	NA	NA
+1813	0.483	NA	0.384	NA	NA	NA	NA	NA	NA	NA	1.326	NA	NA	NA	NA
+1814	0.751	NA	0.688	NA	NA	NA	NA	NA	NA	NA	1.714	NA	NA	NA	NA
+1815	1.709	NA	0.295	NA	1.465	NA	NA	NA	NA	NA	1.218	NA	NA	NA	NA
+1816	1.712	NA	0.406	NA	2.036	NA	NA	NA	NA	NA	1.606	NA	NA	NA	NA
+1817	2.237	NA	0.323	NA	1.492	NA	NA	NA	NA	NA	2.189	NA	1.591	NA	NA
+1818	1.086	NA	0.501	NA	1.651	NA	NA	NA	NA	NA	1.069	NA	2.176	NA	NA
+1819	1.469	NA	1.318	NA	2.546	NA	NA	NA	NA	NA	3.199	NA	1.905	NA	NA
+1820	1.423	NA	0.521	NA	1.016	NA	NA	NA	NA	NA	1.288	NA	1.966	NA	NA
+1821	1.877	NA	0.436	NA	0.648	NA	NA	NA	NA	NA	1.093	NA	1.55	NA	NA
+1822	1.414	NA	0.241	NA	0.452	NA	NA	NA	NA	NA	1.589	NA	2.112	NA	NA
+1823	0.91	NA	0.567	NA	1.011	NA	NA	NA	NA	NA	1.527	NA	1.616	NA	NA
+1824	1.946	NA	1.087	NA	1.506	NA	NA	NA	NA	NA	1.652	NA	1.43	NA	NA
+1825	1.291	NA	0.738	NA	0.686	NA	NA	NA	NA	NA	2.594	NA	1.464	NA	NA
+1826	2.338	NA	0.593	NA	0.6	NA	NA	NA	NA	NA	0.827	NA	1.373	NA	NA
+1827	1.923	NA	0.468	NA	0.619	NA	NA	NA	NA	NA	2.666	NA	1.07	NA	NA
+1828	1.911	NA	0.486	NA	0.582	NA	NA	NA	NA	NA	0.954	NA	1.03	NA	NA
+1829	2.703	NA	0.591	NA	0.646	NA	NA	NA	NA	NA	2.192	NA	1.113	NA

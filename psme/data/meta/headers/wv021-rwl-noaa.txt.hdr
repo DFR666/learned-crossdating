@@ -1,0 +1,137 @@
+# de Graauw - Kee Cabin - LITU - ITRDB WV021
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28237
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28237.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv021-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv021-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv021.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv021.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - Kee Cabin - LITU - ITRDB WV021
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (Kee Cabin; KML). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Kee Cabin
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.2
+#   Southernmost_Latitude: 38.2
+#   Easternmost_Longitude: -80.11
+#   Westernmost_Longitude: -80.11
+#   Elevation_m: 755
+#--------------------
+# Data_Collection
+#   Collection_Name: WV021
+#   First_Year: 1777
+#   Last_Year: 1865
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## KMN204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMN204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KME103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KME103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMS104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMS104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMN103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMN103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KME203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KME203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMS204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMS204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMW104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMW104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMS105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMS105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMN203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMN203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KMN104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KMN104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KME204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KME204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## KME106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KME106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	KMN204A_raw	KMW201A_raw	KMW204A_raw	KME103A_raw	KMW106A_raw	KMS104A_raw	KMN103A_raw	KME203A_raw	KMW103A_raw	KMS204A_raw	KMW105A_raw	KMW104A_raw	KMS105A_raw	KMN203A_raw	KMN104A_raw	KME204A_raw	KME106A_raw
+1777	NA	1.273	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1778	NA	2.358	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1779	NA	1.791	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1780	NA	1.241	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1781	NA	1.386	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1782	NA	1.485	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1783	NA	1.577	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1784	NA	1.328	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1785	NA	0.717	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1786	NA	1.762	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1787	NA	1.617	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1788	NA	1.254	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1789	NA	0.947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1790

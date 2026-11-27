@@ -1,0 +1,125 @@
+# Zampieri - Withlacoochee State Forest - PIPA - ITRDB FL021
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38108
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38108.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl021-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl021.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/fl021.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-05-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-05-19
+#--------------------
+# Title
+#   Study_Name: Zampieri - Withlacoochee State Forest - PIPA - ITRDB FL021
+#--------------------
+# Investigators
+#   Investigators: Zampieri, Nicole; Pau, Stephanie
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Zampieri, Nicole E.; Stephanie Pau
+#   Published_Date_or_Year: 2022
+#   Published_Title: The effects of fire, climate, and species composition on longleaf pine stand structure and growth rates across diverse natural communities in Florida
+#   Journal_Name: Forest Ecology and Management
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.foreco.2022.120568
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Withlacoochee State Forest
+#   Location: Florida
+#   Northernmost_Latitude: 28.7
+#   Southernmost_Latitude: 28.7
+#   Easternmost_Longitude: -82.41
+#   Westernmost_Longitude: -82.41
+#   Elevation_m: nan
+#--------------------
+# Data_Collection
+#   Collection_Name: FL021
+#   First_Year: 1809
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## W112aEAR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: W112aEAR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## W112bEAR_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: W112bEAR; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF027A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF027A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF027B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF027B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF034A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF034A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF034B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF034B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF035A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF035A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF035B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF035B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF036A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF036A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF036B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF036B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF043A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF043A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF043B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF043B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF072A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF072A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF072B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF072B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF073A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF073A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF073B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WISF073B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WISF074B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree

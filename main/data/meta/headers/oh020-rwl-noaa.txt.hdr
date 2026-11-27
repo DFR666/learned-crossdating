@@ -1,0 +1,126 @@
+# Wiles - Secrest Dahurian Larch - LAGM - ITRDB OH020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38180
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38180.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh020-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/oh020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-06
+#--------------------
+# Title
+#   Study_Name: Wiles - Secrest Dahurian Larch - LAGM - ITRDB OH020
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Moore, T., Malcomb, N. and Wiles, G.C. 2007. Climate response of Dahurian Larch in Secrest Arboretum, Wooster, Ohio, USA: Tree Ring Research, v 63(2), p. 111-115.
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Secrest Dahurian Larch
+#   Location: Ohio
+#   Northernmost_Latitude: 40.781188
+#   Southernmost_Latitude: 40.781188
+#   Easternmost_Longitude: -81.915189
+#   Westernmost_Longitude: -81.915189
+#   Elevation_m: 310
+#--------------------
+# Data_Collection
+#   Collection_Name: OH020
+#   First_Year: 1931
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Larix gmelinii (Rupr.) Kuzen.=L.kurulensis(Maxim ex Regel)Pilg.=L.dahuricaTurcz.exTratv=Larix cajanderi Mayr
+#   Common_Name: Dahurian larch
+#   Tree_Species_Code: LAGM
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SA01A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA01A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA01A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA01A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA01B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA01B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA01B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA01B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA02A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA02A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA02A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA02A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA02B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA02B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA02B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA02B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA03A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA03A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA03A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA03A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA03C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA03C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA03D1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA03D1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA03D2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA03D2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA04A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA04A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA04A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA04A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA04B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA04B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA05A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA05A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA05A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA05A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA05B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA05B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA05B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA05B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA06C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA06C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SA07A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SA07A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 

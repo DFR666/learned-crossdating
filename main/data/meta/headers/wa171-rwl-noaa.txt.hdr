@@ -1,0 +1,116 @@
+# Black - Electron Mudflow - PSME - ITRDB WA171
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43943
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43943.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa171-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa171.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa171.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-11-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-11-17
+#--------------------
+# Title
+#   Study_Name: Black - Electron Mudflow - PSME - ITRDB WA171
+#--------------------
+# Investigators
+#   Investigators: Black, Bryan; Pringle, Patrick
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Black, B.A., Pringle, P.T., Vallance, J.W.
+#   Published_Date_or_Year: 2025
+#   Published_Title: Forest-floor burial in 1507 by the largest Mount Rainier lahar of the past millennium
+#   Journal_Name: Geology
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI: 10.1130/G53721.1
+#   Full_Citation: 
+#   Abstract: New dating of lahar-killed trees underscores volcano hazards in the Puget Sound metropolitan area. Beginning as a landslide from the west flank of Mount Rainier, Washington, USA, the Electron Mudflow, which was the largest lahar of the last millennium, swept more than 60 km down the Puyallup River drainage into areas now densely populated. Wiggle matching of seven radiocarbon ages from buried, bark-bearing Douglas-fir (Pseudotsuga menziesii) trees brackets the mudflow’s age between 1477 and 1522 CE with 99.7% certainty. To narrow this date, we applied dendrochronology crossdating on samples collected from 21 trees killed by the lahar, measuring 86 time series for statistical verification. The four bark-bearing trees died the same year while the final rings in all other trees had decayed, exposing rings formed in earlier years. When averaged together, the crossdated measurements form a 475 yr master chronology that was correlated against absolutely dated tree-ring chronologies in the region. The Electron chronology best matched with chronologies from low-elevation sites, especially a Douglas-fir chronology from Vancouver Island, Canada, to show that the Electron trees died in 1507 CE. Latewood in the final ring was beginning to form, indicating the mudflow likely occurred in the late-summer months. What caused the Electron Mudflow is unknown, but this precise date will help to assess possible relationships with other events, assist in interpreting Indigenous narratives about the mudflow, and increase awareness of potential lahar hazards.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Geological Survey (USGS)
+#   Grant: Intergovernmental Personnel Agreement
+#--------------------
+# Site_Information
+#   Site_Name: Electron Mudflow
+#   Location: Washington
+#   Northernmost_Latitude: 47.105
+#   Southernmost_Latitude: 47.105
+#   Easternmost_Longitude: -122.215
+#   Westernmost_Longitude: -122.215
+#   Elevation_m: 45
+#--------------------
+# Data_Collection
+#   Collection_Name: WA171
+#   First_Year: 1033
+#   Last_Year: 1507
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ELE001B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001D1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001D1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001D2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001D2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001F1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001F1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001F2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001F2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001G1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001G1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001G2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001G2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001I1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001I1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE001I2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE001I2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE002A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE002A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE002A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE002A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE002B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE002B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE002B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE002B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ELE003C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ELE003C1; units are 0.01 mm if end

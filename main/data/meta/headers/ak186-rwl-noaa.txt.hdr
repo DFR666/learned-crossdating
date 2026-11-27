@@ -1,0 +1,112 @@
+# Gaglioti - Noatak Alder Twice Burned - ALSP - ITRDB AK186
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/32563
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-32563.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak186-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak186-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak186.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak186.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-02-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-02-03
+#--------------------
+# Title
+#   Study_Name: Gaglioti - Noatak Alder Twice Burned - ALSP - ITRDB AK186
+#--------------------
+# Investigators
+#   Investigators: Gaglioti, B.V.(https://orcid.org/0000-0003-0591-5253); Andreu-Hayles, L.(https://orcid.org/0000-0003-4185-681X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Tundra fire history effects on shrub growth NOAA Template Raw Measurements file added 2021-02-22.
+#--------------------
+# Publication
+#   Authors: Gaglioti, Benjamin; Berner, Logan T; Jones, Benjamin M; Orndahl, Kathleen M; Williams, A Park; Andreu-Hayles, Laia; D'Arrigo, Rossane; Goetz, Scott J; Mann, Daniel H.
+#   Journal_Name: Journal of Geophysical Research: Biogeosciences
+#   Published_Title: Tussocks enduring or shrubs greening: Alternate responses to changing fire regimes in the Noatak River Valley, Alaska.
+#   Published_Date_or_Year: 2021
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: Gaglioti, Benjamin; Berner, Logan T; Jones, Benjamin M; Orndahl, Kathleen M; Williams, A Park; Andreu-Hayles, Laia; D'Arrigo, Rossane; Goetz, Scott J; Mann, Daniel H. 2021 in press. Tussocks enduring or shrubs greening: Alternate responses to changing fire regimes in the Noatak River Valley, Alaska. Journal of Geophysical Research: Biogeosciences, in press.
+#   Abstract: As the Arctic warms, tundra wildfires are expected to become more frequent and severe. Assessing how the most flammable regions of the tundra respond to burning can inform us about how the rest of the Arctic may be affected by climate change. Here we describe ecosystem responses to tundra fires in the Noatak River watershed of northwest Alaska using shrub dendrochronology, active-layer depth monitoring, and remotely sensed vegetation productivity. Results show that relatively productive tundra is more likely to experience fires and burn more severely, suggesting that fuel loads currently limit tundra fire distribution in the Noatak Valley. Within three years of burning, most alder shrubs sampled had either germinated or re-sprouted, and vegetation productivity inside sixty burn perimeters recovered to pre-fire values. Tundra fires resulted in two phases of increased primary productivity as manifested by increased landscape greening. Phase one occurred in most burned areas 3-10 years after fires, and phase two occurred 16-44 years after fire in situations where tundra fires triggered near-surface permafrost thaw resulting in shrub proliferation. A fire-shrub-greening positive feedback is currently operating in the Noatak Valley and this feedback could expand North as air temperatures, fire frequencies, and permafrost degradation increase. This feedback will not have indiscriminate expansion though; in the Noatak Valley, the fire-shrub-greening process is relatively limited in tussock tundra, where low-severity fires and shallow active layers exclude shrub proliferation. Climate warming and enhanced fire occurrence will likely shift fire-poor regions into either the tussock tundra or erect shrub tundra fire-adapted ecological attractor states that now dominate the fire-rich Noatak Valley.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: USA Joint Fire Science Program
+#   Grant: 16-1-01-8
+#--------------------
+# Site_Information
+#   Site_Name: Noatak Alder Twice Burned
+#   Location: Alaska
+#   Northernmost_Latitude: 67.986404
+#   Southernmost_Latitude: 67.986404
+#   Easternmost_Longitude: -161.973789
+#   Westernmost_Longitude: -161.973789
+#   Elevation_m: 119
+#--------------------
+# Data_Collection
+#   Collection_Name: AK186
+#   First_Year: 1980
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Alnus spp. Mill.
+#   Common_Name: alder
+#   Tree_Species_Code: ALSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## B-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B-05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B-05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree 

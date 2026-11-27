@@ -1,0 +1,128 @@
+# Flynt - Deerfield-Montague - PIRI - ITRDB MA015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3256
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3256.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma015-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ma015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ma015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-05-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-05-25
+#--------------------
+# Title
+#   Study_Name: Flynt - Deerfield-Montague - PIRI - ITRDB MA015
+#--------------------
+# Investigators
+#   Investigators: Flynt, W.A.; Krusic, P.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Deerfield-Montague
+#   Location: Massachusetts
+#   Northernmost_Latitude: 42.53
+#   Southernmost_Latitude: 42.53
+#   Easternmost_Longitude: -72.6
+#   Westernmost_Longitude: -72.6
+#   Elevation_m: 46
+#--------------------
+# Data_Collection
+#   Collection_Name: MA015
+#   First_Year: 1567
+#   Last_Year: 1846
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus rigida Mill.
+#   Common_Name: pitch pine
+#   Tree_Species_Code: PIRI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DWD-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DWD-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DWD-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DWD-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DWD-05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DWD-05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DWD-07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DWD-07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DWD-08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DWD-08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAB-02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAB-02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DSHS11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DSHS11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAS-05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAS-05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DPH-01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DPH-01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DPH-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DPH-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DPH-04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DPH-04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DPH-04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DPH-04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DEH-08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DEH-08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DEH-09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DEH-09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DN-11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DN-11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM-02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM-02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DM-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DM-04_raw	t

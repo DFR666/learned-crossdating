@@ -1,0 +1,127 @@
+# Sauchyn - Beaver Creek Road - PIPO - ITRDB MT139
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27513
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27513.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt139-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt139-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt139.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt139.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Sauchyn - Beaver Creek Road - PIPO - ITRDB MT139
+#--------------------
+# Investigators
+#   Investigators: Sauchyn, D.J.; Beriault, A.; Axelson, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Missouri River Basin Streamflow project NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Beaver Creek Road
+#   Location: Montana
+#   Northernmost_Latitude: 48.1
+#   Southernmost_Latitude: 48.1
+#   Easternmost_Longitude: -109.6
+#   Westernmost_Longitude: -109.6
+#   Elevation_m: 1245
+#--------------------
+# Data_Collection
+#   Collection_Name: MT139
+#   First_Year: 1723
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BCR01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCR12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCR12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCr04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCr04A; units are 0.01

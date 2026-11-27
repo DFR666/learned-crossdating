@@ -1,0 +1,116 @@
+# Appleton - Lightning Springs - TSME - ITRDB OR100
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/25192
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-25192.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or100-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or100-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or100.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or100.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2018-09-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2018-09-15
+#--------------------
+# Title
+#   Study_Name: Appleton - Lightning Springs - TSME - ITRDB OR100
+#--------------------
+# Investigators
+#   Investigators: Appleton, S.N.; Smoter, E.; St. George, S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Sarah N. Appleton, Scott St. George
+#   Journal_Name: Dendrochronologia
+#   Published_Title: High-elevation mountain hemlock growth as a surrogate for cool-season precipitation in Crater Lake National Park, USA
+#   Published_Date_or_Year: 2018
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.dendro.2018.09.003
+#   Full_Citation: None
+#   Abstract: Snow dominates the hydrology and climate of the United States' central Pacific Coast, but because local measurements of snowpack and winter precipitation often extend back only a few decades, observations by themselves are not adequate to describe potential amplitude of wintertime conditions. Here we present a set of updated and extended mountain hemlock (Tsuga mertensiana [Bong.] Carr.) tree-ring width records from Crater Lake National Park, Oregon, and use these data to make inferences about snowpack prior to the start of instrumental monitoring. In July and August 2013, we collected cores from 228 trees at seven high-elevation hemlock stands that surround the crater's rim. The oldest tree had an inner ring date of A.D. 1474, and the longest ring-width chronology maintained a satisfactory common signal back to the middle of the 16th century. The growth of high-elevation mountain hemlock is strongly and inversely related to cool-season precipitation, making these records some of the most southerly examples of a robust inverse cool-season moisture signal in North American tree rings. The growth of these snow-limited forests does not appear to have been affected by the substantial decline in spring snowpack observed in the past two decades across the broader Cascade Range, and we did not find any indication of changing relationships between tree growth and either monthly or seasonal winter precipitation since the early 1990s. The exceptional three-year sequence in Crater Lake tree rings between A.D. 1809 and 1811, which includes the narrowest ring since A.D. 1540 and anatomical abnormalities produced by cold weather, leads us to conclude that 1809-1810 was the most snowy and severe winter to affect south-central Oregon during the past four and a half centuries.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lightning Springs
+#   Location: Oregon
+#   Northernmost_Latitude: 42.93
+#   Southernmost_Latitude: 42.93
+#   Easternmost_Longitude: -122.17
+#   Westernmost_Longitude: -122.17
+#   Elevation_m: 2186
+#--------------------
+# Data_Collection
+#   Collection_Name: OR100
+#   First_Year: 1449
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LTS01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LTS07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LTS07B_raw	total ring 

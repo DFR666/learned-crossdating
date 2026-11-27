@@ -1,0 +1,93 @@
+一、未能使用的站点 20 个
+ site                                                                       issue region species_code
+co700                                                              数据段重复或拼接（整站跳过）     SW         PIAR
+co701                                                              数据段重复或拼接（整站跳过）     SW         PIAR
+co702                                                              数据段重复或拼接（整站跳过）     SW         PIAR
+mo052 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo053 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo057 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo058 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo060 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo061 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo062 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo063 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo064 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo065 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo066 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo067 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo068 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo069 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo072 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+mo073 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUCO
+mo074 解析失败: Error tokenizing data. C error: Expected 1 fields in line 43, saw 2\n     EA         QUVE
+
+二、文件头起止年份与数据不符的站点 128 个（数据年份减文件头年份）
+起始年份之差的分布：
+diff_first
+ 0     18
+-10    10
+-1      8
+-8      6
+-7      5
+-9      4
+-6      4
+-2      4
+-4      3
+-5      3
+结束年份之差的分布：
+diff_last
+ 0       101
+ 1         7
+ 2         4
+-1         4
+ 8         3
+ 10        2
+-18        1
+-1658      1
+-1706      1
+ 3         1
+两端都只差 1 年以内的：19 个
+
+三、SW PIPO：零宽度年轮 24761 个，占全部年轮 1.84%
+序列第一年为 0 的 2 条，最后一年为 0 的 186 条（共 6468 条）
+含零序列中，最长连续零的长度分布：
+max_run
+1      3413
+2       585
+3-4     153
+>=5      35
+零宽度最多的 10 个年份（该年至少 30 条序列）：
+      n_zero  n_series   pct
+year                        
+1904    1240      4775  26.0
+1847     795      4158  19.1
+2002     790      1998  39.5
+1956     698      5334  13.1
+1880     695      4530  15.3
+1902     626      4758  13.2
+1951     521      5264   9.9
+1971     479      5145   9.3
+1822     459      3791  12.1
+1861     442      4318  10.2
+
+三、EA QUAL：零宽度年轮 763 个，占全部年轮 0.09%
+序列第一年为 0 的 0 条，最后一年为 0 的 0 条（共 5082 条）
+含零序列中，最长连续零的长度分布：
+max_run
+1       8
+2       1
+3-4     8
+>=5    34
+零宽度最多的 10 个年份（该年至少 30 条序列）：
+      n_zero  n_series  pct
+year                       
+1849      10      2857  0.4
+1846      10      2824  0.4
+1847      10      2844  0.4
+1848      10      2845  0.4
+1842       9      2792  0.3
+1845       9      2812  0.3
+1844       9      2805  0.3
+1850       8      2876  0.3
+1822       8      2683  0.3
+1821       8      2677  0.3

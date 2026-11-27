@@ -1,0 +1,128 @@
+# Trumper - Lake Rebecca - ACSA - ITRDB MN038
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44679
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44679.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn038-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn038.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn038.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-05-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-05-11
+#--------------------
+# Title
+#   Study_Name: Trumper - Lake Rebecca - ACSA - ITRDB MN038
+#--------------------
+# Investigators
+#   Investigators: Trumper, Matthew L.; Voth Rurup, Lydia; Griffin, Daniel; Crawford, Daniel J.; Toczydlowski, Alan; Nielsen, Daniel M.; Meier, Andrew R.; Van Appledorn, Molly; Windmuller-Campione, Marcella
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Trumper et al. (2026) Meticulous crossdating for silver maple chronology development in the Upper Mississippi River floodplain. In Review
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Geological Survey (USGS) Midwest Climate Adaptation Science Center
+#   Grant: G22AC004300 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Army Corps of Engineers
+#   Grant: Upper Mississippi River Restoration Program
+#--------------------
+# Site_Information
+#   Site_Name: Lake Rebecca
+#   Location: Minnesota
+#   Northernmost_Latitude: 44.749
+#   Southernmost_Latitude: 44.749
+#   Easternmost_Longitude: -92.865
+#   Westernmost_Longitude: -92.865
+#   Elevation_m: 208
+#--------------------
+# Data_Collection
+#   Collection_Name: MN038
+#   First_Year: 1949
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Acer saccharinum L.
+#   Common_Name: silver maple
+#   Tree_Species_Code: ACSA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LR0201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0201B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0201B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0202A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0202A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0202B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0202B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0204B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0204B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0207A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0207A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0207B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0207B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0209A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0209A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0209B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0209B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0210B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0210B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0213A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0213A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0215A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0215A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0215B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0215B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0216B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0216B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0217A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0217A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0217B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0217B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0218A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0218A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0218B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0218B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0219A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LR0219A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LR0219B_raw	total ring 

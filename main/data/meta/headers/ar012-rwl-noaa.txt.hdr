@@ -1,0 +1,134 @@
+# Estes - Sylamore - PIEC - ITRDB AR012
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3215
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3215.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar012-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar012-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar012.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar012.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Estes - Sylamore - PIEC - ITRDB AR012
+#--------------------
+# Investigators
+#   Investigators: Estes, E.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Sylamore
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.95
+#   Southernmost_Latitude: 35.95
+#   Easternmost_Longitude: -92.1
+#   Westernmost_Longitude: -92.1
+#   Elevation_m: 152
+#--------------------
+# Data_Collection
+#   Collection_Name: AR012
+#   First_Year: 1870
+#   Last_Year: 1959
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 360113_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360113; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360123_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360123; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360413_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360413; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360423_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360423; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360813_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360813; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360823_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360823; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360913_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360913; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 360923_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 360923; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361023_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361023; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361213_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361213; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361223_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361223; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361613_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361613; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 361623_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 361623; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362213_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362213; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362223_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362223; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362313_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362313; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362323_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362323; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362413_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362413; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 362423_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 362423; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	360113_raw	360123_raw	360413_raw	360423_raw	360813_raw	360823_raw	360913_raw	360923_raw	361013_raw	361023_raw	361213_raw	361223_raw	361613_raw	361623_raw	362213_raw	362223_raw	362313_raw	362323_raw	362413_raw	362423_raw
+1862	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.1	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1863	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.54	NA	NA	NA	0.98	0.83	NA	NA	NA	NA
+1864	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.53	NA	NA	NA	1.45	1.28	NA	NA	NA	NA
+1865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.04	NA	NA	NA	1.08	1.03	1.97	NA	NA	NA
+1866	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.72	NA	0.84	NA	1.65	1.07	2.17	1.75	NA	NA
+1867	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.97	NA	0.94	NA	1.16	0.9	1.57	2.06	NA	NA
+1868	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.06	NA	0.73	NA	1.36	1.15	1.47	1.63	NA	NA
+1869	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.05	NA	0.68	NA	0.

@@ -1,0 +1,122 @@
+# Woodhouse - Pumphouse update - PIED - ITRDB CO648
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12622
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12622.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology, drought
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co648-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co648-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co648.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co648.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-06-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-06-09
+#--------------------
+# Title
+#   Study_Name: Woodhouse - Pumphouse update - PIED - ITRDB CO648
+#--------------------
+# Investigators
+#   Investigators: Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Losleben, M.V.; Lukas, J.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection: 
+# # Climatology - Snowpack reconstruction
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Gregory T. Pederson, Stephen T. Gray, Connie A. Woodhouse, Julio L. Betancourt, Daniel B. Fagre, Jeremy S. Littell, Emma Watson, Brian H. Luckman, Lisa J. Graumlich
+#   Journal_Name: Science
+#   Published_Title: The unusual nature of recent snowpack declines in the North American Cordillera
+#   Published_Date_or_Year: 2011
+#   Volume: 333
+#   Pages: 332-335
+#   Issue: 6040
+#   Report_Number: 
+#   DOI: 10.1126/science.1201570
+#   Full_Citation: None
+#   Abstract: In western North America, snowpack has declined in recent decades, and further losses are projected through the 21st century. Here, we evaluate the uniqueness of recent declines using snowpack reconstructions from 66 tree-ring chronologies in key runoff-generating areas of the Colorado, Columbia, and Missouri River drainages. Over the past millennium, late 20th century snowpack reductions are almost unprecedented in magnitude across the northern Rocky Mountains and in their north-south synchrony across the cordillera. Both the snowpack declines and their synchrony result from unparalleled springtime warming that is due to positive reinforcement of the anthropogenic warming by decadal variability. The increasing role of warming on large-scale snowpack variability and trends foreshadows fundamental impacts on streamflow and water supplies across the western United States.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pumphouse
+#   Location: Colorado
+#   Northernmost_Latitude: 39.95
+#   Southernmost_Latitude: 39.95
+#   Easternmost_Longitude: -106.52
+#   Westernmost_Longitude: -106.52
+#   Elevation_m: 2195
+#--------------------
+# Data_Collection
+#   Collection_Name: CO648
+#   First_Year: 1175
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## pum212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum242_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum242; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum221_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum221; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum241_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum241; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum262_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum262; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum251_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum251; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum133_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum133; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pum162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pum112_raw	total ring width,,,millimeter,,tree ring,,,N

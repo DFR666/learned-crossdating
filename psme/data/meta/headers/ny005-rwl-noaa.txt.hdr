@@ -1,0 +1,127 @@
+# Cook - Mohonk Lake - PIRI - ITRDB NY005
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2998
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2998.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny005-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ny005-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny005.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ny005.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Cook - Mohonk Lake - PIRI - ITRDB NY005
+#--------------------
+# Investigators
+#   Investigators: Cook, E.R.(https://orcid.org/0000-0001-7478-4176)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mohonk Lake
+#   Location: New York
+#   Northernmost_Latitude: 41.77
+#   Southernmost_Latitude: 41.77
+#   Easternmost_Longitude: -74.18
+#   Westernmost_Longitude: -74.18
+#   Elevation_m: 200
+#--------------------
+# Data_Collection
+#   Collection_Name: NY005
+#   First_Year: 1622
+#   Last_Year: 1973
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus rigida Mill.
+#   Common_Name: pitch pine
+#   Tree_Species_Code: PIRI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 420112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420151_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420151; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420182_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420182; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420192_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420192; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420232_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420232; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420231_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420231; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420242_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420242; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420241_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420241; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 420312_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 420312; units are 0.01 mm if end-of-series marker is 999 

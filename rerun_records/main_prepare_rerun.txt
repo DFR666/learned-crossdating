@@ -1,0 +1,5 @@
+源文件夹：E:\research3\dendro
+新文件夹：E:\research3\rerun\dendro
+脚本与环境记录 59 个，原始数据快照 3230 个文件（90.7 MB）
+SHA-256 校验：不一致 0 个
+校验值已写入新文件夹的 code_manifest.csv 与 data_manifest.csv

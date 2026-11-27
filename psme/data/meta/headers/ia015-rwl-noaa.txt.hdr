@@ -1,0 +1,131 @@
+# Landers - Backbone State Park - QUAL - ITRDB IA015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3856
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3856.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia015-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ia015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ia015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Landers - Backbone State Park - QUAL - ITRDB IA015
+#--------------------
+# Investigators
+#   Investigators: Landers, R.; Duvick, D.N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Backbone State Park
+#   Location: Iowa
+#   Northernmost_Latitude: 42.62
+#   Southernmost_Latitude: 42.62
+#   Easternmost_Longitude: -91.57
+#   Westernmost_Longitude: -91.57
+#   Elevation_m: 335
+#--------------------
+# Data_Collection
+#   Collection_Name: IA015
+#   First_Year: 1735
+#   Last_Year: 1977
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 782071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782591_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782591; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782592_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782592; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782701_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782701; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782702_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782702; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782711_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782711; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782712_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782712; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782741_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782741; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782742_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782742; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782751_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782751; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 782752_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 782752; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	782071_raw	782072_raw	782081_raw	782082_raw	782091_raw	782092_raw	782101_raw	782102_raw	782111_raw	782112_raw	782121_raw	782122_raw	782591_raw	782592_raw	782701_raw	782702_raw	782711_raw	782712_raw	782741_raw	782742_raw	782751_raw	782752_raw
+1735	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.64	NA	NA	NA	NA	NA	NA
+1736	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.32	NA	NA	NA	NA	NA	NA
+1737	NA	NA	NA	NA	N

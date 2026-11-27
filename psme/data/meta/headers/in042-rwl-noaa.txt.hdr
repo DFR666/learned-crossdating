@@ -1,0 +1,113 @@
+# Maxwell - Pioneer Mothers Memorial Forest - ACSH - ITRDB IN042
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/34651
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-34651.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in042-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in042-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in042.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in042.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-10-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-10-06
+#--------------------
+# Title
+#   Study_Name: Maxwell - Pioneer Mothers Memorial Forest - ACSH - ITRDB IN042
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Au, T.F.(https://orcid.org/0000-0003-0591-9342); Harley, G.L.(https://orcid.org/0000-0003-1557-8465); Matheus, T.J.; Strange, B.M.; Bregy, J.C.(https://orcid.org/0000-0002-3483-595X); Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Sugar Maple and White Oak comparisons 1901-2016 (analyses period). NOAA Template Raw Measurements file added 2021-12-29.
+#--------------------
+# Publication
+#   Authors: Tsun Fung Au, Justin T. Maxwell, Kimberly A. Novick, Scott M. Robeson, Scott M. Warner, Benjamin R. Lockwood, Richard P. Phillips, Grant L. Harley, Frank W. Telewski, Matthew D. Therrell, Neil Pederson
+#   Journal_Name: Ecography
+#   Published_Title: Demographic shifts in eastern US forests increase the impact of late-season drought on forest growth
+#   Published_Date_or_Year: 2020
+#   Volume: 43
+#   Pages: 1475-1486
+#   Issue: 10
+#   Report_Number: 
+#   DOI: 10.1111/ecog.05055
+#   Full_Citation: None
+#   Abstract: While forest communities are changing as a result of global environmental change, the impacts of tree species shifts on ecosystem services such as carbon storage are poorly quantified. In many parts of the eastern United States (US), more xeric-adapted oak-hickory dominated stands are being replaced with mesic beech-maple assemblages. To examine the possible impacts of this ongoing change in forest composition, we investigated how two wide-ranging and co-occurring eastern US species - Acer saccharum (sugar maple) and Quercus alba (white oak) - respond to interannual climate variability. Using 781 tree cores from 418 individual trees at 18 locations, we found late-growing season drought reduced A. saccharum growth more than that of Q. alba. A gradient in the growth reduction across latitude was also found in A. saccharum, where southern populations of A. saccharum experienced greater reductions in growth during drought. Drought had a legacy effect on growth for both species, with drought occurring later in the growing season having a larger legacy effect. Consequently, as forests shift from oak to maple dominance, drought in the later part of the growing season is likely to become an increasingly important control on forest productivity. Thus, our findings suggest that co-occurring species are responding to environmental conditions during different times in the growing season and, therefore, the timing of drought conditions will play an important role in forest productivity and carbon sequestration as forest species composition changes. These findings are particularly important because the projected increases in potential evapotranspiration, combined with possible changes in the seasonality of precipitation could have a substantial impact on how tree growth responds to future climatic change.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: 2017-67013-26191
+#--------------------
+# Site_Information
+#   Site_Name: Pioneer Mothers Memorial Forest
+#   Location: Indiana
+#   Northernmost_Latitude: 38.536
+#   Southernmost_Latitude: 38.536
+#   Easternmost_Longitude: -86.455
+#   Westernmost_Longitude: -86.455
+#   Elevation_m: 221
+#--------------------
+# Data_Collection
+#   Collection_Name: IN042
+#   First_Year: 1884
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Acer saccharum Marsh.
+#   Common_Name: sugar maple
+#   Tree_Species_Code: ACSH
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 104N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 104N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 104S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 104S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 105E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 105E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 203w_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 203w; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 203e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 203e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 205s_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 205s; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 205w_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 205w; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 206s_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 206s; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 206n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 206n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 208s_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 208s; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 208w_raw	total ring width,,,millimeter,,tree ring,,,N,Tr

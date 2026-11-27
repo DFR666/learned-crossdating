@@ -1,0 +1,139 @@
+# Tepley - Tamolitch Falls - CADE - ITRDB OR110
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38213
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38213.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or110-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or110.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or110.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-14
+#--------------------
+# Title
+#   Study_Name: Tepley - Tamolitch Falls - CADE - ITRDB OR110
+#--------------------
+# Investigators
+#   Investigators: Tepley, Alan J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: 10.1111/gcb.12756
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: DGE-0333257 IGERT in Ecosystem Informatics at Oregon State University 
+#--------------------
+# Site_Information
+#   Site_Name: Tamolitch Falls
+#   Location: Oregon
+#   Northernmost_Latitude: 44.314
+#   Southernmost_Latitude: 44.314
+#   Easternmost_Longitude: -122.014
+#   Westernmost_Longitude: -122.014
+#   Elevation_m: 767
+#--------------------
+# Data_Collection
+#   Collection_Name: OR110
+#   First_Year: 1550
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Calocedrus decurrens (Torr.) Florin = Libocedrus decurrens Torr.
+#   Common_Name: California incense cedar
+#   Tree_Species_Code: CADE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TAFA01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TAFA17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TAFA17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	TAFA01_raw	TAFA02_raw	TAFA03_raw	TAFA04_raw	TAFA05_raw	TAFA06_raw	TAFA07_raw	TAFA08_raw	TAFA09_raw	TAFA10_raw	TAFA11_raw	TAFA12_raw	TAFA13_raw	TAFA14_raw	TAFA15_raw	TAFA16_raw	TAFA17_raw
+1550	NA	NA	NA	NA	NA	NA	NA	NA	0.701	NA	NA	NA	NA	NA	NA	NA	NA
+1551	NA	NA	NA	NA	NA	NA	NA	NA	0.92	NA	NA	NA	NA	NA	NA	NA	NA
+1552	2.877	NA	NA	NA	NA	NA	NA	NA	0.799	NA	NA	NA	NA	NA	NA	NA	NA
+1553	3.323	NA	NA	NA	NA	NA	NA	NA	1.05	NA	NA	NA	NA	NA	NA	NA	NA
+1554	2.588	NA	NA	NA	NA	NA	NA	NA	0.757	NA	NA	NA	NA	NA	NA	NA	NA
+1555	3.048	NA	NA	NA	NA	NA	NA	NA	0.941	NA	NA	NA	NA	NA	NA	NA	NA
+1556	2.2	NA	NA	NA	NA	NA	NA	NA	1.061	NA	NA	NA	NA	NA	NA	NA	NA
+1557	2.426	NA	NA	NA	NA	NA	NA	NA	1.165	NA	NA	NA	NA	NA	NA	NA	NA
+1558	2.801	NA	NA	NA	NA	NA	NA	NA	1.116	NA	NA	NA	NA	NA	NA	NA	NA
+1559	2.486	NA	NA	NA	NA	NA	NA	NA	0.881	NA	NA	NA	NA	NA	NA	NA	NA
+1560	2.748	NA	NA	NA	NA	NA	NA	NA	0.878	NA	NA	NA	NA	NA	NA	NA	NA
+1561	2.992	NA	NA	NA	NA	NA	NA	NA	0.918	NA	NA	NA	NA	NA	NA	NA	NA
+1562	2.948	NA	NA	NA	NA	NA	NA	NA	0.815	NA	NA	NA	NA	NA	NA	NA	NA
+1563	2.621	NA	NA	NA	NA	NA	NA	NA	0.922	NA	NA	NA	NA	NA	NA	NA	NA
+1564	2.588	NA	NA	NA	NA	NA	NA	NA	1.043	NA	NA	NA	NA	NA	NA	NA	NA
+1565	1.899	NA	NA	NA	NA	NA	NA	NA	0.654	NA	NA	NA	NA	NA	NA	NA	NA
+1566	2.332	NA	NA	NA	NA	NA	NA	NA	1.187	NA	NA	NA	NA	NA	NA	

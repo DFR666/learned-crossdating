@@ -1,0 +1,129 @@
+# Harlan - Settlement Point Afognak Island - PCSI - ITRDB AK014
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3480
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3480.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak014-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak014-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak014.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak014.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-05-07
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-05-07
+#--------------------
+# Title
+#   Study_Name: Harlan - Settlement Point Afognak Island - PCSI - ITRDB AK014
+#--------------------
+# Investigators
+#   Investigators: Harlan, T.P.; Canova, M.; Reines, D.L.; Wu, R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Settlement Point Afognak Island
+#   Location: Alaska
+#   Northernmost_Latitude: 58.05
+#   Southernmost_Latitude: 58.05
+#   Easternmost_Longitude: -152.7
+#   Westernmost_Longitude: -152.7
+#   Elevation_m: 10
+#--------------------
+# Data_Collection
+#   Collection_Name: AK014
+#   First_Year: 1690
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea sitchensis (Bong.) Carrière
+#   Common_Name: Sitka spruce
+#   Tree_Species_Code: PCSI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## AFG103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG103B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG103B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG104B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG104B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG105B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG105B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG108A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG108A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG108B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG108B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG109A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG109A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG109B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG109B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG111A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG111A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG111B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG111B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG112A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG112A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG112B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG112B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG113A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG113A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG113B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG113B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG117A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG117A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG117B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG117B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG120A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG120A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG120B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG120B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG132A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG132A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AFG132B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AFG132B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	AFG103A_raw	AFG103B_raw	AFG104A_raw	AFG104B_raw	AFG105A_raw	AFG105B_raw	AFG108A_raw	AFG108B_raw	AFG109A_raw	AFG109B_raw	AFG111A_raw	AFG111B_raw	AFG112A_raw	AFG112B_raw	AFG113A_raw	AFG113B_raw	AFG117A_raw	AFG117B_raw	AFG120A_raw	AFG120B_raw	AFG132A_raw	AFG132B_raw
+1690	NA	NA	NA	NA	NA	NA

@@ -1,0 +1,155 @@
+# Tepley - Fall Creek - PSME - ITRDB OR114
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38217
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38217.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or114-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or114.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or114.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-14
+#--------------------
+# Title
+#   Study_Name: Tepley - Fall Creek - PSME - ITRDB OR114
+#--------------------
+# Investigators
+#   Investigators: Tepley, Alan J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: single core per tree; trees sampled over the Fall Creek watershed
+# The first three digits of each CoreID refers to a unique sample site (transect). The last three digits of the CoreID refer to the plot and tree number within that transect			
+# The coordinates of each site are provided below						
+# Transect_ID	LAT	LONG	Core_ID (first 3 digits)
+# FC02	43.98461223	-122.3910482	202	FC02
+# FC13	44.01654124	-122.3344375	213	FC13
+# FC15	44.01953995	-122.3882587	215	FC15
+# FC16	43.97214909	-122.3694841	216	FC16
+# FC22	44.01296123	-122.3787088	222	FC22
+# FC23	43.96109462	-122.4857623	223	FC23
+# FC24	44.01778579	-122.3810274	224	FC24
+# FC26	43.94847751	-122.3989714	226	FC26
+# FC27	43.94416988	-122.3960693	227	FC27
+# FC28	44.02422845	-122.4627651	228	FC28
+# FC29	44.02318776	-122.4690522	229	FC29
+# FC30	44.01923954	-122.4752481	230	FC30
+# FC32	43.94762993	-122.3406065	232	FC32
+# FC33	43.9504087	-122.3423607	233	FC33
+# FC34	43.95702706	-122.3469814	234	FC34
+# FC40	44.00789917	-122.5132121	240	FC40
+# FC41	44.01212633	-122.4283148	241	FC41
+# FC42	44.01581168	-122.4292267	242	FC42
+# FC43	43.9796645	-122.3793702	243	FC43
+# FC45	43.90846431	-122.4940611	245	FC45
+# FC47	43.94483507	-122.4481363	247	FC47
+# FC51	43.89737606	-122.506823	251	FC51
+# FC52	44.00609136	-122.5204916	252	FC52
+# FC53	44.0019232	-122.4480612	253	FC53
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Tepley, A.J., Swanson, F.J., and Spies, T.A. 2013. Fire-mediated pathways of stand development in Douglas-fir/western hemlock forests of the Pacific Northwest, USA. Ecology, 94(8), 1729–1743. http://www.jstor.org/stable/23596976
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: Tepley, Alan J.; Frederick J. Swanson; Thomas A. Spies
+#   Published_Date_or_Year: 2014
+#   Published_Title: Post-fire tree establishment and early cohort development in conifer forests of the western Cascades of Oregon, USA
+#   Journal_Name: Ecosphere
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1890/ES14-00112.1
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: DGE-0333257 IGERT in Ecosystem Informatics at Oregon State University 
+#--------------------
+# Site_Information
+#   Site_Name: Fall Creek
+#   Location: Oregon
+#   Northernmost_Latitude: 43.98
+#   Southernmost_Latitude: 43.98
+#   Easternmost_Longitude: -122.424
+#   Westernmost_Longitude: -122.424
+#   Elevation_m: 872
+#--------------------
+# Data_Collection
+#   Collection_Name: OR114
+#   First_Year: 1500
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 202503_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 202503; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 213506_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 213506; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 215306_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 215306; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 216304_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 216304; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 222505_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 222505; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 223307_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 223307; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 224308_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 224308; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 226505_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 226505; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 226507_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 226507; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 226508_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 226508; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 227101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 227101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 228305_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 228305; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 228402_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 228402; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 229506_raw	total ring width,,,millimeter,,tree ring,,,

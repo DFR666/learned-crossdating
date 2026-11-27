@@ -1,0 +1,129 @@
+# Stahle - Hog Creek - QUST - ITRDB OK033
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8557
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8557.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok033-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok033-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok033.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok033.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Stahle - Hog Creek - QUST - ITRDB OK033
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Stahle, D.K.; Adair, J.; Hawks, G.G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Hog Creek
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.27
+#   Southernmost_Latitude: 35.27
+#   Easternmost_Longitude: -97.23
+#   Westernmost_Longitude: -97.23
+#   Elevation_m: 355
+#--------------------
+# Data_Collection
+#   Collection_Name: OK033
+#   First_Year: 1755
+#   Last_Year: 1982
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HOG01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG29B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG29B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG32B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG32B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG38A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG38A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HOG39A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HOG39A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HOG01A_raw	HOG01B_raw	HOG02B_raw	HOG03A_raw	HOG04A_raw	HOG06A_raw	HOG07A_raw	HOG07B_raw	HOG11A_raw	HOG12A_raw	HOG12B_raw	HOG15A_raw	HOG19A_raw	HOG22A_raw	HOG22B_raw	HOG24A_raw	HOG24B_raw	HOG29B_raw	HOG30A_raw	HOG32B_raw	HOG37A_raw	

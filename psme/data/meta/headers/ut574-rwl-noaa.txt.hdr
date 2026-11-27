@@ -1,0 +1,134 @@
+# Wager - Millcreek Mouth - PSME - ITRDB UT574
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/37970
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-37970.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut574-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut574.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut574.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-04-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-04-17
+#--------------------
+# Title
+#   Study_Name: Wager - Millcreek Mouth - PSME - ITRDB UT574
+#--------------------
+# Investigators
+#   Investigators: Wager, David J.; DeRose, R. Justin; Jess, Ryan
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Wager, David J; F A Baker
+#   Published_Date_or_Year: 2003
+#   Published_Title: Potential effects of ozone, climate, and spruce budworm on Douglas-fir growth in the Wasatch Mountains
+#   Journal_Name: Can. J. For. Res.
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1139/x02-211
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Millcreek Mouth
+#   Location: Utah
+#   Northernmost_Latitude: 40.69
+#   Southernmost_Latitude: 40.69
+#   Easternmost_Longitude: -111.75
+#   Westernmost_Longitude: -111.75
+#   Elevation_m: 1850
+#--------------------
+# Data_Collection
+#   Collection_Name: UT574
+#   First_Year: 1881
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MCM-01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-01W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-01W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-02E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-02E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-02W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-02W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-04E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-04E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-04W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-04W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-05E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-05E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-05W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-05W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-06E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-06E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-07W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-07W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-10W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-10W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-11E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-11E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-11W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-11W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MCM-12W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MCM-12W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MCM-01E_raw	MCM-01W_raw	MCM-02E_raw	MCM-02W_raw	MCM-04E_raw	MCM-04W_raw	MCM-05E_raw	MCM-05W_raw	MCM-06E_raw	MCM-06W_raw	MCM-07E_raw	MCM-07W_raw	MCM-10E_raw	MCM-10W_raw	MCM-11E_raw	MCM-11W_raw	MCM-12E_raw	MCM-12W_raw
+1881	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.373
+1882	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.855
+1883	NA	NA	NA	NA	NA	NA	NA	2.014	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.803
+1884	NA	NA	NA	NA	NA	NA	NA	2.302	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.76
+1885	NA	NA	NA	3.858	NA	NA	NA	3.021	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.043
+1886	NA	NA	3.734	3.396	NA	NA	NA	2.198	2.964	NA	NA	NA	NA	NA	NA	NA	NA	1.994
+1887	NA	NA	2.566	3.406	3.679	NA	NA	2.552	2.998	NA	NA	NA	NA	NA	NA	NA	NA	1.44
+1888	3.352	NA	1.299	3.855	2.856	NA	3.026	2.846	2.848	NA	NA	NA	NA	NA	NA	NA	NA	2.333
+1889	1.926	NA	2.527	2.972	2.106	NA	2.865	2.586	2.148	NA	NA	NA	NA	NA	2.851	NA	NA	2.695
+1890	1.62	NA	1.176	1.28	1.891	2.223	2.376	2.213	2.017	NA	NA	NA	NA	NA	2.271	NA	4.463	2.264
+1891	2.126	NA	2.358	2.568	2.643	3.408	2

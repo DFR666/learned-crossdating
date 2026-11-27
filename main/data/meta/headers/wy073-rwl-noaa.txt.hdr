@@ -1,0 +1,126 @@
+# King - Upper Geyser Basin - PICO - ITRDB WY073
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/42980
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-42980.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy073-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy073.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy073.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-08-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-08-11
+#--------------------
+# Title
+#   Study_Name: King - Upper Geyser Basin - PICO - ITRDB WY073
+#--------------------
+# Investigators
+#   Investigators: King, J.C. (https://orcid.org/0000-0002-1036-3476)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: USGS
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Upper Geyser Basin
+#   Location: Wyoming
+#   Northernmost_Latitude: 44.467
+#   Southernmost_Latitude: 44.467
+#   Easternmost_Longitude: -110.8362
+#   Westernmost_Longitude: -110.8362
+#   Elevation_m: 2259
+#--------------------
+# Data_Collection
+#   Collection_Name: WY073
+#   First_Year: 1760
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus contorta Douglas ex Loudon
+#   Common_Name: lodgepole pine
+#   Tree_Species_Code: PICO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## UGB101A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB101A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB101B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB101B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB102B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB102B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB104B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB104B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB107A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB107A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB108A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB108A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB113A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB113A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB114A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB114A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB115A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB115A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB116A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB116A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB116B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB116B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB117A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB117A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB118A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB118A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB119A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB119A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB119B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB119B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB201A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB201A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB201B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB201B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB202A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB202A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB203B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB203B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UGB204B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UGB204B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker 

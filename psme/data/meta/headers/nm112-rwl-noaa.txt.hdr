@@ -1,0 +1,127 @@
+# Stockton - Gallinas Mountains - PSME - ITRDB NM112
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4976
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4976.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm112-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm112-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm112.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm112.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1996-05-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1996-05-08
+#--------------------
+# Title
+#   Study_Name: Stockton - Gallinas Mountains - PSME - ITRDB NM112
+#--------------------
+# Investigators
+#   Investigators: Stockton, C.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Gallinas Mountains
+#   Location: New Mexico
+#   Northernmost_Latitude: 34.23
+#   Southernmost_Latitude: 34.23
+#   Easternmost_Longitude: -105.78
+#   Westernmost_Longitude: -105.78
+#   Elevation_m: 2170
+#--------------------
+# Data_Collection
+#   Collection_Name: NM112
+#   First_Year: 1644
+#   Last_Year: 1982
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GIN01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN03B?_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN03B?; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GIN13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GIN13A; units are 0.01 mm if en

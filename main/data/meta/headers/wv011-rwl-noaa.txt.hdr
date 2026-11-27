@@ -1,0 +1,116 @@
+# Cockrell - Carnifex Ferry Battlefield State Park - QUSP - ITRDB WV011
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26890
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26890.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv011-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv011-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv011.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv011.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-24
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-24
+#--------------------
+# Title
+#   Study_Name: Cockrell - Carnifex Ferry Battlefield State Park - QUSP - ITRDB WV011
+#--------------------
+# Investigators
+#   Investigators: Cockrell, S.W.; de Graauw, K.K.; Stetler, R.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: Shawn W. Cockrell, Kristen K. de Graauw, Alfred M. Ziegler, Amy E. Hessl
+#   Journal_Name: Dendrochronologia
+#   Published_Title: Precision dating of Cook’s Mill, a Civil War era structure in West Virginia
+#   Published_Date_or_Year: 2017
+#   Volume: 43
+#   Pages: 20-26
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.dendro.2017.01.009
+#   Full_Citation: None
+#   Abstract: Dendroarchaeology can provide critical understanding of a structure built during key historic periods, such as the American Civil War (1861-1865), when historical documentation is likely to be sparse or incomplete. Cook's Mill is located in Greenville, West Virginia and extensive information derived from deeds, court records, wills, and oral history places the present mill's original construction in 1857. The American Civil War began shortly after its construction and military conflict in the area led to the burning of several key structures, one of which was an unknown mill in Greenville (formerly Centerville). Written history suggests the mill is original and survived the American Civil War, however we used dendroarchaeology to confirm its precise date of construction. We collected 46 samples from the mill and 6 cross sections from a nearby exhumed bridge for dendrochronological dating. The mill was constructed with white oak (Quercus alba) and tulip poplar (Liriodendron tulipifera) logs and the bridge samples were white oak. We visually and statistically crossdated 32 white oak samples from the mill and bridge by comparing them to a local chronology developed for this study and two regional oak chronologies from the International Tree-Ring Data Bank. Based on terminal ring attributes and cutting date years we were able to provide a suggested construction date of the spring or early summer of 1868. This date suggests Cook's Mill was the mill burned during military conflict in the area and that the current structure was subsequently rebuilt following the conclusion of the war.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Carnifex Ferry Battlefield State Park
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.2114
+#   Southernmost_Latitude: 38.2114
+#   Easternmost_Longitude: -80.9372
+#   Westernmost_Longitude: -80.9372
+#   Elevation_m: 470
+#--------------------
+# Data_Collection
+#   Collection_Name: WV011
+#   First_Year: 1670
+#   Last_Year: 2013
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CFQ007B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ007B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ003C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ003C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ108_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ108; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ105_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ105; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ100_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ100; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ008B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ008B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CFQ010B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CFQ010B; units are 0.01 m

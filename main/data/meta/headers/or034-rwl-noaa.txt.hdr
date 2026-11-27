@@ -1,0 +1,134 @@
+# Wickman - Emigrant Springs - PIPO - ITRDB OR034
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5232
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5232.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or034-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or034-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or034.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or034.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-08-25
+#--------------------
+# Title
+#   Study_Name: Wickman - Emigrant Springs - PIPO - ITRDB OR034
+#--------------------
+# Investigators
+#   Investigators: Wickman, B.E.; Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184); Baisan, C.H.(https://orcid.org/0000-0002-7362-1591)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Emigrant Springs
+#   Location: Oregon
+#   Northernmost_Latitude: 45.55
+#   Southernmost_Latitude: 45.55
+#   Easternmost_Longitude: -118.48
+#   Westernmost_Longitude: -118.48
+#   Elevation_m: 1169
+#--------------------
+# Data_Collection
+#   Collection_Name: OR034
+#   First_Year: 1761
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ESP34A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP34A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP34B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP34B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP35A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP35A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP35B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP35B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP36A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP36A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP36B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP36B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP37A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP37A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP37B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP37B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP38A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP38A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP38B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP38B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP39A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP39A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP39B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP39B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP40B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP40B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP41A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP41A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP41B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP41B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP42A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP42A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP42B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP42B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP43A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP43A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ESP43B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ESP43B3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ESP34A3_raw	ESP34B3_raw	ESP35A3_raw	ESP35B3_raw	ESP36A3_raw	ESP36B3_raw	ESP37A3_raw	ESP37B3_raw	ESP38A3_raw	ESP38B3_raw	ESP39A3_raw	ESP39B3_raw	ESP40B3_raw	ESP41A3_raw	ESP41B3_raw	ESP42A3_raw	ESP42B3_raw	ESP43A3_raw	ESP43B3_raw
+1761	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.25	NA	NA	NA	NA	NA	NA
+1762	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.11	NA	NA	NA	NA	NA	NA
+1763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.17	NA	NA	NA	NA	NA	NA
+1764	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.07	NA	NA	NA	NA	NA	NA
+1765	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.36	NA	NA	NA	NA	NA	NA
+1766	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.67	NA	NA	NA	NA	NA	NA
+1767	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.76	NA	NA	NA	NA	NA	NA
+1768	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.62	NA	NA	NA	NA	NA	NA
+1769	NA	NA	NA	NA	NA	N

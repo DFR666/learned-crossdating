@@ -1,0 +1,131 @@
+# Graybill - Lykins Gulch - PIPO - ITRDB CO542
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3374
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3374.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co542-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co542-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co542.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co542.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Lykins Gulch - PIPO - ITRDB CO542
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lykins Gulch
+#   Location: Colorado
+#   Northernmost_Latitude: 40.17
+#   Southernmost_Latitude: 40.17
+#   Easternmost_Longitude: -105.28
+#   Westernmost_Longitude: -105.28
+#   Elevation_m: 1798
+#--------------------
+# Data_Collection
+#   Collection_Name: CO542
+#   First_Year: 1690
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LYP011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LYP112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LYP112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	LYP011_raw	LYP012_raw	LYP021_raw	LYP022_raw	LYP031_raw	LYP032_raw	LYP041_raw	LYP042_raw	LYP051_raw	LYP052_raw	LYP061_raw	LYP062_raw	LYP071_raw	LYP072_raw	LYP081_raw	LYP082_raw	LYP091_raw	LYP092_raw	LYP101_raw	LYP102_raw	LYP111_raw	LYP112_raw
+1658	0.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1659	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1660	0.47	NA	NA	

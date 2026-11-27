@@ -1,0 +1,178 @@
+# Bigler - Cameron Pass - PICO - ITRDB CO634
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5503
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5503.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co634-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co634-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co634.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co634.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-08-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-08-02
+#--------------------
+# Title
+#   Study_Name: Bigler - Cameron Pass - PICO - ITRDB CO634
+#--------------------
+# Investigators
+#   Investigators: Bigler, C.; Veblen, T.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Entire file multiplied by 10 (mean DBH was too small,  2.6 cm) NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Cameron Pass
+#   Location: Colorado
+#   Northernmost_Latitude: 40.55
+#   Southernmost_Latitude: 40.55
+#   Easternmost_Longitude: -105.83
+#   Westernmost_Longitude: -105.83
+#   Elevation_m: 3100
+#--------------------
+# Data_Collection
+#   Collection_Name: CO634
+#   First_Year: 1747
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus contorta Douglas ex Loudon
+#   Common_Name: lodgepole pine
+#   Tree_Species_Code: PICO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## C043216_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043216; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043234_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043234; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C043408_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C043408; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044204_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044204; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044230_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044230; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044236_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044236; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## C044244_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: C044244; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	C043216_raw	C043234_raw	C043408_raw	C044204_raw	C044222_raw	C044230_raw	C044236_raw	C044244_raw
+1747	NA	NA	NA	NA	NA	NA	1.92	NA
+1748	NA	NA	NA	NA	NA	NA	1.98	NA
+1749	NA	NA	NA	NA	NA	NA	2.8	NA
+1750	NA	NA	NA	NA	NA	NA	2.88	NA
+1751	NA	NA	NA	NA	NA	NA	2.85	NA
+1752	NA	NA	NA	NA	NA	NA	2.4	NA
+1753	NA	NA	NA	NA	NA	NA	2.58	NA
+1754	NA	NA	NA	NA	NA	NA	2.43	NA
+1755	NA	NA	NA	NA	NA	NA	2.86	NA
+1756	NA	NA	NA	NA	NA	NA	2.51	NA
+1757	NA	NA	NA	NA	NA	NA	2.76	NA
+1758	NA	NA	NA	NA	NA	NA	1.85	NA
+1759	NA	NA	NA	NA	NA	NA	2.23	NA
+1760	NA	0.86	NA	NA	NA	NA	1.83	NA
+1761	NA	0.88	NA	NA	1.79	0.79	1.4	NA
+1762	NA	0.99	NA	NA	1.87	1.43	1.88	NA
+1763	NA	0.9	NA	NA	1.58	1.73	1.91	1.73
+1764	NA	0.84	NA	NA	1.29	1.33	1.79	1.51
+1765	NA	0.65	NA	1.79	1.02	1.39	1.64	1.45
+1766	NA	0.66	1.1	1.78	1.73	2.22	2.18	1.34
+1767	NA	0.57	0.67	1.84	1.78	2.07	1.96	1.07
+1768	NA	0.78	0.86	1.76	1.48	2.14	1.6	0.91
+1769	NA	0.71	0.95	1.41	1.46	1.35	1.37	1.27
+1770	NA	0.55	0.28	1.62	1.4	1.3	1.9	0.96
+1771	NA	0.72	0.75	1.9	1.9	1.78	1.95	0.94
+1772	NA	0.87	0.71	1.39	1.74	1.84	0.88	1.25
+1773	NA	0.92	0.92	1.79	1.22	1.81	1.55	1.18
+1774	NA	1.11	0.94	1.96	1.61	2.05	1.59	0.86
+1775	NA	0.82	0.86	1.69	1.58	1.85	1.27	0.69
+1776	NA	0.89	0.61	1.87	1.24	1.49	1.14	0.72
+1777	NA	0.88	0.59	2.14	1.2	1.58	0.97	0.81
+1778	NA	0.96	0.9	2.72	1.31	1.77	1.08	1.13
+1779	NA	0.88	0.59	2.21	1.13	1.48	1.12	1.5
+1780	NA	0.64	1.18	1.77	1.2	1.48	1.23	1.44
+1781	NA	0.8	0.86	2.12	1.36	1.47	1.13	1.57
+1782	NA	0.82	0.64	1.7	1.11	1.25	0.92	0.97
+1783	NA	0.78	0.79	1.9	1.26	1.24	1.33	0.94
+1784	NA	0.79	0.77	2.34	1.44	1.57	1.1	1.23
+1785	NA	0.75	0.79	2.03	1.15	1.56	0.99	0.93
+1786	NA	0.76	0.83	1.42	0.83	1	0.85	0.98
+1787	NA	0.9	0.83	2.2	1.1	1.12	0.85	1.1
+1788	NA	0.83	0.75	2.03	1.08	0.94	0.92	1
+1789	NA	0.77	0.68	2.02	1.24	1.15	0.97	1.01
+1790	NA	0.86	0.64	2.22	1.08	1.04	0.76	1.08
+1791	NA	0.77	0.35	1.72	0.9	0.68	0.58	0.96
+1792	NA	0.92	1.19	2.16	1.26	1.29	0.73	1.04
+1793	NA	0.71	0.68	1.65	0.96	0.93	0.51	0.76
+1794	NA	0.86	0.99	2.05	1.08	1.3	0.44	0.98
+1795	0.41	0.77	1.06	1.59	1.18	1.37	0.48	0.83
+1796	0.29	0.83	0.8	1.34	1.01	0.8	0.48	0.61
+1797	0.34	0.92	0.86	1.38	1.11	0.94	0.6	0.67
+1798	0.42	0.85	0.91	1.59	0.9	0.71	0.56	0.6
+1799	0.43	0.97	1.07	1.39	0.92	0.88	0.56	0.5
+1800	0.32	0.7	0.94	1.54	0.93	0.74	0.48	0.6
+1801	0.4	0.76	1	1.77	0.95	1.04	0.54	0.74
+1802	0.47	0.66	0.93	1.81	0.9	0.84	0.71	0.48
+1803	0.58	0.65	0.99	1.57	0.72	0.69	0.77	0.5
+1804	0.38	0.59	0.95	1.03	0.67	0.58	0.41	0.52
+1805	0.43	0.62	1.11	1.3	0.63	0.69	0.47	0.52
+1806	0.43	0.48	0.5	1.07	0.69	0.61	0.36	0.5
+1807	0.61	0.64	1.1	1.4	0.63	0.62	0.49	0.54
+1808	0.45	0.65	1.24	0.98	0.6	0.53	0.34	0.55
+1809	0.55	0.62	1.26	0.76	0.67	0.61	0.38	0.64
+1810	0.54	0.62	1.22	0.85	0.63	0.57	0.36	0.6
+1811	0.57	0.61	1.15

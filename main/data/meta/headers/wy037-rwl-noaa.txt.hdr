@@ -1,0 +1,137 @@
+# Wise - Red Hills - PIFL - ITRDB WY037
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/10720
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-10720.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: hydrology
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy037-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wy037-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy037.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy037.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-12-07
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-12-07
+#--------------------
+# Title
+#   Study_Name: Wise - Red Hills - PIFL - ITRDB WY037
+#--------------------
+# Investigators
+#   Investigators: Wise, E.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Wise, E.K.
+#   Journal_Name: Water Resources Research
+#   Published_Title: Tree ring record of streamflow and drought in the upper Snake River
+#   Published_Date_or_Year: 2010
+#   Volume: 46
+#   Pages: 
+#   Issue: 
+#   Report_Number: W11529
+#   DOI: 10.1029/2010WR009282 
+#   Full_Citation: 
+#   Abstract: Tree ring samples collected near the Snake River headwaters 
+# were augmented with preexisting tree ring chronologies to create 
+# a 415 year reconstruction of upper Snake River streamflow, 
+# extending the short instrumental record and providing the first 
+# description of multicentury water supply variability in this river. 
+# Results indicate that the region's early 21st century drought 
+# is severe even in the context of long-term climatic variability 
+# and that the instrumental record is representative of low-flow 
+# individual years. In terms of overall magnitude, droughts of the 
+# recent past are eclipsed by a sustained low-flow period lasting 
+# for over 30 years in the early to mid-1600s. A comparison of 
+# reconstructed Snake River flow with streamflow reconstructions 
+# of the Colorado, Sacramento, and Verde rivers suggests that 
+# changes in the predominance of zonal versus meridional atmospheric 
+# flow may have influenced drought patterns in the western 
+# United States through time. 
+# 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Red Hills
+#   Location: Wyoming
+#   Northernmost_Latitude: 43.6167
+#   Southernmost_Latitude: 43.6167
+#   Easternmost_Longitude: -110.4333
+#   Westernmost_Longitude: -110.4333
+#   Elevation_m: 2300
+#--------------------
+# Data_Collection
+#   Collection_Name: WY037
+#   First_Year: 1315
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus flexilis E. James
+#   Common_Name: limber pine
+#   Tree_Species_Code: PIFL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RDH28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH35C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH35C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH42C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH42C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH39B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH39B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH33A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH34E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH34E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH34C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH34C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH32C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH32C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH35A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH35A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH35B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH35B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH29B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RDH29B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RDH31B_r

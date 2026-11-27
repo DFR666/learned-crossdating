@@ -1,0 +1,127 @@
+# Brown - Niobrara Valley Preserve - PIPO - ITRDB NE004
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2873
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2873.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ne004-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ne004-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ne004.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ne004.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2001-12-18
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2001-12-18
+#--------------------
+# Title
+#   Study_Name: Brown - Niobrara Valley Preserve - PIPO - ITRDB NE004
+#--------------------
+# Investigators
+#   Investigators: Brown, P.M.; Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753); Bragg, T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Niobrara Valley Preserve
+#   Location: Nebraska
+#   Northernmost_Latitude: 42.82
+#   Southernmost_Latitude: 42.82
+#   Easternmost_Longitude: -100.0
+#   Westernmost_Longitude: -100.0
+#   Elevation_m: 720
+#--------------------
+# Data_Collection
+#   Collection_Name: NE004
+#   First_Year: 1589
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## nio051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio122a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio122a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio152_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio152; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio161_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio161; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio162_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio162; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio181_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio181; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio191_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio191; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio301_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio301; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio322_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio322; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio341_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio341; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio361_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio361; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio371_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio371; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio381_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio381; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio382_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: nio382; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## nio391_raw	total ring width,

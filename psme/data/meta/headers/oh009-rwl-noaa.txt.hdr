@@ -1,0 +1,113 @@
+# Maxwell - Davey Woods - LITU - ITRDB OH009
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/34665
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-34665.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh009-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; oh009-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh009.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/oh009.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-10-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-10-06
+#--------------------
+# Title
+#   Study_Name: Maxwell - Davey Woods - LITU - ITRDB OH009
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Matheus, T.J.; Strange, B.M.; Bregy, J.C.(https://orcid.org/0000-0002-3483-595X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Climate response of tulip poplar NOAA Template Raw Measurements file added 2021-12-29.
+#--------------------
+# Publication
+#   Authors: David LeBlanc, Justin Maxwell, Neil Pederson, Adam Berland, Tessa Mandra
+#   Journal_Name: Ecosphere
+#   Published_Title: Radial growth responses of tulip poplar (Liriodendron tulipifera) to climate in the eastern United States
+#   Published_Date_or_Year: 2020
+#   Volume: 11
+#   Pages: 
+#   Issue: 10
+#   Report_Number: 
+#   DOI: 10.1002/ecs2.3203
+#   Full_Citation: None
+#   Abstract: Tulip poplar is an important component of the eastern deciduous forest and one of the few diffuse-porous tree species with indeterminate apical growth in North America for which there are substantial dendroecological data. This dendroecological study evaluated correlations between radial growth of tulip poplar and monthly, seasonal, and annual climate variables and how these correlations varied across time and spatial climate gradients. The strongest and most spatially consistent correlations were with climate variables related to site water balance, especially precipitation. Growth was positively correlated with climate variables related to site water balance during the months of May through July of the year the annual ring forms and during the previous year growing season and autumn. Growth was negatively correlated with prior year growing season maximum temperature, but positively correlated with prior winter minimum temperature. There was some evidence of temporal variation in growth-climate associations between 1900 and 2016, but the climate variables with the strongest associations were consistent across different time periods. Correlations with climate variables related to water stress increased from east to west as precipitation decreased, but there was no spatial trend in correlations with growing season temperature from north to south as temperature increases. Strength of positive correlations with winter temperature increased from north to south. Growth of tulip poplar will likely be adversely affected if drought frequency or severity increases during the twenty-first century. Increased winter temperature would likely have a positive influence on growth during the subsequent growing season in some parts of the species range. Radial growth of tulip poplar is most affected by climate conditions during a narrow time period early in the growing season, similar to results obtained for multiple oak species and a few other diffuse-porous species in eastern North America. Simulation modelers might consider the phenology of these correlations to formulate more biologically realistic tree climate response functions.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: 2017-67013-26191
+#--------------------
+# Site_Information
+#   Site_Name: Davey Woods
+#   Location: Ohio
+#   Northernmost_Latitude: 40.137556
+#   Southernmost_Latitude: 40.137556
+#   Easternmost_Longitude: -83.907942
+#   Westernmost_Longitude: -83.907942
+#   Elevation_m: 351
+#--------------------
+# Data_Collection
+#   Collection_Name: OH009
+#   First_Year: 1875
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DAT01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DAT05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DAT06A_raw	total r

@@ -1,0 +1,113 @@
+# Pearl - Bellvale Mountain - CHTH - ITRDB NJ010
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/29088
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-29088.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nj010-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nj010-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nj010.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nj010.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-02-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-02-11
+#--------------------
+# Title
+#   Study_Name: Pearl - Bellvale Mountain - CHTH - ITRDB NJ010
+#--------------------
+# Investigators
+#   Investigators: Pearl, J.K.; Anchukaitis, K.J.(https://orcid.org/0000-0002-8509-8080); Pederson, N.(https://orcid.org/0000-0003-3830-263X); Donnelly, J.P.(https://orcid.org/0000-0002-3497-5944)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: These data were collected as part of northeastern United States network of Atlantic white cedar. They were used to generate a gridded temperature reconstruction for the region. Two or three cores per tree were extracted from each tree and labelled as "A", "B" or "C" NOAA Template Raw Measurements file added 2020-05-11.
+#--------------------
+# Publication
+#   Authors: Jessie K. Pearl, Kevin J. Anchukaitis, Neil Pederson, Jeffrey P. Donnelly
+#   Journal_Name: Journal of Geophysical Research: Atmospheres
+#   Published_Title: Multivariate Climate Field Reconstructions Using Tree Rings for the Northeastern United States
+#   Published_Date_or_Year: 2020
+#   Volume: 125
+#   Pages: 
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1029/2019JD031619
+#   Full_Citation: None
+#   Abstract: High-resolution paleoclimate records are essential for improving our understanding of internal variability and the detection and attribution of forced climate system responses. The densely populated northeastern United States is at risk from increasing temperatures, severe droughts, and extreme precipitation, but the region has limited annual and seasonal-resolution paleoclimate records beyond the instrumental record. Chamaecyparis thyoides, L. (B.S.P.), Atlantic white cedar, a wetland conifer found within 200 km of the Atlantic coastline of the United States, is a promising tree-ring proxy that can fill in these data gaps. Here, we develop and analyze a new network of Atlantic white cedar tree-ring chronologies across the northeastern United States and demonstrate that site selection is important for regional paleoclimate reconstructions. Ring width variability reflects winter through summer temperatures at inland and hydrologically stable sites in the northernmost section of the species' range. Ombrotrophic sites along the coast record hydrological signals and correlate with growing season precipitation. We demonstrate skillful regional climate field reconstructions for the last several centuries and show the increased skill from incorporating our moisture sensitive sites into broad-scale products like the North American Drought Atlas. This comprehensive understanding of the species' climate responses leads to a tree-ring network that provides the long-term multivariate climate context at multidecadal and centennial time scales for the large-scale ocean-atmospheric processes that influence the climate of the region. We use this network to examine the covariance of temperature and drought across the New England area over the past two centuries.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: AGS-1304262, AGS-1501856
+#--------------------
+# Site_Information
+#   Site_Name: Bellvale Mountain
+#   Location: New Jersey
+#   Northernmost_Latitude: 41.206
+#   Southernmost_Latitude: 41.206
+#   Easternmost_Longitude: -74.326
+#   Westernmost_Longitude: -74.326
+#   Elevation_m: 358
+#--------------------
+# Data_Collection
+#   Collection_Name: NJ010
+#   First_Year: 1845
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Chamaecyparis thyoides (L.) B.S.P.
+#   Common_Name: Atlantic white-cedar
+#   Tree_Species_Code: CHTH
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BWC01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC07c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BWC07c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BWC09a_raw	total ring width,,,millimeter,,tree ring,,,N

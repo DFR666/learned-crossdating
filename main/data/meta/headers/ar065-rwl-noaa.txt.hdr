@@ -1,0 +1,141 @@
+# Imrie - Dragover Takeout - JUVI - ITRDB AR065
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3581
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3581.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar065-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar065-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar065.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar065.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Imrie - Dragover Takeout - JUVI - ITRDB AR065
+#--------------------
+# Investigators
+#   Investigators: Imrie, G.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Dragover Takeout
+#   Location: Arkansas
+#   Northernmost_Latitude: 34.63
+#   Southernmost_Latitude: 34.63
+#   Easternmost_Longitude: -93.63
+#   Westernmost_Longitude: -93.63
+#   Elevation_m: 201
+#--------------------
+# Data_Collection
+#   Collection_Name: AR065
+#   First_Year: 1762
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juniperus virginiana L.
+#   Common_Name: eastern red-cedar
+#   Tree_Species_Code: JUVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ODO01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO34A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO34A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO35A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO35A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO36A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO36A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ODO37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ODO37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ODO01A_raw	ODO04B_raw	ODO05A_raw	ODO06A_raw	ODO07A_raw	ODO08A_raw	ODO13A_raw	ODO13B_raw	ODO14A_raw	ODO21A_raw	ODO21B_raw	ODO22A_raw	ODO22B_raw	ODO34A_raw	ODO35A_raw	ODO36A_raw	ODO37A_raw
+1762	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.37	NA	NA	NA	NA	NA	NA
+1763	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.34	NA	NA	NA	NA	NA	NA
+1764	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.61	NA	NA	NA	NA	NA	NA
+1765	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.34	NA	NA	NA	NA	NA	NA
+1766	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.5	NA	NA	NA	NA	NA	NA
+1767	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.49	NA	NA	NA	NA	NA	NA
+1768	NA	NA	NA	NA	NA	NA	0.5	0.48	NA	NA	0.42	NA	NA	NA	NA	NA	NA
+1769	NA	NA	NA	NA	NA	NA	0.55	0.48	NA	NA	0.43	NA	NA	NA	NA	NA	NA
+1770	NA	NA	NA	NA	NA	NA	0.79	0.68	NA	NA	0.52	NA	NA	NA	NA	NA	NA
+1771	NA	NA	NA	NA	NA	NA	1.1	0.95	NA	NA	0.47	NA	NA	NA	NA	NA	NA
+1772	NA	NA	NA	NA	NA	NA	0.57	0.47	NA	NA	0.53	NA	NA	NA	NA	NA	NA
+1773	NA	NA	NA	NA	NA	NA	0.57	0.33	NA	NA	0.48	NA	NA	NA	NA	NA	NA
+1774	NA	NA	NA	NA	NA	NA	0.77	0.34	NA	NA	0.37	NA	NA	NA	NA	NA	NA
+1775	NA	NA	NA	NA	NA	NA	0.62	0.46	NA	NA	0.45	NA	NA	NA	NA	NA	NA
+1776	NA	NA	NA	NA	NA	NA	0.76	0.46	NA	NA	0.62	NA	NA	NA	NA	NA	NA
+1777	NA	NA	NA	NA	NA	NA	0.67	0.34	NA	NA	0.48	NA	NA	NA	NA	NA	NA
+1778	NA	NA	NA	NA	NA	NA	0.53	0.28	NA	NA	0.52	NA	NA	NA	NA	NA	NA
+1779	NA	NA	NA	NA	NA	NA	0.64	0.52	NA	NA	0.44	NA

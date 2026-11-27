@@ -1,0 +1,199 @@
+# Larson - Mineral Point Brewery - QUSP - ITRDB WI043
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33944
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33944.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi043-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi043-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi043.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi043.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-03
+#--------------------
+# Title
+#   Study_Name: Larson - Mineral Point Brewery - QUSP - ITRDB WI043
+#--------------------
+# Investigators
+#   Investigators: Larson, E.R.(https://orcid.org/0000-0001-6628-1659); Allen, S.A.; Underwood, C.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Oak ring width data from the Driftless Area of southwest Wisconsin and northeast Iowa, USA, sampled from living oak trees, remnants, and archeological beams. NOAA Template Raw Measurements file added 2021-10-19.
+#--------------------
+# Publication
+#   Authors: Larson, Evan R., Sara A. Allen, Chris A. Underwood
+#   Journal_Name: Progress in Physical Geography
+#   Published_Title: The Driftless Oaks: A new network of tree-ring chronologies to improve regional perspectives of drought in the Upper Midwest, USA
+#   Published_Date_or_Year: 2021
+#   Volume: 45
+#   Pages: 375-406
+#   Issue: 3
+#   Report_Number: 
+#   DOI: 10.1177/0309133320960670
+#   Full_Citation: None
+#   Abstract: New and updated multi-century tree-ring chronologies from living oak trees, remnants, and archeological beams from across the Driftless Area of southwest Wisconsin and northeast Iowa, USA, were developed to fill a spatial gap in the network of available tree-ring chronologies. We produced a robust 303-year summer drought reconstruction (June-August Palmer's Modified Drought Index (PMDI): r2 = 0.45) that identified clusters of extreme droughts and pluvials (PMDI <= -4.0 or >= 4.0) in the early 1700s and more even distributions of drought conditions, with the exception of the post 1930s period when drought became relatively infrequent. Compared to the Living Blended Drought Atlas (LBDA) and the North American Drought Atlas (NADA), our reconstruction more accurately represented moderate moisture conditions across the Driftless Area, the NADA and LBDA more closely represented extreme pluvials, and our reconstruction and the LBDA better represented extreme drought years. The three reconstructions largely captured the same high-frequency variability in drought conditions and differed most at low frequencies. Significant correlations were identified between our reconstruction and corn (r = 0.30, n = 91, p = 0.002) and soybean (r = 0.25, n  = 81, p = 0.012) yields, with the strength of the correlations increasing over recent decades suggesting a tighter coupling of interannual climate variability and crop productivity in the region. Superposed epoch analyses indicated significantly wetter conditions in the Driftless Area two years after major volcanic eruptions. In the context of long-term climatic variability, the Driftless Oaks drought reconstruction demonstrated that drought and pluvial conditions more extreme than those experienced during the instrumental record have occurred in the past.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mineral Point Brewery
+#   Location: Wisconsin
+#   Northernmost_Latitude: 42.858
+#   Southernmost_Latitude: 42.858
+#   Easternmost_Longitude: -90.177
+#   Westernmost_Longitude: -90.177
+#   Elevation_m: 292
+#--------------------
+# Data_Collection
+#   Collection_Name: WI043
+#   First_Year: 1677
+#   Last_Year: 1852
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MPB001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPB001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MPBOO1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MPBOO1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	MPB001A_raw	MPBOO1B_raw
+1677	NA	3.153
+1678	NA	1.929
+1679	NA	2.489
+1680	NA	1.437
+1681	NA	1.084
+1682	NA	0.396
+1683	NA	0.335
+1684	NA	0.57
+1685	NA	0.359
+1686	NA	0.422
+1687	0.682	0.466
+1688	1.709	0.335
+1689	0.976	0.392
+1690	2.101	0.884
+1691	2.052	0.955
+1692	1.556	0.742
+1693	1.448	0.597
+1694	1.2	0.849
+1695	1.892	2.186
+1696	1.227	1.226
+1697	1.233	1.21
+1698	1.159	1.205
+1699	1.526	1.774
+1700	0.993	1.093
+1701	0.61	1.082
+1702	0.923	1.232
+1703	0.744	1.004
+1704	0.977	1.021
+1705	1.054	0.875
+1706	0.636	0.638
+1707	0.771	0.94
+1708	0.81	1.067
+1709	0.729	1.397
+1710	0.708	1.416
+1711	0.663	0.941
+1712	0.854	0.773
+1713	0.705	0.746
+1714	0.811	0.671
+1715	0.988	0.671
+1716	0.698	0.725
+1717	0.624	0.527
+1718	0.492	0.433
+1719	0.939	0.397
+1720	0.864	0.628
+1721	0.631	0.666
+1722	0.71	0.561
+1723	0.77	0.783
+1724	0.877	0.832
+1725	1.418	0.737
+1726	1.226	1.139
+1727	1.407	1.836
+1728	1.22	1.139
+1729	1.111	0.992
+1730	1.109	0.804
+1731	1.478	1.099
+1732	1.974	1.31
+1733	1.283	1.164
+1734	1.131	1.057
+1735	1.218	0.929
+1736	1.169	0.95
+1737	1.748	1.301
+1738	1.908	1.189
+1739	1.588	1.238
+1740	1.449	1.219
+1741	1.062	1.327
+1742	0.962	0.844
+1743	1.732	1.079
+1744	1.521	1.058
+1745	1.588	1.185
+1746	1.248	1.01
+1747	1.82	1.142
+1748	1.683	1.226
+1749	0.924	1.015
+1750	1.021	1.32
+1751	1.274	1.463
+1752	1.111	1.289
+1753	1.205	1.311
+1754	1.435	1.721
+1755	0.972	1.046
+1756	0.947	1.123
+1757	0.781	1.147
+1758	0.906	0.998
+1759	1.224	1.145
+1760	0.995	1.006
+1761	1.225	1.117
+1762	0.843	0.81
+1763	0.967	0.764
+1764	0.974	0.877
+1765	0.95	0.869
+1766	0.91	0.84
+1767	1.0

@@ -1,0 +1,147 @@
+# Stambaugh - Tallgrass Prairie Preserve - QUMA - ITRDB KS012
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5507
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5507.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ks012-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ks012-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ks012.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ks012.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-05-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-05-30
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Tallgrass Prairie Preserve - QUMA - ITRDB KS012
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Guyette, R.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tallgrass Prairie Preserve
+#   Location: Kansas
+#   Northernmost_Latitude: 38.48
+#   Southernmost_Latitude: 38.48
+#   Easternmost_Longitude: -96.58
+#   Westernmost_Longitude: -96.58
+#   Elevation_m: 408
+#--------------------
+# Data_Collection
+#   Collection_Name: KS012
+#   First_Year: 1600
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TGPC4B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC4B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC8B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC6B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC6B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGPC09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGPC09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TGP22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TGP22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	TGPC4B_raw	TGPC8B_raw	TGPC6B_raw	TGPC05_raw	TGPC01_raw	TGPC07_raw	TGPC09_raw	TGP02B_raw	TGP26A_raw	TGP21A_raw	TGP25A_raw	TGP23A_raw	TGP24A_raw	TGP20A_raw	TGP22A_raw
+1820	NA	NA	0.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1821	NA	NA	0.85	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1822	NA	NA	0.88	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1823	NA	NA	0.77	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1824	NA	NA	1.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1825	NA	NA	0.87	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1826	NA	NA	1.31	NA	NA	NA	NA	0.96	NA	NA	NA	NA	NA	NA	NA
+1827	NA	NA	0.82	NA	NA	NA	NA	1.04	NA	NA	NA	NA	NA	NA	NA
+1828	NA	NA	1.39	NA	NA	NA	NA	1.45	NA	NA	NA	NA	NA	1.8	NA
+1829	NA	NA	1.12	NA	NA	NA	NA	0.67	NA	NA	NA	NA	NA	1.22	NA
+1830	NA	NA	1.35	NA	NA	NA	NA	1.14	NA	NA	NA	NA	NA	1.09	NA
+1831	NA	NA	2.32	NA	NA	NA	NA	1.46	NA	NA	NA	NA	NA	1.62	NA
+1832	NA	NA	2.49	NA	NA	NA	NA	1.3	NA	1.73	NA	NA	NA	1.62	NA
+1833	NA	NA	1.62	NA	NA	NA	NA	1.49	NA	1.73	NA	NA	NA	1.79	NA
+1834	NA	NA	1.53	NA	NA	NA	NA	1.07	NA	1.47	NA	NA	NA	1.17	NA
+1835	NA	NA	1.59	NA	NA	NA	NA	1.06	NA	1.13	NA	NA	NA	1.46	NA
+1836	NA	NA	1.56	NA	NA	NA	NA	1.08	2.49	0.91	NA	NA	NA	1.37	NA
+1837	NA	NA	1.03	NA	NA	NA	NA	1.09	1.62	0.94	NA	NA	NA	1	NA
+1838	NA	NA	1.08	NA	NA	NA	NA	0.92	0.4	1.01	NA	NA	NA	0.8	NA
+1839	NA	NA	1.32	NA	NA	NA	NA	0.53	0.83	1.3	NA	NA	NA	0.84	NA
+1840	NA	NA	0.66	NA	NA	NA	NA	0.68	1.37	1.05	NA	NA	NA	0.74	NA
+1841	NA	NA	0.68	NA	NA	NA	NA	0.73	1.67	1.04	3.75	NA	NA	0.87	NA
+1842	NA	NA	0.72	NA	NA	NA	NA	0.56	2.17	1.2	4.28	NA	NA	0.78	NA
+1843	NA	NA	1.13	NA	NA	NA	NA	0.83	1.95	1.3	4.54	NA	NA	0.98	NA
+1844	NA	NA	1.27	NA	NA	NA	NA	0.81	2.95	1.09	4.6	NA	NA	0.91	NA
+1845	NA	NA	1.43	

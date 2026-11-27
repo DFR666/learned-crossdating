@@ -1,0 +1,130 @@
+# Cook - Sag Pond - THOC - ITRDB ME022
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3024
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3024.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me022-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; me022-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me022.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/me022.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Cook - Sag Pond - THOC - ITRDB ME022
+#--------------------
+# Investigators
+#   Investigators: Cook, E.R.(https://orcid.org/0000-0001-7478-4176)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Sag Pond
+#   Location: Maine
+#   Northernmost_Latitude: 46.77
+#   Southernmost_Latitude: 46.77
+#   Easternmost_Longitude: -69.17
+#   Westernmost_Longitude: -69.17
+#   Elevation_m: 500
+#--------------------
+# Data_Collection
+#   Collection_Name: ME022
+#   First_Year: 1674
+#   Last_Year: 1986
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Thuja occidentalis L.
+#   Common_Name: northern white-cedar
+#   Tree_Species_Code: THOC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SPTEST_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPTEST; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP01S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP01S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP01SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP01SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP06N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP06N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP07E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP07E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP10W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP10W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP10S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP10S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP12NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP12NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP12NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP12NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP13NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP13NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP13SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP13SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP13NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP13NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP14S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP14S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP15S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP15S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SP18E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SP18E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPW1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPW1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPW2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPW2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPW3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPW3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPW4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPW4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SPW5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SPW5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	SPTEST_raw	SP01S_raw	SP01SW_raw	SP01E_raw	SP04_raw	SP06N_raw	SP06W_raw	SP07E_raw	SP10W_raw	SP10S_raw	SP12NE_raw	SP12NW_raw	SP13NW_raw	SP13SE_raw	SP13NE_raw	SP14S_raw	SP15S_raw	SP18E_raw	SPW1_raw	SPW2_raw	SPW3_raw	SPW4_raw	SPW5_raw
+1674	0.91	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	

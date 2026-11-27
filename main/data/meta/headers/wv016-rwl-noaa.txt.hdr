@@ -1,0 +1,148 @@
+# de Graauw - The Barracks Addition - QUAL - ITRDB WV016
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28232
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28232.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv016-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv016-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv016.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv016.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - The Barracks Addition - QUAL - ITRDB WV016
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (The Barracks Addition; BAR2). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: The Barracks Addition
+#   Location: West Virginia
+#   Northernmost_Latitude: 37.8
+#   Southernmost_Latitude: 37.8
+#   Easternmost_Longitude: -80.44
+#   Westernmost_Longitude: -80.44
+#   Elevation_m: 628
+#--------------------
+# Data_Collection
+#   Collection_Name: WV016
+#   First_Year: 1698
+#   Last_Year: 1877
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BAR202A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR202A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAE101A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAE101A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAE102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAE102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAE104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAE104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAE106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAE106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR105B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR105B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR107A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR107A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAE107A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAE107A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BAR206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BAR206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BAR202A_raw	BAE101A_raw	BAE102A_raw	BAE104A_raw	BAE106A_raw	BAR105B_raw	BAR103A_raw	BAR204A_raw	BAR205A_raw	BAR107A_raw	BAR106A_raw	BAE107A_raw	BAR206A_raw
+1698	NA	NA	NA	NA	1.374	NA	NA	NA	NA	NA	NA	NA	NA
+1699	NA	NA	NA	NA	1.634	NA	NA	NA	NA	NA	NA	NA	NA
+1700	NA	NA	NA	NA	1.316	NA	NA	NA	NA	NA	NA	NA	NA
+1701	NA	NA	NA	NA	0.883	NA	NA	NA	NA	NA	NA	NA	NA
+1702	NA	NA	NA	NA	1.093	NA	NA	NA	NA	NA	NA	NA	NA
+1703	NA	NA	NA	NA	0.779	NA	NA	NA	NA	NA	NA	NA	NA
+1704	NA	NA	NA	NA	1.259	NA	NA	NA	NA	NA	NA	NA	NA
+1705	NA	NA	NA	NA	1.327	NA	NA	NA	NA	NA	NA	NA	NA
+1706	NA	NA	NA	NA	1.103	NA	NA	NA	NA	NA	NA	NA	NA
+1707	NA	NA	NA	NA	0.978	NA	NA	NA	NA	NA	NA	1.09	NA
+1708	NA	NA	NA	NA	0.749	1.124	NA	NA	NA	NA	NA	0.602	NA
+1709	NA	NA	NA	NA	1.001	1.582	NA	NA	NA	NA	NA	0.651	NA
+1710	NA	NA	NA	NA	1.13	1.847	NA	NA	NA	NA	NA	1.816	NA
+1711	NA	NA	NA	NA	0.977	1.384	NA	NA	NA	NA	NA	1.322	NA
+1712	NA	NA	NA	NA	1.034	1.712	NA	NA	NA	NA	NA	0.902	NA
+1713	NA	NA	NA	NA	0.795	1.372	NA	NA	0.941	NA	NA	0.661	NA
+1714	NA	NA	NA	NA	0.717	0.921	NA	NA	1.041	NA	NA	0.668	NA
+1715	NA	NA	NA	NA	0.71	0.969	NA	NA	0.904	NA	NA	0.54	NA
+1716	NA	NA	NA	NA	0.962	1.233	NA	NA	1.146	NA	NA	0.966	NA
+1717	NA	NA	NA	NA	1.097	1.036	NA	NA	1.114	NA	NA	0.843	NA
+1718	NA	NA	NA	NA	0.553	0.845	NA	NA	1.091	NA	NA	0.62	NA
+1719	NA	NA	NA	NA	0.607	1.132	NA	NA	0.781	NA	NA	0.658	NA
+1720	NA	NA	NA	NA	0.77	0.863	NA	NA	1.052	NA	NA	0.682	NA
+1721	NA	NA	NA	NA	0.855	0.746	NA	NA	0.809	NA	NA	1.204	NA
+1722	NA	NA	NA	NA	0.785	1.019	NA	NA	0.781	NA	NA	1.017	NA
+1723	NA	NA	NA	NA	0.634	1.305	NA	NA	0.851	NA	NA	0.856	NA
+1724	NA	NA	NA	NA	0.614	0.781	NA	NA	0.706	NA	NA	0.878	NA
+1725	NA	NA	NA	NA	0.925	1.396	NA	NA	0.795	NA	NA	1.236	NA
+17

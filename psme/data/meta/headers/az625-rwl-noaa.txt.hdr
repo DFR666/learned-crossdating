@@ -1,0 +1,126 @@
+# Schmied - Coulter Park - QUGA - ITRDB AZ625
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/40420
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-40420.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az625-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az625.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az625.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-01-06
+#--------------------
+# Title
+#   Study_Name: Schmied - Coulter Park - QUGA - ITRDB AZ625
+#--------------------
+# Investigators
+#   Investigators: Schmied, Gerhard; Kappen, Jonas
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: Eva Mayr-Stihl Foundation
+#   Grant: #200102
+#--------------------
+# Site_Information
+#   Site_Name: Coulter Park
+#   Location: Arizona
+#   Northernmost_Latitude: 35.054572
+#   Southernmost_Latitude: 35.054572
+#   Easternmost_Longitude: -111.604947
+#   Westernmost_Longitude: -111.604947
+#   Elevation_m: 2190
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ625
+#   First_Year: 1764
+#   Last_Year: 2022
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus gambelii Nutt.
+#   Common_Name: Gambel oak
+#   Tree_Species_Code: QUGA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## qgcp01e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp01e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp01n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp01n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp02e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp02e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp02n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp02n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp03e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp03e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp03n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp03n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp04e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp04e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp04n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp04n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp05e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp05e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp05n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp05n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp06e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp06e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp06n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp06n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp07e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp07e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp07n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp07n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp08e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp08e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp08n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp08n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp09e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp09e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp09n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp09n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp10e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp10e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp10n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp10n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp11e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp11e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp11n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp11n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp12e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp12e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp12n_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp12n; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## qgcp13e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: qgcp13e; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -999

@@ -1,0 +1,127 @@
+# Stahle - Live Oak - QUST - ITRDB FL002
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4887
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4887.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl002-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; fl002-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl002.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/fl002.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Live Oak - QUST - ITRDB FL002
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Sierzchula, S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-12. NOAA Template Raw Measurements file added 2019-01-23.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Live Oak
+#   Location: Florida
+#   Northernmost_Latitude: 30.33
+#   Southernmost_Latitude: 30.33
+#   Easternmost_Longitude: -82.93
+#   Westernmost_Longitude: -82.93
+#   Elevation_m: 38
+#--------------------
+# Data_Collection
+#   Collection_Name: FL002
+#   First_Year: 1813
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LIV01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV01C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV01C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LIV21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LIV21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-

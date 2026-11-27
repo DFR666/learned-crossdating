@@ -1,0 +1,143 @@
+# Stahle - Joyce Kilmer Memorial Forest - LITU - ITRDB NC012
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4871
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4871.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc012-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nc012-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc012.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nc012.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Joyce Kilmer Memorial Forest - LITU - ITRDB NC012
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Sierzchula, S.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Joyce Kilmer Memorial Forest
+#   Location: North Carolina
+#   Northernmost_Latitude: 35.35
+#   Southernmost_Latitude: 35.35
+#   Easternmost_Longitude: -83.92
+#   Westernmost_Longitude: -83.92
+#   Elevation_m: 250
+#--------------------
+# Data_Collection
+#   Collection_Name: NC012
+#   First_Year: 1672
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## JOY23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY25C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY25C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY28B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY28B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY29A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY29A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY30B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY30B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY30C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY30C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY41A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY41A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY41B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY41B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## JOY42A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: JOY42A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	JOY23A_raw	JOY24A_raw	JOY25A_raw	JOY25B_raw	JOY25C_raw	JOY27A_raw	JOY27B_raw	JOY28A_raw	JOY28B_raw	JOY29A_raw	JOY30A_raw	JOY30B_raw	JOY30C_raw	JOY41A_raw	JOY41B_raw	JOY42A_raw
+1672	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.394	NA	NA	NA
+1673	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.514	NA	1.361	NA	NA	NA
+1674	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.8	NA	1.669	NA	NA	NA
+1675	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.617	NA	0.903	NA	NA	NA
+1676	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.365	NA	1.453	NA	NA	NA
+1677	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.407	NA	1.745	NA	NA	NA
+1678	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.005	NA	0.918	NA	NA	NA
+1679	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.095	NA	1.177	NA	NA	NA
+1680	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.952	NA	1.017	NA	NA	NA
+1681	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.973	NA	0.897	NA	NA	NA
+1682	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.161	NA	1.088	NA	NA	NA
+1683	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.925	NA	0.888	NA	NA	NA
+1684	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.973	NA	1.406	NA	NA	NA
+1685	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.082	NA	0.853	NA	NA	NA
+1686	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.972	NA	0.813	NA	NA	NA
+1687	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.212	NA	0.885	NA	NA	NA
+1688	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.475	NA	1.126	NA	NA	NA
+1689	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1	NA	0.745	NA	NA	NA
+1690	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.201	NA	0.652	NA	NA	NA
+1691	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.838	NA	1.375	NA	NA	NA
+1692	NA	NA	NA	NA	NA	NA	N

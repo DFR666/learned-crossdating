@@ -1,0 +1,126 @@
+# Maxwell - New River Gorge National River - PIVI - ITRDB WV004
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8530
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8530.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv004-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv004-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv004.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv004.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Maxwell - New River Gorge National River - PIVI - ITRDB WV004
+#--------------------
+# Investigators
+#   Investigators: Maxwell, R.S.(https://orcid.org/0000-0002-4811-5929); Hicks Jr., R.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: New River Gorge National River
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.05
+#   Southernmost_Latitude: 38.05
+#   Easternmost_Longitude: -81.05
+#   Westernmost_Longitude: -81.05
+#   Elevation_m: 580
+#--------------------
+# Data_Collection
+#   Collection_Name: WV004
+#   First_Year: 1830
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus virginiana Mill.
+#   Common_Name: Virginia pine
+#   Tree_Species_Code: PIVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NERI001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI001B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI001B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI002B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI002B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI003A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI003A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI003B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI003B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI006A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI006A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI006B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI006B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI007A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI007A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI007B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI007B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI008A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI008A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI008B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI008B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI010B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI010B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI011A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI011A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI011B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI011B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI014A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI014A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NERI014B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NERI014B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series

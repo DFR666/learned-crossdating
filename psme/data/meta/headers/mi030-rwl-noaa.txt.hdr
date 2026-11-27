@@ -1,0 +1,117 @@
+# Larson - Oxbow - QUSP - ITRDB MI030
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33698
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33698.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi030-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi030-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi030.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi030.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-01
+#--------------------
+# Title
+#   Study_Name: Larson - Oxbow - QUSP - ITRDB MI030
+#--------------------
+# Investigators
+#   Investigators: Larson, E.R.(https://orcid.org/0000-0001-6628-1659); Rawling, J.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Evan R. Larson, J. Elmo Rawling III
+#   Journal_Name: Journal of Great Lakes Research
+#   Published_Title: Developing new sources of proxy climate data from historical structures in the Lake Michigan-Huron Basin
+#   Published_Date_or_Year: 2016
+#   Volume: 42
+#   Pages: 328-335
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.1016/j.jglr.2015.12.010
+#   Full_Citation: None
+#   Abstract: The need to understand lake level variability in the Great Lakes is underscored by record low stands in 2012 followed by a quick shift back to the historic averages by 2014 in the Michigan-Huron basins. These rapid changes have important implications for near-shore ecology, sedimentology, water management, tourism, and industrial commerce throughout the Great Lakes region. Attempts to reconstruct climatic controls of lake level variability from tree rings have either been based on spatially and temporally limited tree-ring data sets or tree--ring records from sites in the Pacific Northwest teleconnected to Great Lakes climate. The necessary local tree-ring chronologies to develop more robust reconstructions of climate and its relation to Great Lakes levels simply do not exist. A particularly evident gap in available data exists in Lower Michigan, where logging in the 1800s removed most old growth forests. Here we report the development of three new tree-ring chronologies derived from a pier near the mouth of the Kalamazoo River that was constructed ca. 1871. The new chronologies include multi-century Pinus resinosa (1673-1878), Quercus spp. (1628-1847), and Tsuga canadensis (1643-1864) tree-ring data that exhibit patterns of correlation among reference chronologies of the same species indicative of origins within the Great Lakes Region, and possibly Lower Michigan. Our results illustrate the excellent potential to develop a more complete network of sites with tree-ring data throughout the Michigan-Huron Basin by utilizing wood incorporated into historical structures.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Oxbow
+#   Location: Michigan
+#   Northernmost_Latitude: 42.675565
+#   Southernmost_Latitude: 42.675565
+#   Easternmost_Longitude: -86.211856
+#   Westernmost_Longitude: -86.211856
+#   Elevation_m: 177
+#--------------------
+# Data_Collection
+#   Collection_Name: MI030
+#   First_Year: 1628
+#   Last_Year: 1847
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OXB005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB037_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB037; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB038_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB038; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB039_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB039; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB040_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB040; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB043_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB043; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB044_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB044; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OXB045_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OXB045;

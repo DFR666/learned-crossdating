@@ -1,0 +1,127 @@
+# Bunn - Mount Pilchuck - CANO - ITRDB WA151
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36214
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36214.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa151-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa151-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa151.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa151.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-03-18
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-03-18
+#--------------------
+# Title
+#   Study_Name: Bunn - Mount Pilchuck - CANO - ITRDB WA151
+#--------------------
+# Investigators
+#   Investigators: Bunn, A.G.(https://orcid.org/0000-0001-9027-2162); Trinies, C.R.T.; Robertson, C.S.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-04-04.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Pilchuck - WA151
+#   Location: Washington
+#   Northernmost_Latitude: 48.0708
+#   Southernmost_Latitude: 48.0708
+#   Easternmost_Longitude: -121.8103
+#   Westernmost_Longitude: -121.8103
+#   Elevation_m: 975
+#--------------------
+# Data_Collection
+#   Collection_Name: WA151
+#   First_Year: 1075
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  tree-ring
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Callitropsis nootkatensis
+#   Common_Name: Yellow-Cedar
+#   Tree_Species_Code: CANO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## pil019a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil019a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil019b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil019b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil018a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil018a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil018b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil018b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil017b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil017b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil017a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil017a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil016a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil016a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil016b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil016b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil015a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil015a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil015b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil015b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil014b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil014b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil014a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil014a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil013a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil013a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil013b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil013b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil012a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil012a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil012b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil012b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil011b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil011b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil009b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil009b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil009a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil009a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil008b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil008b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil008a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil008a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil007b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil007b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil007a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil007a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil006b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: pil006b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## pil006a_raw	total ring width,,,millimeter,,tree

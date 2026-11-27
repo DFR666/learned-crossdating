@@ -1,0 +1,127 @@
+# D'Arrigo - Hey Bear - PCGL - ITRDB AK066
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3053
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3053.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak066-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak066-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak066.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak066.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-01-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-01-17
+#--------------------
+# Title
+#   Study_Name: D'Arrigo - Hey Bear - PCGL - ITRDB AK066
+#--------------------
+# Investigators
+#   Investigators: D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Mashig, E.; Frank, D.C.(https://orcid.org/0000-0001-5463-5640); Wilson, R.J.S.(https://orcid.org/0000-0003-4486-8904); Jacoby, G.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Hey Bear
+#   Location: Alaska
+#   Northernmost_Latitude: 65.22
+#   Southernmost_Latitude: 65.22
+#   Easternmost_Longitude: -162.22
+#   Westernmost_Longitude: -162.22
+#   Elevation_m: 213
+#--------------------
+# Data_Collection
+#   Collection_Name: AK066
+#   First_Year: 1533
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HB08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB13b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB13b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB13c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB13c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB14b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB14b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB16a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB16a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB16b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB16b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB17a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB17a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB17b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB17b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HB18b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HB18b; units are 0.0

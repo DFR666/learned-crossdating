@@ -1,0 +1,118 @@
+# Marcinkowski - Thornton Lakes - TSME - ITRDB WA148
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/24475
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-24475.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa148-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa148-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa148.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa148.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2018-06-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2018-06-22
+#--------------------
+# Title
+#   Study_Name: Marcinkowski - Thornton Lakes - TSME - ITRDB WA148
+#--------------------
+# Investigators
+#   Investigators: Marcinkowski, K.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Kailey Marcinkowski, David L. Peterson, Gregory J. Ettl
+#   Journal_Name: Canadian Journal of Forest Research
+#   Published_Title: Nonstationary temporal response of mountain hemlock growth to climatic variability in the North Cascade Range, Washington, USA
+#   Published_Date_or_Year: 2015
+#   Volume: 45
+#   Pages: 676-688
+#   Issue: 6
+#   Report_Number: 
+#   DOI: 10.1139/cjfr-2014-0231
+#   Full_Citation: None
+#   Abstract: A stationary response of tree radial growth to climatic variables is assumed as a basis for climatic reconstructions and future growth projections in response to climate change. Mountain hemlock (Tsuga mertensiana (Bong.) Carriere) trees on the western slopes of the North Cascade Range (Washington, USA) were examined for stability in growth response to climatic influences at a small spatial scale. Moving correlation functions demonstrate that climate-growth interactions are nonstationary over time, alternating between periods of significant and nonsignificant responses. Correlations between growth and winter precipitation have weakened, becoming statistically insignificant in the last decade, but correlations with spring temperature and previous-year summer temperature have strengthened, becoming statistically significant. The Pacific Decadal Oscillation influences patterns in climate-growth correlations but does not seem to account for the most recent changes in correlation strength. At an interannual scale, growth differs between El Nino Southern Oscillation phases, specifically between El Nino and La Nina years and between La Nina and neutral phase years. The variability in growth response to climate at interannual and interdecadal time frames, especially with the climate changes emerging in recent decades, will challenge the reliability and accuracy of reconstruction and predictive models.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Geological Survey
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Thornton Lakes
+#   Location: Washington
+#   Northernmost_Latitude: 48.679772
+#   Southernmost_Latitude: 48.679772
+#   Easternmost_Longitude: -121.322671
+#   Westernmost_Longitude: -121.322671
+#   Elevation_m: 1473
+#--------------------
+# Data_Collection
+#   Collection_Name: WA148
+#   First_Year: 1746
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TL03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL20a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL20a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL19a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL19a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL17b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL17b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL15a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL15a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL09b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL09b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TL11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TL11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## T

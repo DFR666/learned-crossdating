@@ -1,0 +1,117 @@
+# Wiles - Pleasant Island - CHNO - ITRDB AK119
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13712
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13712.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak119-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak119-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak119.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak119.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-07-16
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-07-16
+#--------------------
+# Title
+#   Study_Name: Wiles - Pleasant Island - CHNO - ITRDB AK119
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Mennett, C.R.; Jarvis, S.K.; D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Wiesenberg, N.; Lawson, D.E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Wiles, G.C., Mennett, C., Jarvis, S.K., Lawson, D. and D'Arrigo, R.
+#   Journal_Name: Canadian Journal of Forest Research
+#   Published_Title: Tree-ring investigations into changing climatic responses of yellow-cedar, Glacier Bay, Alaska
+#   Published_Date_or_Year: 2012
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1139/X2012-028
+#   Full_Citation: 
+#   Abstract: Yellow-cedar (Callitropsis nootkatensis (D. Don) Orsted ex D.P. Little) is in a century-long decline coinciding with the end of the Little Ice Age (LIA). The leading hypothesis explaining this decline is a decrease in insulating snowpack due to warming and increased susceptibility to damaging frosts in the root zone. A ring-width series from yellow-cedar on Excursion Ridge (260 m a.s.l.) in Glacier Bay National Park and Preserve, Alaska, and another from trees on Pleasant Island (150 m a.s.l.) in the Tongass National Forest in Icy Strait were compared with regional monthly temperature and precipitation data from Sitka, Alaska, to investigate the changing growth response to temperature at these sites. Comparisons with monthly temperatures from 1832 to 1876 during the end of the Little Ice Age show that the high-elevation Excursion Ridge and the low-elevation Pleasant Island sites strongly favored warmer January through July temperatures. Both tree populations have markedly changed their response from a positive to a strong negative correlation with January through July temperatures since 1950. This strong negative response to warming by the yellow-cedar together with a positive relationship with total March and April precipitation suggests that these yellow-cedar sites may be susceptible to decline. Furthermore, these analyses are consistent with the hypothesis that the yellow-cedar decline is linked to decreased snowpack.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pleasant Island
+#   Location: Alaska
+#   Northernmost_Latitude: 58.343
+#   Southernmost_Latitude: 58.343
+#   Easternmost_Longitude: -135.571
+#   Westernmost_Longitude: -135.571
+#   Elevation_m: 150
+#--------------------
+# Data_Collection
+#   Collection_Name: AK119
+#   First_Year: 1324
+#   Last_Year: 2009
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Chamaecyparis nootkatensis (D. Don) Spach
+#   Common_Name: Alaska yellow-cedar
+#   Tree_Species_Code: CHNO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PI01SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI01SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI02NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI02NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI02NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI02NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI02SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI02SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI05NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI05NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI05SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI05SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI06W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI06W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI07NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI07NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI07SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI07SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI07SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI07SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI08NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI08NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI09SWa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI09SWa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI11NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PI11NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PI11SE_raw	total ring

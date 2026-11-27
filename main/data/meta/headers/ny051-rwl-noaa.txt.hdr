@@ -1,0 +1,114 @@
+# Rao - Terminal Warehouse Building - PIPA - ITRDB NY051
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33532
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33532.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny051-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ny051-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny051.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ny051.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-30
+#--------------------
+# Title
+#   Study_Name: Rao - Terminal Warehouse Building - PIPA - ITRDB NY051
+#--------------------
+# Investigators
+#   Investigators: Rao, M.P.(https://orcid.org/0000-0003-3398-2453); Leland, C.(https://orcid.org/0000-0002-5571-2975); Cook, E.R.(https://orcid.org/0000-0001-7478-4176); Cook, B.I.(https://orcid.org/0000-0002-4501-9229); Lapidus, B.M.; Staniforth, A.B.; Solomon, A.; Holloway, M.Y.; Rodriguez-Catón, M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Dendroproveance of the 1891 Terminal Warehouse, New York City, reveals that its longleaf pine (Pinus palustris Mill.) construction timbers were likely sourced from Western and Central Georgia and Eastern Alabama in the Southeastern USA. (32.0-34.15N; 82.0-86.0W). Sampled in 2019. NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Caroline Leland, Mukund Palat Rao, Edward R. Cook, Benjamin I. Cook, Bryan M. Lapidus, Andrew B. Staniforth, Alan Solomon, Marguerite Y. Holloway, Milagros Rodriguez-Caton
+#   Journal_Name: Journal of Archaeological Science: Reports
+#   Published_Title: Dendroarchaeological analysis of the Terminal Warehouse in New York City reveals a history of long-distance timber transport during the Gilded Age
+#   Published_Date_or_Year: 2021
+#   Volume: 39
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.jasrep.2021.103114
+#   Full_Citation: None
+#   Abstract: The Gilded Age of the late 19th century marked a period of rapid development and urbanization in New York City, U.S. To accommodate the high demand in wood products during that time, the timbers used for development of the city were increasingly sourced from locations distant from the northeastern United States. The Terminal Warehouse in the Chelsea neighborhood of New York City was one of many large buildings erected during this period of city expansion, and is an important symbol of New York City commerce during the late 1800s. To determine the history and provenance of timbers used in the construction of the Terminal Warehouse, we used tree-ring analysis on longleaf pine (Pinus palustris Mill.) joists that were original to the building. The ring-width patterns on the joists crossdated well internally, suggesting a common origin of the sampled lumber. Further, our Terminal Warehouse tree-ring chronology (1512-1891 C.E.) correlated strongly with existing tree-ring chronologies from western/central Georgia and eastern Alabama, indicating that the timbers were extracted from this region of the southeastern United States. The provenancing and dating of the Terminal Warehouse timbers underscores the important role that southern pines played in the expansion and development of New York City during the Gilded Age.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Terminal Warehouse Building
+#   Location: New York
+#   Northernmost_Latitude: 40.751834
+#   Southernmost_Latitude: 40.751834
+#   Easternmost_Longitude: -74.005207
+#   Westernmost_Longitude: -74.005207
+#   Elevation_m: 6
+#--------------------
+# Data_Collection
+#   Collection_Name: NY051
+#   First_Year: 1512
+#   Last_Year: 1891
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TWB01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB09a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB09a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB12a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB12a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TWB14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TWB14a; units are 0.01 mm if 

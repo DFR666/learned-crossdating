@@ -1,0 +1,125 @@
+# Copenheaver - Corporate Research Center Nature Trail Virginia Tech - CYGL - ITRDB VA045
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/34677
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-34677.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va045-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va045-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va045.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va045.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-10-27
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-10-27
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Corporate Research Center Nature Trail Virginia Tech - CYGL - ITRDB VA045
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593); Deane, O.K.; Bristow, C.A.; Donahoe, D.J.; Morrone, S.A.; Ryan, S.M.; Schulte, A.N.; Shively, T.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Samples collected from a mature, closed-canopy forest. NOAA Template Raw Measurements file added 2021-12-29.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: VA-136635
+#--------------------
+# Site_Information
+#   Site_Name: Corporate Research Center Nature Trail Virginia Tech
+#   Location: Virginia
+#   Northernmost_Latitude: 37.2027
+#   Southernmost_Latitude: 37.2027
+#   Easternmost_Longitude: -80.4133
+#   Westernmost_Longitude: -80.4133
+#   Elevation_m: 670
+#--------------------
+# Data_Collection
+#   Collection_Name: VA045
+#   First_Year: 1900
+#   Last_Year: 2021
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Carya glabra (Mill.) Sweet
+#   Common_Name: pignut hickory
+#   Tree_Species_Code: CYGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CRCPH01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPN20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPN20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CRCPH21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CRCPH22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID:

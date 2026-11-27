@@ -1,0 +1,127 @@
+# Clark - Rattlesnake Mountain and Town Pound, Rumney - PIRE - ITRDB NH005
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8503
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8503.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nh005-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nh005-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nh005.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nh005.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Clark - Rattlesnake Mountain and Town Pound, Rumney - PIRE - ITRDB NH005
+#--------------------
+# Investigators
+#   Investigators: Clark, P.; Maxwell, R.S.(https://orcid.org/0000-0002-4811-5929)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rattlesnake Mountain and Town Pound, Rumney
+#   Location: New Hampshire
+#   Northernmost_Latitude: 43.8
+#   Southernmost_Latitude: 43.8
+#   Easternmost_Longitude: -71.83
+#   Westernmost_Longitude: -71.83
+#   Elevation_m: 300
+#--------------------
+# Data_Collection
+#   Collection_Name: NH005
+#   First_Year: 1690
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus resinosa Aiton
+#   Common_Name: red pine
+#   Tree_Species_Code: PIRE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## rum01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum09b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum09b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum12a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum12a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum13b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum13b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum15a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum15a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum18a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum18a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum18b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum18b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum19b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum19b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum21a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum21a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum21b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum21b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum22b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum22b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum24a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum24a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum24b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum24b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum25a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rum25a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rum25b_

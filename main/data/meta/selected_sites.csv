@@ -1,0 +1,710 @@
+﻿file,site,site_name,location,lat,lon,elev_m,first_year,last_year,species_code,species_name,genus,parameter,region
+az026-rwl-noaa.txt,az026,Mayer,Arizona,34.38,-112.35,1951.0,1620.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az029-rwl-noaa.txt,az029,Mount Trumbull,Arizona,36.42,-113.17,1981.0,1620.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az030-rwl-noaa.txt,az030,June Tank,Arizona,36.53,-112.92,1707.0,1700.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az032-rwl-noaa.txt,az032,Mount Trumbull Site A June Tank Tuweep,Arizona,36.0,-113.0,1798.0,1620.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az036-rwl-noaa.txt,az036,Granite Mountain (Northwest of Prescott),Arizona,34.65,-112.53,2134.0,1605.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az041-rwl-noaa.txt,az041,Turkey Creek,Arizona,33.38,-109.78,1859.0,1700.0,1966.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az042-rwl-noaa.txt,az042,Cinega,Arizona,33.3,-109.73,1890.0,1661.0,1966.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az043-rwl-noaa.txt,az043,Rose Peak,Arizona,33.38,-109.37,2316.0,1660.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az044-rwl-noaa.txt,az044,Nutrioso,Arizona,34.03,-109.12,2385.0,1587.0,1965.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az045-rwl-noaa.txt,az045,Defiance East (Fort Defiance),Arizona,35.83,-109.12,2316.0,1554.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az047-rwl-noaa.txt,az047,Red Butte,Arizona,35.75,-112.03,2012.0,1415.0,1966.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az049-rwl-noaa.txt,az049,Walnut Canyon National Monument,Arizona,35.18,-111.52,2073.0,1447.0,1966.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az066-rwl-noaa.txt,az066,Hard Rock,Arizona,36.2,-110.28,1920.0,1380.0,1967.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az069-rwl-noaa.txt,az069,Klagetoh,Arizona,35.0,-109.0,2194.0,1600.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az071-rwl-noaa.txt,az071,Chevelon,Arizona,35.0,-111.0,2012.0,1691.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az072-rwl-noaa.txt,az072,Nazlini Canyon,Arizona,35.0,-109.0,2377.0,1600.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az077-rwl-noaa.txt,az077,Grasshopper,Arizona,34.07,-110.62,1798.0,1642.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az078-rwl-noaa.txt,az078,Oak Creek (Apache Reservior),Arizona,34.05,-110.67,1700.0,1695.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az079-rwl-noaa.txt,az079,Salt River Draw,Arizona,34.05,-110.65,1817.0,1677.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az081-rwl-noaa.txt,az081,Spider Rock,Arizona,36.08,-109.37,2100.0,1601.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az084-rwl-noaa.txt,az084,Dinnebito Wash,Arizona,36.17,-110.5,1920.0,1470.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az086-rwl-noaa.txt,az086,Shonto Plateau,Arizona,36.83,-110.73,2134.0,1365.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az087-rwl-noaa.txt,az087,Robinson Mountain,Arizona,35.38,-111.53,2225.0,1611.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az088-rwl-noaa.txt,az088,Medicine Valley,Arizona,35.4,-111.57,2195.0,1679.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az089-rwl-noaa.txt,az089,Show Low Gravel Pits,Arizona,34.25,-109.82,2073.0,1596.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az090-rwl-noaa.txt,az090,Cross Canyon Arizona,Arizona,35.67,-109.33,2195.0,1611.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az091-rwl-noaa.txt,az091,S P Mountain,Arizona,35.57,-111.65,2134.0,1689.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az098-rwl-noaa.txt,az098,Slate Mountain,Arizona,35.5,-111.83,2194.0,1648.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az099-rwl-noaa.txt,az099,Hay Hollow Valley,Arizona,34.5,-109.95,1780.0,1687.0,1973.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az100-rwl-noaa.txt,az100,White Horse Hills,Arizona,35.43,-111.68,2225.0,1659.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az101-rwl-noaa.txt,az101,Jack's Canyon,Arizona,34.75,-111.1,1951.0,1534.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az102-rwl-noaa.txt,az102,Tsegi Point Road,Arizona,36.68,-110.53,2196.0,1490.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az104-rwl-noaa.txt,az104,Little Wolf Pass,Arizona,36.75,-113.73,1800.0,1594.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az106-rwl-noaa.txt,az106,Red Butte II,Arizona,35.82,-112.07,1940.0,1448.0,1975.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az127-rwl-noaa.txt,az127,Jacob Lake,Arizona,36.73,-112.23,2310.0,1581.0,1976.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az129-rwl-noaa.txt,az129,Kaibab Plateau,Arizona,36.63,-112.1,2100.0,1482.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az135-rwl-noaa.txt,az135,Hualapai Mountains,Arizona,35.08,-113.9,2316.0,1569.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az139-rwl-noaa.txt,az139,Defiance Plateau,Arizona,35.7,-109.37,2134.0,1620.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az143-rwl-noaa.txt,az143,Hualapai Laguna Tank,Arizona,35.95,-113.08,2085.0,1643.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az144-rwl-noaa.txt,az144,Paria Plateau,Arizona,36.83,-112.05,1860.0,1481.0,1975.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az509-rwl-noaa.txt,az509,Beaver Creek Watershed,Arizona,34.88,-111.57,2050.0,1728.0,1985.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az510-rwl-noaa.txt,az510,San Francisco Peaks A,Arizona,35.5,-111.67,3535.0,548.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+az513-rwl-noaa.txt,az513,Beaver Creek,Arizona,33.7,-109.23,2392.0,1570.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az516-rwl-noaa.txt,az516,Devil's Bathtub,Arizona,32.2,-110.55,2286.0,1720.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az517-rwl-noaa.txt,az517,Dry Creek Arizona,Arizona,34.88,-111.82,1377.0,1630.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az518-rwl-noaa.txt,az518,Eagle Creek,Arizona,33.47,-109.48,1694.0,1640.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az520-rwl-noaa.txt,az520,Green Mountain,Arizona,32.38,-110.68,2194.0,1460.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az521-rwl-noaa.txt,az521,Gus Pearson,Arizona,35.27,-111.75,2255.0,1550.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az522-rwl-noaa.txt,az522,Girl's Ranch,Arizona,34.38,-110.42,1969.0,1660.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az523-rwl-noaa.txt,az523,Grasshopper Recollection,Arizona,34.07,-110.62,1798.0,1700.0,1985.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az524-rwl-noaa.txt,az524,Helen's Dome,Arizona,32.22,-110.55,2535.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az525-rwl-noaa.txt,az525,Helen's Dome,Arizona,32.22,-110.55,2535.0,1720.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az526-rwl-noaa.txt,az526,Mount Hopkin's,Arizona,31.7,-110.87,2133.0,1720.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az527-rwl-noaa.txt,az527,Muletank,Arizona,34.32,-110.77,2362.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az528-rwl-noaa.txt,az528,Noon Creek,Arizona,32.65,-109.82,2346.0,1770.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az530-rwl-noaa.txt,az530,North Slope,Arizona,32.22,-110.55,2441.0,1720.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az532-rwl-noaa.txt,az532,North Slope,Arizona,32.22,-110.55,2441.0,1700.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az533-rwl-noaa.txt,az533,Ord Mountain,Arizona,33.9,-111.4,2133.0,1570.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az538-rwl-noaa.txt,az538,Rocky Gulch,Arizona,34.72,-111.5,1965.0,1670.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az539-rwl-noaa.txt,az539,Robinson Mountain Recollection,Arizona,35.38,-111.53,2225.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az540-rwl-noaa.txt,az540,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1640.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az541-rwl-noaa.txt,az541,Rose Peak Recollection,Arizona,33.42,-109.37,2316.0,1660.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az542-rwl-noaa.txt,az542,Sit. Gravel Pit,Arizona,34.25,-109.93,2072.0,1630.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az543-rwl-noaa.txt,az543,Slate Mountain Recollection,Arizona,35.5,-111.83,2194.0,1600.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az545-rwl-noaa.txt,az545,Tucson Side,Arizona,32.2,-110.55,2362.0,1660.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az546-rwl-noaa.txt,az546,Tucson Side,Arizona,32.2,-110.55,2362.0,1670.0,1987.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az547-rwl-noaa.txt,az547,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1420.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az550-rwl-noaa.txt,az550,Fort Grant Overlook Pinaleno Mountains,Arizona,32.7,-109.92,2896.0,1249.0,1991.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az560-rwl-noaa.txt,az560,"Basin Area, North Rim, Grand Canyon NP",Arizona,36.13,-111.88,2800.0,1800.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az561-rwl-noaa.txt,az561,"Upper Walhalla Plateau, North Rim, Grand Canyon NP",Arizona,36.12,-111.87,2700.0,1800.0,1996.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az562-rwl-noaa.txt,az562,"Lower Walhalla Plateau, North Rim, Grand Canyon NP",Arizona,36.1,-111.87,2200.0,1757.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az563-rwl-noaa.txt,az563,Paria Plateau 2,Arizona,36.85,-112.02,1800.0,1535.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az564-rwl-noaa.txt,az564,Sunset Crater Visitor Center,Arizona,35.23,-111.57,2000.0,1931.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az565-rwl-noaa.txt,az565,Antelope Wash,Arizona,35.064,-113.876,1893.0,1598.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az567-rwl-noaa.txt,az567,Bear Canyon,Arizona,32.377,-110.685,1877.0,1837.0,2009.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az569-rwl-noaa.txt,az569,Black River Arizona,Arizona,33.8,-109.32,2438.0,1656.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az570-rwl-noaa.txt,az570,Canyon de Chelly,Arizona,36.1,-109.38,1828.0,1.0,1990.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az572-rwl-noaa.txt,az572,Flagstaff,Arizona,35.4,-111.583,,570.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az575-rwl-noaa.txt,az575,Fort Valley,Arizona,35.27,-111.75,2260.0,1815.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az578-rwl-noaa.txt,az578,Hopi Mesa,Arizona,36.1833,-110.5,,500.0,1983.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az585-rwl-noaa.txt,az585,Rhyolite Canyon,Arizona,32.0,-109.33,1828.0,1576.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az592-rwl-noaa.txt,az592,Walnut Canyon,Arizona,35.17,-111.52,2057.0,1528.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az594-rwl-noaa.txt,az594,Fort Grant Overlook Pinaleno Mountains,Arizona,32.7,-109.92,2896.0,1249.0,2001.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+az595-rwl-noaa.txt,az595,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1833.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az596-rwl-noaa.txt,az596,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1862.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az597-rwl-noaa.txt,az597,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1864.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az598-rwl-noaa.txt,az598,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1814.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az599-rwl-noaa.txt,az599,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1862.0,2009.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az600-rwl-noaa.txt,az600,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1833.0,2013.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az601-rwl-noaa.txt,az601,Mt. Bigelow,Arizona,32.41378,-110.714957,2534.0,1884.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az602-rwl-noaa.txt,az602,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1907.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az603-rwl-noaa.txt,az603,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1870.0,2012.0,PIAZ,Pinus arizonica Engelm.,Pinus,ring width,SW
+az604-rwl-noaa.txt,az604,Mt. Lemmon,Arizona,32.433619,-110.790248,2577.0,1859.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az605-rwl-noaa.txt,az605,Dry Creek Arizona,Arizona,34.88,-111.82,1377.0,1626.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az606-rwl-noaa.txt,az606,Robinson Mountain Recollection,Arizona,35.38,-111.53,2225.0,1621.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az607-rwl-noaa.txt,az607,Sunset Crater Visitor Center,Arizona,35.23,-111.57,2000.0,1837.0,2015.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az608-rwl-noaa.txt,az608,Slate Mountain Recollection,Arizona,35.5,-111.83,2194.0,1590.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az613-rwl-noaa.txt,az613,Southwest Ecological Memory Project Site P1,Arizona,36.5,-112.7,1680.0,1930.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az614-rwl-noaa.txt,az614,Southwest Ecological Memory Project Site P2,Arizona,35.9,-111.8,1937.0,1891.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az615-rwl-noaa.txt,az615,Southwest Ecological Memory Project Site P3,Arizona,35.1,-112.2,1896.0,1922.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az616-rwl-noaa.txt,az616,Southwest Ecological Memory Project Site P4,Arizona,34.6,-110.8,2001.0,1881.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+az617-rwl-noaa.txt,az617,GPNA (G.A. Pearson Natural Area) - AZ617,Arizona,35.268981,-111.743513,2213.0,1767.0,2016.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+az618-rwl-noaa.txt,az618,Crazy Jug,Arizona,36.462,-112.406,2125.0,1646.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az619-rwl-noaa.txt,az619,Dog Canyon,Arizona,36.437,-112.092,2675.0,1663.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az620-rwl-noaa.txt,az620,Dry Park,Arizona,36.439,-112.226,2650.0,1666.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az621-rwl-noaa.txt,az621,Fracas Canyon,Arizona,36.684,-112.285,2300.0,1601.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az622-rwl-noaa.txt,az622,Orderville Canyon,Arizona,36.768,-112.182,2300.0,1650.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az623-rwl-noaa.txt,az623,Telephone Hill,Arizona,36.603,-112.156,2500.0,1695.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az626-rwl-noaa.txt,az626,Coulter Park,Arizona,35.054572,-111.604947,2190.0,1894.0,2022.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+az628-rwl-noaa.txt,az628,Beaver Creek,Arizona,34.741633,-111.5042,2055.0,1845.0,2022.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co030-rwl-noaa.txt,co030,Kassler,Colorado,39.45,-105.13,1828.0,1690.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co037-rwl-noaa.txt,co037,Waterdale,Colorado,40.42,-105.2,1707.0,1680.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co040-rwl-noaa.txt,co040,Horsetooth Reservoir C,Colorado,40.53,-105.15,1737.0,1650.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co043-rwl-noaa.txt,co043,Owl Canyon,Colorado,40.8,-105.18,1859.0,1560.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co049-rwl-noaa.txt,co049,Escalante Forks,Colorado,38.67,-108.33,1859.0,1640.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co063-rwl-noaa.txt,co063,Eagle East (Job 105 Reworked),Colorado,39.67,-106.72,2164.0,1314.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co067-rwl-noaa.txt,co067,Dolores,Colorado,37.58,-108.55,2195.0,1270.0,1978.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co071-rwl-noaa.txt,co071,Almagre Mountain A,Colorado,38.77,-104.97,3535.0,560.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co072-rwl-noaa.txt,co072,Mount Evans,Colorado,39.63,-105.58,3535.0,977.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co511-rwl-noaa.txt,co511,Island Lake,Colorado,40.03,-105.58,3200.0,1169.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co522-rwl-noaa.txt,co522,Mount Goliath,Colorado,39.63,-105.58,3535.0,525.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co523-rwl-noaa.txt,co523,Windy Ridge,Colorado,39.32,-106.08,3570.0,1050.0,1985.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co524-rwl-noaa.txt,co524,Almagre Mountain B,Colorado,38.77,-104.98,3536.0,560.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co525-rwl-noaa.txt,co525,Hermit Lake,Colorado,38.1,-105.63,3660.0,1048.0,1983.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co526-rwl-noaa.txt,co526,Devil's Gulch,Colorado,40.42,-105.47,2400.0,1650.0,1980.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co527-rwl-noaa.txt,co527,Big Elk Meadows,Colorado,40.22,-105.42,2438.0,1800.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co528-rwl-noaa.txt,co528,Indian Creek,Colorado,39.37,-105.13,2400.0,1859.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co529-rwl-noaa.txt,co529,Ophir Creek,Colorado,38.07,-105.13,2438.0,1726.0,1984.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co530-rwl-noaa.txt,co530,Oak Creek,Colorado,38.3,-105.28,2408.0,1861.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co531-rwl-noaa.txt,co531,Ormes Peak,Colorado,38.95,-104.95,2895.0,1714.0,1984.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co532-rwl-noaa.txt,co532,Deer Mountain,Colorado,40.37,-105.58,2605.0,1640.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co534-rwl-noaa.txt,co534,Eldorado Canyon,Colorado,39.93,-105.27,1889.0,1680.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co535-rwl-noaa.txt,co535,Frosty Park,Colorado,38.77,-104.97,3218.0,1320.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co536-rwl-noaa.txt,co536,Hidden Valley,Colorado,40.4,-105.63,2828.0,1860.0,1987.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co538-rwl-noaa.txt,co538,Horsetooth Reservior A,Colorado,40.53,-105.13,1706.0,1670.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co539-rwl-noaa.txt,co539,Jefferson County Colorado,Colorado,39.68,-105.2,1965.0,1550.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co541-rwl-noaa.txt,co541,Kassler Recollect,Colorado,39.45,-105.13,1828.0,1710.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co542-rwl-noaa.txt,co542,Lykins Gulch,Colorado,40.17,-105.28,1798.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co544-rwl-noaa.txt,co544,Monarch Lake,Colorado,40.1,-105.73,2621.0,1430.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co545-rwl-noaa.txt,co545,Niwot Ridge B,Colorado,40.05,-105.55,3400.0,1330.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co546-rwl-noaa.txt,co546,Onahu Creek,Colorado,40.33,-105.83,2804.0,1770.0,1987.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co547-rwl-noaa.txt,co547,Rainbow Curve,Colorado,40.4,-105.67,3352.0,1070.0,1987.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co548-rwl-noaa.txt,co548,Turkey Creek Bluff,Colorado,38.6,-104.87,1938.0,1650.0,1988.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co550-rwl-noaa.txt,co550,Van Bibber Creek,Colorado,40.37,-105.25,1920.0,1690.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co551-rwl-noaa.txt,co551,Alto Picnic Ground,Colorado,40.05,-105.43,2560.0,1750.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co555-rwl-noaa.txt,co555,Great Sand Dunes Lower,Colorado,37.78,-105.5,2530.0,1260.0,1995.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co556-rwl-noaa.txt,co556,Great Sand Dunes High,Colorado,37.72,-105.47,2865.0,1035.0,1995.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co557-rwl-noaa.txt,co557,Pool Table Pines,Colorado,37.78,-106.82,2877.0,1651.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co558-rwl-noaa.txt,co558,Roadsite,Colorado,38.1,-106.37,2621.0,1603.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co559-rwl-noaa.txt,co559,Terrace Lake Pines,Colorado,37.38,-106.28,2658.0,1599.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co560-rwl-noaa.txt,co560,Wilson Ranch,Colorado,37.63,-106.68,2560.0,1673.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co561-rwl-noaa.txt,co561,Hogback Rampart Hills,Colorado,37.38,-108.12,3230.0,1484.0,1994.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+co562-rwl-noaa.txt,co562,Blanca Peak,Colorado,37.55,-105.42,3720.0,1180.0,1994.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co563-rwl-noaa.txt,co563,Dark Mountain,Colorado,40.42,-105.57,2816.0,1698.0,2001.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co564-rwl-noaa.txt,co564,Black Forest East,Colorado,39.5,-104.22,1800.0,1709.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co565-rwl-noaa.txt,co565,Ridge Road,Colorado,39.38,-104.2,1850.0,1779.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co567-rwl-noaa.txt,co567,Round Prarie,Colorado,37.5,-103.53,1600.0,1743.0,1997.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co568-rwl-noaa.txt,co568,Kim,Colorado,37.23,-103.25,1650.0,1628.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co569-rwl-noaa.txt,co569,Mesa de Maya,Colorado,37.1,-103.62,2060.0,1464.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co570-rwl-noaa.txt,co570,Sheep Pen Canyon,Colorado,37.07,-103.27,1580.0,1460.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co571-rwl-noaa.txt,co571,Sheep Pen Canyon,Colorado,37.07,-103.27,1580.0,1837.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co579-rwl-noaa.txt,co579,Pumphouse,Colorado,39.95,-106.52,2195.0,1320.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co582-rwl-noaa.txt,co582,Escalante Forks Update,Colorado,38.67,-108.35,1737.0,1569.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co583-rwl-noaa.txt,co583,Trail Gulch,Colorado,39.72,-106.98,2210.0,1402.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co584-rwl-noaa.txt,co584,Red Canyon,Colorado,39.7,-106.73,2164.0,1336.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co588-rwl-noaa.txt,co588,Platt Bradbury,Colorado,37.47,-106.3,2835.0,1632.0,2004.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co590-rwl-noaa.txt,co590,Bennett Creek,Colorado,40.67,-105.52,2301.0,1394.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co591-rwl-noaa.txt,co591,Boulder Ridge Road,Colorado,40.98,-105.67,2650.0,1423.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co594-rwl-noaa.txt,co594,Cochetopa Dome,Colorado,38.25,-106.67,2835.0,1437.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co595-rwl-noaa.txt,co595,Collins Gulch,Colorado,39.83,-108.2,2050.0,1168.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co596-rwl-noaa.txt,co596,Crags Hotel,Colorado,39.93,-105.3,2002.0,1545.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co598-rwl-noaa.txt,co598,Deer Mountain Recollection,Colorado,40.37,-105.58,2605.0,1547.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co600-rwl-noaa.txt,co600,Dry Park,Colorado,38.25,-108.33,1996.0,1536.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co601-rwl-noaa.txt,co601,Eagle Rock,Colorado,39.38,-105.17,2103.0,1401.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co602-rwl-noaa.txt,co602,Elevenmile Reservoir,Colorado,38.87,-105.43,2743.0,1507.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co605-rwl-noaa.txt,co605,Gould Reservoir,Colorado,38.6,-107.58,2271.0,1385.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co607-rwl-noaa.txt,co607,Jamestown,Colorado,40.13,-105.42,2469.0,1364.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co608-rwl-noaa.txt,co608,Jefferson County Colorado Recollection,Colorado,39.68,-105.2,1965.0,1487.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co610-rwl-noaa.txt,co610,McPhee,Colorado,37.58,-108.58,2195.0,1270.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co611-rwl-noaa.txt,co611,Meyer Ranch,Colorado,39.55,-105.27,2530.0,1553.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co612-rwl-noaa.txt,co612,Montrose,Colorado,38.38,-108.02,2286.0,1440.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co614-rwl-noaa.txt,co614,Owl Canyon Recollection,Colorado,40.8,-105.18,1859.0,1508.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co615-rwl-noaa.txt,co615,Piceance,Colorado,40.05,-108.3,1900.0,1124.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co616-rwl-noaa.txt,co616,Plug Hat Butte,Colorado,40.78,-108.97,2133.0,1270.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co618-rwl-noaa.txt,co618,Princeton,Colorado,38.8,-106.23,2956.0,1462.0,1999.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co621-rwl-noaa.txt,co621,Rifle,Colorado,39.67,-107.88,2073.0,1335.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co622-rwl-noaa.txt,co622,Rustic,Colorado,40.72,-105.58,2499.0,1436.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co623-rwl-noaa.txt,co623,Sapinero Mesa,Colorado,38.32,-107.2,2700.0,1511.0,2000.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co625-rwl-noaa.txt,co625,South Fork,Colorado,37.67,-106.65,2591.0,1566.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co626-rwl-noaa.txt,co626,Slickrock,Colorado,38.02,-108.92,2000.0,1490.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co627-rwl-noaa.txt,co627,Soap Creek,Colorado,38.53,-107.32,2417.0,1541.0,1999.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co629-rwl-noaa.txt,co629,Unaweep Canyon,Colorado,38.83,-108.57,2225.0,1296.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co631-rwl-noaa.txt,co631,Wild Rose,Colorado,39.02,-108.23,2636.0,1146.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co634-rwl-noaa.txt,co634,Cameron Pass,Colorado,40.55,-105.83,3100.0,1747.0,2003.0,PICO,Pinus contorta Douglas ex Loudon,Pinus,ring width,SW
+co636-rwl-noaa.txt,co636,Natural Arch,Colorado,37.8167,-106.3833,2667.0,1508.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co637-rwl-noaa.txt,co637,Chokecherry Canyon,Colorado,37.55,-105.5667,2575.0,1450.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co638-rwl-noaa.txt,co638,Grand View Ridge,Colorado,37.2167,-107.85,2012.0,1566.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co639-rwl-noaa.txt,co639,Happy Meadows,Colorado,39.0167,-105.3667,2440.0,1620.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co640-rwl-noaa.txt,co640,Temple Canyon,Colorado,38.4,-105.3,1900.0,1577.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co641-rwl-noaa.txt,co641,Van Bibber Update,Colorado,39.8,-105.25,1920.0,1566.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co648-rwl-noaa.txt,co648,Pumphouse,Colorado,39.95,-106.52,2195.0,1175.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co649-rwl-noaa.txt,co649,Trail Gulch,Colorado,39.72,-106.98,2210.0,996.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co650-rwl-noaa.txt,co650,Wild Rose,Colorado,39.02,-108.23,2636.0,1000.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co653-rwl-noaa.txt,co653,South Fork,Colorado,37.67,-106.65,2591.0,1566.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co654-rwl-noaa.txt,co654,Vera Platt Bradbury,Colorado,37.47,-106.3,2835.0,1661.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co656-rwl-noaa.txt,co656,Summitville,Colorado,37.437236,-106.631074,3560.0,-268.0,2009.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co657-rwl-noaa.txt,co657,Amoco,Colorado,37.216667,-104.783333,2386.0,1679.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co659-rwl-noaa.txt,co659,Bald Mountain,Colorado,40.05,-105.35,2180.0,1683.0,2002.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co660-rwl-noaa.txt,co660,Chokecherry Canyon,Colorado,37.55,-105.5667,2575.0,1450.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co661-rwl-noaa.txt,co661,Disappointment Valley,Colorado,37.9,-108.616667,1920.0,1604.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co663-rwl-noaa.txt,co663,Gotera Rincon,Colorado,37.116667,-103.083333,1920.0,1360.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co664-rwl-noaa.txt,co664,Gould Reservoir,Colorado,38.6,-107.58,2271.0,1383.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co666-rwl-noaa.txt,co666,Johnny Park,Colorado,40.25,-105.433333,2377.0,1615.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co669-rwl-noaa.txt,co669,Monarch Pass,Colorado,38.45,-106.38333,3650.0,1627.0,1999.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co670-rwl-noaa.txt,co670,North Crestone Creek,Colorado,38.0167,-105.7,2650.0,1587.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co672-rwl-noaa.txt,co672,Mount Princeton,Colorado,38.7333,-106.2167,3700.0,-357.0,1992.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+co673-rwl-noaa.txt,co673,Piceance,Colorado,40.05,-108.3,1900.0,947.0,2004.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co674-rwl-noaa.txt,co674,Rifle,Colorado,39.67,-107.88,2073.0,1291.0,2004.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co675-rwl-noaa.txt,co675,Turkey Creek Bluff,Colorado,38.6,-104.87,1938.0,1634.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+co676-rwl-noaa.txt,co676,Unaweep Canyon,Colorado,38.83,-108.57,2225.0,882.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co677-rwl-noaa.txt,co677,Wild Rose,Colorado,39.02,-108.23,2636.0,1000.0,2013.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co686-rwl-noaa.txt,co686,Southwest Ecological Memory Project Site J1-P5,Colorado,38.2,-108.4,1962.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+co692-rwl-noaa.txt,co692,Dry Park,Colorado,38.26,-108.33,2011.0,1536.0,2018.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co693-rwl-noaa.txt,co693,Rifle,Colorado,39.663476,-107.894664,2014.0,1291.0,2018.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co694-rwl-noaa.txt,co694,Deer Ridge,Colorado,40.37,-105.57,2580.0,1715.0,1996.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co695-rwl-noaa.txt,co695,Deer Ridge Recollection,Colorado,40.37,-105.57,2580.0,1690.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co696-rwl-noaa.txt,co696,Eldorado Canyon Recollection Update,Colorado,39.93,-105.27,1889.0,1892.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co697-rwl-noaa.txt,co697,Jefferson County Open Space,Colorado,39.68,-105.2,1965.0,1890.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co698-rwl-noaa.txt,co698,Van Bibber Creek Recollection,Colorado,40.37,-105.25,1920.0,1890.0,2007.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+co699-rwl-noaa.txt,co699,Plug Hat Butte,Colorado,40.78,-108.967,2133.0,1443.0,2020.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+co700-rwl-noaa.txt,co700,Antora Peak East,Colorado,38.0,-106.0,3600.0,-881.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+co701-rwl-noaa.txt,co701,Antora Peak South,Colorado,38.0,-106.0,4000.0,-1072.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+co702-rwl-noaa.txt,co702,Mosquito Lake,Colorado,38.0,-106.0,3700.0,-568.0,2022.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+ne003-rwl-noaa.txt,ne003,Pumkin Creek,Nebraska,41.65,-103.72,1463.0,1640.0,1979.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ne007-rwl-noaa.txt,ne007,Canyon Road,Nebraska,41.52,-103.93,1530.0,1489.0,1997.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm001-rwl-noaa.txt,nm001,Cloudcroft,New Mexico,32.93,-105.75,2438.0,1515.0,1960.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm006-rwl-noaa.txt,nm006,Cloudcroft Low,New Mexico,32.95,-105.82,2316.0,1670.0,1965.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm007-rwl-noaa.txt,nm007,Luna,New Mexico,33.85,-109.02,2332.0,1693.0,1965.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm014-rwl-noaa.txt,nm014,Jicarita Peak,New Mexico,36.05,-105.53,3719.0,1436.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+nm015-rwl-noaa.txt,nm015,Red Dome,New Mexico,36.55,-105.38,3688.0,1535.0,1968.0,PIAR,Pinus aristata Engelm.,Pinus,ring width,SW
+nm021-rwl-noaa.txt,nm021,Ditch Canyon,New Mexico,37.0,-107.82,2073.0,1555.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm023-rwl-noaa.txt,nm023,Ditch Canyon,New Mexico,37.0,-107.82,2073.0,1575.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm027-rwl-noaa.txt,nm027,Canyon Lobo,New Mexico,35.23,-107.68,2438.0,1691.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm028-rwl-noaa.txt,nm028,Mount Taylor,New Mexico,35.23,-107.68,2347.0,1611.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm029-rwl-noaa.txt,nm029,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1595.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm030-rwl-noaa.txt,nm030,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1411.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm031-rwl-noaa.txt,nm031,Fort Wingate,New Mexico,35.43,-108.53,2268.0,1478.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm032-rwl-noaa.txt,nm032,El Morro,New Mexico,35.03,-108.35,2225.0,1638.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm033-rwl-noaa.txt,nm033,El Morro,New Mexico,35.03,-108.35,2225.0,1536.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm034-rwl-noaa.txt,nm034,Cebolleta,New Mexico,34.92,-107.83,2134.0,1662.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm035-rwl-noaa.txt,nm035,Agua Fria Creek,New Mexico,34.22,-108.63,2195.0,1490.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm036-rwl-noaa.txt,nm036,Tajique Canyon,New Mexico,34.77,-106.32,2103.0,1691.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm037-rwl-noaa.txt,nm037,Tajique Canyon,New Mexico,34.77,-106.32,2103.0,1656.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm038-rwl-noaa.txt,nm038,Glorietta Mesa,New Mexico,35.45,-105.73,2164.0,1556.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm040-rwl-noaa.txt,nm040,Ruidosa Ridge,New Mexico,35.53,-105.57,2286.0,1579.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm043-rwl-noaa.txt,nm043,Paliza,New Mexico,35.7,-106.63,2027.0,1658.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm044-rwl-noaa.txt,nm044,Los Alamos New Mexico,New Mexico,35.87,-106.3,2164.0,1513.0,1969.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm047-rwl-noaa.txt,nm047,Kenton,New Mexico,36.82,-103.02,1433.0,1640.0,1974.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm048-rwl-noaa.txt,nm048,Bear Trap Canyon,New Mexico,33.78,-107.62,2256.0,1666.0,1974.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm050-rwl-noaa.txt,nm050,Tijeras Canyon,New Mexico,35.08,-106.38,1958.0,1641.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm051-rwl-noaa.txt,nm051,Ned Tanks,New Mexico,35.58,-107.25,2393.0,1687.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm052-rwl-noaa.txt,nm052,Ned Tanks,New Mexico,35.58,-107.25,2393.0,1638.0,1976.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm053-rwl-noaa.txt,nm053,Burning Bridge Wash,New Mexico,35.9,-107.63,2195.0,1629.0,1976.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm055-rwl-noaa.txt,nm055,Pueblito Canyon,New Mexico,36.68,-107.32,2103.0,1594.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm061-rwl-noaa.txt,nm061,McKenna Park,New Mexico,33.25,-108.5,2500.0,1690.0,1979.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm111-rwl-noaa.txt,nm111,Gallinas Mountains,New Mexico,34.23,-105.78,2170.0,1660.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm118-rwl-noaa.txt,nm118,Clines Corner,New Mexico,35.08,-105.65,2225.0,1564.0,1982.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm119-rwl-noaa.txt,nm119,Mimbres Junction,New Mexico,32.93,-108.02,1925.0,1655.0,1982.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm500-rwl-noaa.txt,nm500,El Valle,New Mexico,36.12,-105.73,2316.0,1708.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm501-rwl-noaa.txt,nm501,Rito de los Frijoles,New Mexico,35.78,-106.28,1890.0,1727.0,1972.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm512-rwl-noaa.txt,nm512,Ditch Canyon B,New Mexico,36.98,-107.07,2073.0,1660.0,1978.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm529-rwl-noaa.txt,nm529,Crystal,New Mexico,35.97,-108.8,2755.0,1652.0,1978.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm545-rwl-noaa.txt,nm545,Pueblita Canyon,New Mexico,36.68,-107.32,2073.0,1760.0,1978.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm546-rwl-noaa.txt,nm546,Oscura Peak White Sands Missile Range,New Mexico,33.55,-106.67,2688.0,1644.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm547-rwl-noaa.txt,nm547,Salinas Peak San Andres Mountains,New Mexico,33.25,-106.75,2438.0,1687.0,1990.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm548-rwl-noaa.txt,nm548,Cabresto Canyon,New Mexico,36.73,-105.47,2835.0,1592.0,1981.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm549-rwl-noaa.txt,nm549,Cabresto Canyon,New Mexico,36.73,-105.47,2835.0,1639.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm550-rwl-noaa.txt,nm550,Fenton Lake,New Mexico,35.88,-106.67,2560.0,1532.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm551-rwl-noaa.txt,nm551,Garcia Park,New Mexico,36.33,-105.37,2743.0,1700.0,1981.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm552-rwl-noaa.txt,nm552,Osha Mountain,New Mexico,36.3,-105.42,2896.0,1581.0,1981.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm553-rwl-noaa.txt,nm553,Spring Canyon New Mexico,New Mexico,32.72,-106.37,0.0,1751.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm554-rwl-noaa.txt,nm554,Mouth of La Junta,New Mexico,36.12,-105.52,2713.0,1690.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm555-rwl-noaa.txt,nm555,Abouselman Spring,New Mexico,35.8,-106.62,2438.0,1604.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm556-rwl-noaa.txt,nm556,Cat Mesa,New Mexico,35.78,-106.62,2515.0,1572.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm557-rwl-noaa.txt,nm557,Rio Pueblo,New Mexico,36.15,-105.6,2469.0,1555.0,1986.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm558-rwl-noaa.txt,nm558,Baca,New Mexico,35.82,-106.57,2515.0,1653.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm559-rwl-noaa.txt,nm559,Elephant Rock,New Mexico,36.7,-105.43,2743.0,1391.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm560-rwl-noaa.txt,nm560,Italian Canyon,New Mexico,36.73,-105.47,2894.0,837.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+nm561-rwl-noaa.txt,nm561,Elk Canyon,New Mexico,33.05,-106.53,2499.0,1799.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm562-rwl-noaa.txt,nm562,Hoosier Canyon,New Mexico,32.7,-106.35,0.0,1659.0,1990.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm563-rwl-noaa.txt,nm563,Burned Mountain,New Mexico,36.67,-106.2,2755.0,1786.0,1983.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm564-rwl-noaa.txt,nm564,Agua Fria,New Mexico,34.22,-108.62,2225.0,1410.0,1987.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm566-rwl-noaa.txt,nm566,Black Mountain NM,New Mexico,33.38,-108.23,2651.0,1590.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm567-rwl-noaa.txt,nm567,Gila Cliff Dwellings,New Mexico,33.22,-108.27,1767.0,1530.0,1987.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm568-rwl-noaa.txt,nm568,Mimbres Junction Recollection,New Mexico,32.95,-108.02,1950.0,1670.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm573-rwl-noaa.txt,nm573,West Side Road Sacramento Mountains,New Mexico,32.8,-105.9,2250.0,1610.0,1994.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm574-rwl-noaa.txt,nm574,Cornay Ranch,New Mexico,36.8,-103.98,2020.0,1613.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm575-rwl-noaa.txt,nm575,Capulin Volcano,New Mexico,36.77,-103.95,2380.0,1712.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm576-rwl-noaa.txt,nm576,Capulin Volcano,New Mexico,36.77,-103.95,2380.0,1626.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm577-rwl-noaa.txt,nm577,Mill Canyon,New Mexico,36.07,-104.35,1710.0,1595.0,1998.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm578-rwl-noaa.txt,nm578,Capulin Volcano National Monument,New Mexico,36.78,-103.93,2320.0,1635.0,1992.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm581-rwl-noaa.txt,nm581,Las Tablas,New Mexico,36.5333,-106.0167,2300.0,1520.0,2003.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm582-rwl-noaa.txt,nm582,Tres Piedras,New Mexico,36.6167,-105.9833,2500.0,1575.0,2003.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm585-rwl-noaa.txt,nm585,Bear Canyon Middle,New Mexico,35.9166,-106.6667,2597.0,1568.0,2007.0,PISF,Pinus strobiformis Engelm.,Pinus,ring width,SW
+nm588-rwl-noaa.txt,nm588,"Canyon del Potrero, Mesa Alta",New Mexico,36.282,-106.645,2525.0,620.0,2011.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm589-rwl-noaa.txt,nm589,"Narbona Pass, Chuska Mountains",New Mexico,36.094,-108.866,2650.0,842.0,2010.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm591-rwl-noaa.txt,nm591,Black Mountain 2,New Mexico,33.355,-108.259,2489.0,1493.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm595-rwl-noaa.txt,nm595,Filmore Canyon,New Mexico,32.334,-106.562,2133.0,1306.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm597-rwl-noaa.txt,nm597,Gobernador,New Mexico,36.7,-107.3167,,623.0,1989.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm598-rwl-noaa.txt,nm598,Jemez-Santa Fe,New Mexico,35.5833,-106.1667,,598.0,1989.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+nm603-rwl-noaa.txt,nm603,Reserve,New Mexico,33.3833,-108.2333,,532.0,1988.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm604-rwl-noaa.txt,nm604,Rio Grande-Fort Burgwin,New Mexico,36.25,-105.5167,,1104.0,1989.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm605-rwl-noaa.txt,nm605,Rio Pueblo 2,New Mexico,36.159,-105.594,2445.0,1541.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm607-rwl-noaa.txt,nm607,Santa Fe-Glorieta Mesa,New Mexico,35.45,-105.7333,,878.0,1989.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm610-rwl-noaa.txt,nm610,Turkey Springs NM,New Mexico,35.4,-108.52,2377.0,1595.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm612-rwl-noaa.txt,nm612,Wolf Hollow,New Mexico,33.407,-108.216,2532.0,1597.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm613-rwl-noaa.txt,nm613,Cebolleta,New Mexico,34.92,-107.83,2134.0,680.0,1986.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm614-rwl-noaa.txt,nm614,Cibola (Turkey Springs),New Mexico,35.4,-108.5167,,435.0,1986.0,PISP,Pinus spp. L.,Pinus,ring width,SW
+nm617-rwl-noaa.txt,nm617,Gallinas Mountains 2,New Mexico,34.244,-105.796,2439.0,1655.0,2008.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm618-rwl-noaa.txt,nm618,Jimez Mountains,New Mexico,35.818615,-106.624086,2500.0,1681.0,2011.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm619-rwl-noaa.txt,nm619,Santa Fe National Forest,New Mexico,35.842991,-106.598076,2623.0,1653.0,2012.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+nm623-rwl-noaa.txt,nm623,Southwest Ecological Memory Project Site J2-P6,New Mexico,37.0,-107.8,2069.0,1850.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm624-rwl-noaa.txt,nm624,Southwest Ecological Memory Project Site P7,New Mexico,33.9,-108.5,2140.0,1927.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm625-rwl-noaa.txt,nm625,Southwest Ecological Memory Project Site J3-P8,New Mexico,36.4,-107.1,2246.0,1850.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nm627-rwl-noaa.txt,nm627,Little Costilla Peak Low,New Mexico,36.784,-105.243,2900.0,1590.0,2017.0,PIAR,Pinus aristata Engelm.,Pinus,width,SW
+nm628-rwl-noaa.txt,nm628,Cerro de la Olla,New Mexico,36.745551,-105.793027,2755.0,930.0,2018.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,width,SW
+nv036-rwl-noaa.txt,nv036,Horse Canyon Ridge,Nevada,39.27,-114.12,2347.0,1567.0,1978.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv037-rwl-noaa.txt,nv037,Upper Timber Creek,Nevada,39.42,-114.65,3048.0,783.0,1976.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv040-rwl-noaa.txt,nv040,Duck Creek Range West,Nevada,39.33,-114.75,2286.0,1570.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv049-rwl-noaa.txt,nv049,Pony Express,Nevada,39.82,-114.62,2210.0,1400.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv053-rwl-noaa.txt,nv053,White Horse Summit,Nevada,40.4,-114.22,1996.0,1400.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv056-rwl-noaa.txt,nv056,Pequap Summit,Nevada,41.05,-114.58,2286.0,1330.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv057-rwl-noaa.txt,nv057,Panaca Summit,Nevada,37.77,-114.18,2103.0,1556.0,1982.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv500-rwl-noaa.txt,nv500,Hill 10842,Nevada,38.95,-114.22,2926.0,1.0,1967.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv505-rwl-noaa.txt,nv505,Big Wash East,Nevada,38.88,-114.17,2090.0,1612.0,1964.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+nv507-rwl-noaa.txt,nv507,Egan Range West,Nevada,39.38,-114.92,2134.0,1465.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv508-rwl-noaa.txt,nv508,Mc Coy Creek East,Nevada,39.42,-114.58,2272.0,1831.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv509-rwl-noaa.txt,nv509,Berry Creek,Nevada,39.37,-114.72,2242.0,1551.0,1976.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,ring width,SW
+nv513-rwl-noaa.txt,nv513,Mount Washington Nevada,Nevada,38.9,-114.32,3415.0,825.0,1983.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv514-rwl-noaa.txt,nv514,Spruce Mountain,Nevada,40.55,-114.82,3110.0,302.0,1985.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv516-rwl-noaa.txt,nv516,Hill 10842 Recollection,Nevada,38.93,-114.23,3050.0,0.0,1984.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+nv520-rwl-noaa.txt,nv520,Mount Washington Nevada Update,Nevada,38.92,-114.32,3400.0,-2649.0,2002.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut018-rwl-noaa.txt,ut018,La Sal Mountains Site A,Utah,38.5,-109.25,2323.0,1489.0,1972.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut020-rwl-noaa.txt,ut020,Kane Spring,Utah,37.53,-109.9,1966.0,1445.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut021-rwl-noaa.txt,ut021,Navajo Mountain,Utah,37.02,-110.85,2286.0,1565.0,1971.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut022-rwl-noaa.txt,ut022,Navajo Mountain,Utah,37.02,-110.85,2286.0,1469.0,1971.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut024-rwl-noaa.txt,ut024,Milk Ranch Point,Utah,37.62,-109.73,2286.0,1276.0,1970.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut507-rwl-noaa.txt,ut507,Water Canyon Bryce Canyon National Park,Utah,37.67,-112.1,2098.0,1336.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut508-rwl-noaa.txt,ut508,Wild Horse Ridge,Utah,39.42,-111.07,2805.0,286.0,1985.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut509-rwl-noaa.txt,ut509,Mammoth Creek,Utah,37.65,-112.67,2590.0,0.0,1989.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut516-rwl-noaa.txt,ut516,Coal Bench,Utah,37.62,-112.0,2100.0,1555.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut517-rwl-noaa.txt,ut517,Deer Springs Mesa,Utah,37.3,-112.18,2200.0,1477.0,1998.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut518-rwl-noaa.txt,ut518,Lower Henderson Canyon,Utah,37.65,-111.97,2100.0,1507.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut520-rwl-noaa.txt,ut520,Round Valley Draw,Utah,37.42,-111.88,2000.0,1561.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut521-rwl-noaa.txt,ut521,Skutumpah Road #1,Utah,37.5,-112.07,1800.0,1590.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut522-rwl-noaa.txt,ut522,Skutumpah Road #2,Utah,37.47,-112.1,1900.0,1406.0,2000.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut524-rwl-noaa.txt,ut524,No Man Mesa,Utah,37.35,-112.1333,2134.0,1378.0,2002.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut525-rwl-noaa.txt,ut525,Dutch John Mountain,Utah,40.9667,-109.4167,2190.0,1365.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut526-rwl-noaa.txt,ut526,Nutter's Ridge,Utah,39.8167,-110.6667,2235.0,1040.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut527-rwl-noaa.txt,ut527,Well's Draw,Utah,39.8333,-110.1667,2145.0,887.0,2001.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut533-rwl-noaa.txt,ut533,Tanner Ridge,Utah,40.1417,-111.3333,1960.0,1313.0,2011.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut534-rwl-noaa.txt,ut534,Rattlesnake Mountain,Utah,40.25,-111.4167,2130.0,1428.0,2011.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut535-rwl-noaa.txt,ut535,Big Flat Ridge,Utah,40.5667,-111.5833,3000.0,351.0,2006.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut539-rwl-noaa.txt,ut539,Upper Sand Creek Research Natural Area,Utah,37.9783,-111.5983,2690.0,1480.0,2005.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+ut543-rwl-noaa.txt,ut543,Natural Bridges,Utah,37.5333,-109.9,,94.0,1988.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut547-rwl-noaa.txt,ut547,Cedar Breaks National Monument,Utah,37.6596,-112.856,3069.0,1406.0,2019.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut550-rwl-noaa.txt,ut550,Red Canyon Utah,Utah,38.94,-112.1,2280.0,-504.0,2014.0,PILO,Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva,Pinus,ring width,SW
+ut552-rwl-noaa.txt,ut552,Bear Lake Summit,Utah,41.899,-111.476,2420.0,1762.0,2019.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+ut559-rwl-noaa.txt,ut559,Southwest Ecological Memory Project Site P9,Utah,38.1,-109.5,2019.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut560-rwl-noaa.txt,ut560,Southwest Ecological Memory Project Site J4-P10,Utah,37.2,-112.8,1827.0,1745.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut562-rwl-noaa.txt,ut562,Southwest Ecological Memory Project Site P11,Utah,38.3,-110.1,1949.0,1890.0,2016.0,PIED,Pinus edulis Engelm.,Pinus,ring width,SW
+ut585-rwl-noaa.txt,ut585,Crawford Mountain,Utah,41.65,-111.11,2330.0,509.0,2014.0,PIED,Pinus edulis Engelm.,Pinus,width,SW
+ut587-rwl-noaa.txt,ut587,Jardine Juniper Trail,Utah,41.81,-111.63,1845.0,1630.0,2010.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut588-rwl-noaa.txt,ut588,Logan Dry Canyon,Utah,41.73,-111.77,2040.0,1654.0,2012.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,width,SW
+ut590-rwl-noaa.txt,ut590,Magog Peak,Utah,41.91,-111.66,2775.0,782.0,2011.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut591-rwl-noaa.txt,ut591,Maguire Canyon,Utah,41.37,-111.98,2210.0,1282.0,2012.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+ut595-rwl-noaa.txt,ut595,Raft River Range,Utah,41.96,-113.32,2010.0,1557.0,2010.0,PIMO,Pinus monophylla Torr. & Frém.,Pinus,width,SW
+ut598-rwl-noaa.txt,ut598,Willard Ridge,Utah,41.37,-111.97,2770.0,1170.0,2010.0,PIFL,Pinus flexilis E. James,Pinus,width,SW
+wy011-rwl-noaa.txt,wy011,Laramie Site B Woods Creek,Wyoming,41.1,-106.08,2591.0,1667.0,1964.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+wy026-rwl-noaa.txt,wy026,Fossil Butte National Monument,Wyoming,41.87,-110.8,2225.0,1480.0,1998.0,PIFL,Pinus flexilis E. James,Pinus,ring width,SW
+wy032-rwl-noaa.txt,wy032,Vedauwoo,Wyoming,41.15,-105.37,2500.0,1511.0,2001.0,PIPO,Pinus ponderosa Douglas ex C. Lawson,Pinus,ring width,SW
+al001-rwl-noaa.txt,al001,Sipsey Wilderness,Alabama,34.33,-87.45,250.0,1679.0,1985.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+al004-rwl-noaa.txt,al004,Hinds Road Outcrop,Alabama,34.0667,-86.05,230.0,1925.0,2018.0,QUBN,Quercus boyntonii Beadle,Quercus,ring width,EA
+ar001-rwl-noaa.txt,ar001,Jackson Cabin,Arkansas,35.9,-92.63,923.0,1654.0,1849.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar002-rwl-noaa.txt,ar002,Dutch Mills Ruin,Arkansas,35.87,-94.5,315.0,1624.0,1842.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar005-rwl-noaa.txt,ar005,Ridge House,Arkansas,36.05,-94.17,424.0,1674.0,1838.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar007-rwl-noaa.txt,ar007,Magness Barn,Arkansas,35.9,-92.9,257.0,1598.0,1858.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar009-rwl-noaa.txt,ar009,Russellville,Arkansas,35.65,-93.07,564.0,1713.0,1972.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar013-rwl-noaa.txt,ar013,Magazine Mountain 1,Arkansas,35.18,-93.58,600.0,1870.0,1959.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+ar014-rwl-noaa.txt,ar014,Magazine Mountain 1,Arkansas,35.18,-93.58,600.0,1870.0,1959.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar015-rwl-noaa.txt,ar015,Van Buren,Arkansas,35.7,-94.32,366.0,1870.0,1959.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar018-rwl-noaa.txt,ar018,Blackfork Mountain,Arkansas,34.72,-94.45,745.0,1650.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar021-rwl-noaa.txt,ar021,Sugarberry,Arkansas,34.08,-91.07,45.0,1764.0,1980.0,QULY,Quercus lyrata Walter,Quercus,ring width,EA
+ar024-rwl-noaa.txt,ar024,Wedington Mountain,Arkansas,36.08,-94.4,430.0,1725.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar056-rwl-noaa.txt,ar056,Hemmed in Hollow + Kyle's Landing,Arkansas,36.07,-93.32,396.0,1670.0,1992.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar057-rwl-noaa.txt,ar057,Buffalo Park Boundary,Arkansas,36.07,-93.18,335.0,1620.0,1993.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar058-rwl-noaa.txt,ar058,Malcolm's Ridge,Arkansas,36.1,-94.15,438.0,1679.0,1992.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar059-rwl-noaa.txt,ar059,McGarrah-Reed House,Arkansas,35.98,-94.48,380.0,1625.0,1993.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ar060-rwl-noaa.txt,ar060,Norfork Lake,Arkansas,36.3,-92.2,200.0,1637.0,1993.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar061-rwl-noaa.txt,ar061,Pt. Peter Mountain,Arkansas,35.93,-92.87,579.0,1692.0,1993.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ar062-rwl-noaa.txt,ar062,Chaney Log House,Arkansas,36.2,-93.13,400.0,1620.0,1866.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ar068-rwl-noaa.txt,ar068,Hudson Barn,Arkansas,35.97,-93.22,-999.0,1676.0,1903.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ar072-rwl-noaa.txt,ar072,Old Growth Study Washington County,Arkansas,35.83,-94.0,-999.0,1625.0,1991.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+fl002-rwl-noaa.txt,fl002,Live Oak,Florida,30.33,-82.93,38.0,1813.0,1992.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ga009-rwl-noaa.txt,ga009,Moody Tract,Georgia,31.93,-82.32,24.0,1803.0,1992.0,QULY,Quercus lyrata Walter,Quercus,ring width,EA
+ga013-rwl-noaa.txt,ga013,Big Canoe,Georgia,34.46,-84.31,730.0,1646.0,2009.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ga019-rwl-noaa.txt,ga019,Rambulette Mountain,Georgia,32.4811,-84.3312,198.0,1762.0,2002.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ga020-rwl-noaa.txt,ga020,Pine Mountain PMN,Georgia,32.83,-84.83,366.0,1794.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ga021-rwl-noaa.txt,ga021,Pine Mountain TMB,Georgia,32.83,-84.83,366.0,1848.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ga022-rwl-noaa.txt,ga022,Pine Mountain Combined,Georgia,32.83,-84.83,366.0,1794.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ia001-rwl-noaa.txt,ia001,Backbone State Park B,Iowa,42.62,-91.57,315.0,1730.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia002-rwl-noaa.txt,ia002,Nine Eagles State Park,Iowa,40.62,-93.75,315.0,1672.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia003-rwl-noaa.txt,ia003,Lacey-Keosauqua State Park,Iowa,40.72,-91.97,200.0,1715.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia004-rwl-noaa.txt,ia004,Geode State Park,Iowa,40.83,-91.37,205.0,1724.0,1984.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia005-rwl-noaa.txt,ia005,Palisades Kepler State Park,Iowa,41.9,-91.5,230.0,1770.0,1983.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia006-rwl-noaa.txt,ia006,Cameron Woods,Iowa,41.65,-90.73,220.0,1845.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia015-rwl-noaa.txt,ia015,Backbone State Park,Iowa,42.62,-91.57,335.0,1735.0,1977.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia020-rwl-noaa.txt,ia020,Duvick Backwoods,Iowa,41.68,-93.68,275.0,1654.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia021-rwl-noaa.txt,ia021,Saylorville Dam,Iowa,41.72,-93.7,320.0,1654.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia023-rwl-noaa.txt,ia023,Ledges State Park,Iowa,42.0,-93.88,305.0,1663.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia024-rwl-noaa.txt,ia024,Pammel State Park,Iowa,41.28,-94.07,305.0,1635.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia025-rwl-noaa.txt,ia025,Lake Ahquabi State Park,Iowa,41.28,-93.58,275.0,1574.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia026-rwl-noaa.txt,ia026,Woodman Hollow State Preserve,Iowa,42.42,-94.1,335.0,1698.0,1979.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia027-rwl-noaa.txt,ia027,Dolliver Memorial State Park,Iowa,42.38,-94.08,335.0,1685.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia029-rwl-noaa.txt,ia029,Yellow River State Forest,Iowa,43.18,-91.25,330.0,1651.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia030-rwl-noaa.txt,ia030,White Pine Hollow State Preserve,Iowa,42.63,-91.13,330.0,1631.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia032-rwl-noaa.txt,ia032,Merritt Forest State Preserve,Iowa,42.7,-91.13,330.0,1631.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia034-rwl-noaa.txt,ia034,Nye Homestead,Iowa,41.4333,-90.9167,198.0,1702.0,1857.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ia035-rwl-noaa.txt,ia035,Backbone State Park,Iowa,42.62,-91.57,335.0,1771.0,2017.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ia036-rwl-noaa.txt,ia036,Merritt Forest State Preserve,Iowa,42.7,-91.13,330.0,1843.0,2017.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia037-rwl-noaa.txt,ia037,White Pine Hollow Forest Preserve,Iowa,42.62,-91.12,320.0,1783.0,2017.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ia039-rwl-noaa.txt,ia039,Lake Ahquabi State Park,Iowa,41.2918828,-93.5851633,339.0,1740.0,2019.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia040-rwl-noaa.txt,ia040,Ledges State Park,Iowa,41.9963285,-93.87665750000001,360.0,1734.0,2019.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia041-rwl-noaa.txt,ia041,Nine Eagles State Park,Iowa,40.604948699999994,-93.7570969,335.0,1890.0,2019.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia042-rwl-noaa.txt,ia042,Pammel State Park,Iowa,41.292724,-94.06995839999999,340.0,1783.0,2019.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia043-rwl-noaa.txt,ia043,Geode State Park,Iowa,40.8333333333333,-91.3666666666667,205.0,1846.0,2018.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia044-rwl-noaa.txt,ia044,Lacey-Keosauqua State Park,Iowa,40.7166666666667,-91.9666666666667,200.0,1858.0,2018.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia045-rwl-noaa.txt,ia045,Palisades Kepler State Park,Iowa,41.9,-91.5,230.0,1860.0,2018.0,QUAL,Quercus alba L.,Quercus,width,EA
+ia046-rwl-noaa.txt,ia046,Saylorville Dam,Iowa,41.710275,-93.703309,268.0,1869.0,2020.0,QUAL,Quercus alba L.,Quercus,width,EA
+il001-rwl-noaa.txt,il001,Sandwich,Illinois,41.65,-88.58,200.0,1807.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il002-rwl-noaa.txt,il002,Sandwich,Illinois,41.65,-88.58,200.0,1752.0,1980.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+il008-rwl-noaa.txt,il008,Starved Rock State Park,Illinois,41.3,-89.0,200.0,1633.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il009-rwl-noaa.txt,il009,Kankakee River State Park,Illinois,41.22,-88.0,200.0,1686.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il010-rwl-noaa.txt,il010,Lincoln's New Salem State Park,Illinois,39.9828,-89.852,180.0,1671.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il011-rwl-noaa.txt,il011,Fox Ridge State Park,Illinois,39.3956,-88.16,215.0,1674.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il012-rwl-noaa.txt,il012,Kickapoo State Park,Illinois,40.1383,-87.7457,215.0,1670.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il013-rwl-noaa.txt,il013,Ferne Clyffe State Park,Illinois,37.53,-88.98,183.0,1655.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il014-rwl-noaa.txt,il014,Giant City State Park,Illinois,37.6,-89.2,160.0,1652.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il015-rwl-noaa.txt,il015,Dillon Bend Muddy River,Illinois,37.63,-89.45,107.0,1869.0,1991.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+il017-rwl-noaa.txt,il017,Beall Woods,Illinois,38.355,-87.8233,141.0,1727.0,2014.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+il018-rwl-noaa.txt,il018,Embarras River,Illinois,39.4189,-88.1702,210.0,1847.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il019-rwl-noaa.txt,il019,Giant City 2,Illinois,37.599087,-89.201823,207.0,1865.0,2012.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+il020-rwl-noaa.txt,il020,Kankakee River,Illinois,41.233154,-88.07386,189.0,1863.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il021-rwl-noaa.txt,il021,Round Bluff,Illinois,37.5287,-89.9774,213.0,1851.0,2014.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+il022-rwl-noaa.txt,il022,Sangamon River,Illinois,39.97245,-89.845161,178.0,1825.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il023-rwl-noaa.txt,il023,Sielbeck Forest,Illinois,37.23,-88.76,106.0,1761.0,2014.0,QULY,Quercus lyrata Walter,Quercus,ring width,EA
+il024-rwl-noaa.txt,il024,Vermilion River,Illinois,40.142935,-87.742722,164.0,1839.0,2014.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+il025-rwl-noaa.txt,il025,Wildcat Canyon,Illinois,41.316375,-88.982764,185.0,1721.0,2014.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+il028-rwl-noaa.txt,il028,Beall Woods,Illinois,38.355,-87.8233,141.0,1792.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+il033-rwl-noaa.txt,il033,Humiston Woods Nature Center,Illinois,40.935,-88.716,192.0,1851.0,2011.0,QUAL,Quercus alba L.,Quercus,width,EA
+in001-rwl-noaa.txt,in001,Pulaski Woods,Indiana,41.05,-86.7,250.0,1692.0,1985.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in002-rwl-noaa.txt,in002,Greene-Sullivan State Forest,Indiana,39.0333,-87.25,179.0,1907.0,2004.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+in005-rwl-noaa.txt,in005,Pioneer Mothers Memorial Forest,Indiana,38.536,-86.455,221.0,1817.0,2011.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in006-rwl-noaa.txt,in006,Pioneer Mothers Memorial Forest,Indiana,38.536,-86.455,221.0,1861.0,2012.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+in009-rwl-noaa.txt,in009,Donaldson Woods,Indiana,38.727,-86.4085,195.0,1725.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in010-rwl-noaa.txt,in010,Donaldson Woods,Indiana,38.727,-86.4085,195.0,1827.0,2013.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+in011-rwl-noaa.txt,in011,Hemmer Woods,Indiana,38.229087,-87.366519,259.0,1700.0,2016.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in014-rwl-noaa.txt,in014,Hoot Woods,Indiana,39.25,-86.89,187.0,1892.0,2013.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+in019-rwl-noaa.txt,in019,Lilly-Dickey Woods,Indiana,39.2361,-86.2204,215.0,1863.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in020-rwl-noaa.txt,in020,Lilly-Dickey Woods,Indiana,39.2361,-86.2204,215.0,1867.0,2013.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+in021-rwl-noaa.txt,in021,Lilly-Dickey Woods,Indiana,39.2361,-86.2204,215.0,1869.0,2013.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+in023-rwl-noaa.txt,in023,Meltzer Woods,Indiana,39.505057,-85.669107,259.0,1827.0,2016.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+in026-rwl-noaa.txt,in026,Morgan Monroe Flux Tower Site,Indiana,39.3232,-86.4131,287.0,1907.0,2015.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in031-rwl-noaa.txt,in031,Donaldson Woods,Indiana,38.727,-86.4085,195.0,1731.0,2013.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+in032-rwl-noaa.txt,in032,Douglas Woods,Indiana,41.518301,-84.866101,267.0,1853.0,2015.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+in045-rwl-noaa.txt,in045,Saunders Woods,Indiana,38.37071,-87.717271,119.0,1909.0,2016.0,QUPA,Quercus palustris Muenchh.,Quercus,ring width,EA
+ks001-rwl-noaa.txt,ks001,McClosky Ranch,Kansas,38.4,-94.77,260.0,1714.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ky002-rwl-noaa.txt,ky002,Mammoth Cave,Kentucky,37.18,-86.1,213.0,1648.0,1966.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ky003-rwl-noaa.txt,ky003,Lilley Cornett Tract,Kentucky,37.08,-83.0,500.0,1660.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ky004-rwl-noaa.txt,ky004,Mammoth Cave Recollect,Kentucky,37.18,-86.1,150.0,1649.0,1985.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ky005-rwl-noaa.txt,ky005,Land Between The Lakes,Kentucky,36.8,-88.08,175.0,1689.0,2005.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ma003-rwl-noaa.txt,ma003,Boston Archaeological Timbers,Massachusetts,42.3,-71.07,15.0,1578.0,1785.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma004-rwl-noaa.txt,ma004,Coffin House Newbury,Massachusetts,42.77,-70.85,12.0,1527.0,1677.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma005-rwl-noaa.txt,ma005,Boston Mill Dam,Massachusetts,42.37,-71.07,15.0,1454.0,1683.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma006-rwl-noaa.txt,ma006,"Cooper-Frost-Austin House, Cambridge",Massachusetts,42.38,-71.1,15.0,1527.0,1680.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma007-rwl-noaa.txt,ma007,"Deane Winthrop House, Winthrop",Massachusetts,42.38,-70.98,15.0,1579.0,1695.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma008-rwl-noaa.txt,ma008,"Fairbanks House, Dedham",Massachusetts,42.25,-71.17,15.0,1487.0,1682.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma009-rwl-noaa.txt,ma009,"First Parish Church, Groton",Massachusetts,42.62,-71.58,15.0,1598.0,1753.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma010-rwl-noaa.txt,ma010,"Gedney House, Salem",Massachusetts,42.52,-70.9,15.0,1555.0,1704.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma011-rwl-noaa.txt,ma011,"Tuttle House, Ipswich",Massachusetts,42.68,-70.85,15.0,1495.0,1671.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma012-rwl-noaa.txt,ma012,"Pierce House, Dorchester",Massachusetts,42.3,-71.07,15.0,1362.0,1682.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma013-rwl-noaa.txt,ma013,"United Methodist Church, Townsend",Massachusetts,42.67,-71.7,15.0,1577.0,1769.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ma016-rwl-noaa.txt,ma016,Tekoa Mountain,Massachusetts,42.17,-72.8,300.0,1876.0,2008.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+ma020-rwl-noaa.txt,ma020,Tekoa Mountain Wildlife Management Area,Massachusetts,42.1,-72.48,,1876.0,2008.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+md008-rwl-noaa.txt,md008,Bear Island,Maryland,38.98,-77.23,18.0,1804.0,1977.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mi005-rwl-noaa.txt,mi005,Cranbrook Institute,Michigan,42.67,-83.42,200.0,1581.0,1983.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mi013-rwl-noaa.txt,mi013,Good Harbor Plains,Michigan,44.93,-85.85,188.0,1872.0,2002.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+mi016-rwl-noaa.txt,mi016,Platte Plains,Michigan,44.72,-86.08,188.0,1888.0,2002.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mi018-rwl-noaa.txt,mi018,Platte Plains,Michigan,44.72,-86.08,188.0,1892.0,2002.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+mi028-rwl-noaa.txt,mi028,University of Michigan Biological Station Flux Site,Michigan,45.5598,-84.7138,234.0,1913.0,2016.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+mi030-rwl-noaa.txt,mi030,Oxbow,Michigan,42.675565,-86.211856,177.0,1628.0,1847.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+mi034-rwl-noaa.txt,mi034,Huron Mountain Club 1,Michigan,46.8662805,-87.9054635,,,,QURU,Quercus rubra,Quercus,width,EA
+mn032-rwl-noaa.txt,mn032,Duquette General Store,Minnesota,46.3697,-92.5533,349.0,1813.0,2006.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+mo001-rwl-noaa.txt,mo001,Current River Natural Area,Missouri,37.27,-91.27,275.0,1636.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo002-rwl-noaa.txt,mo002,Jack's Fork,Missouri,37.12,-91.5,300.0,1776.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo003-rwl-noaa.txt,mo003,Jack's Fork,Missouri,37.12,-91.5,300.0,1693.0,1981.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo004-rwl-noaa.txt,mo004,Lower Rock Creek,Missouri,37.5,-90.5,300.0,1728.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo005-rwl-noaa.txt,mo005,Lower Rock Creek,Missouri,37.5,-90.5,300.0,1708.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo007-rwl-noaa.txt,mo007,Greasy Creek,Missouri,37.72,-90.2,275.0,1777.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo008-rwl-noaa.txt,mo008,Greasy Creek,Missouri,37.72,-90.2,275.0,1669.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo014-rwl-noaa.txt,mo014,Babler State Park,Missouri,38.62,-90.6947,210.0,1641.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo015-rwl-noaa.txt,mo015,Wegener Woods,Missouri,38.65,-91.5,180.0,1662.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo018-rwl-noaa.txt,mo018,Roaring River,Missouri,36.6,-93.82,425.0,1724.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo021-rwl-noaa.txt,mo021,Little Maries River,Missouri,38.5,-92.12,350.0,1688.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo024-rwl-noaa.txt,mo024,Democrat Ridge,Missouri,37.67,-92.0,350.0,1620.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo027-rwl-noaa.txt,mo027,Hahatonka,Missouri,37.97,-92.75,335.0,1660.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo030-rwl-noaa.txt,mo030,Pomme de Terre,Missouri,38.03,-93.33,245.0,1732.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo033-rwl-noaa.txt,mo033,Clayton Ridge,Missouri,36.68,-92.82,320.0,1696.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo036-rwl-noaa.txt,mo036,Roaring River,Missouri,36.6,-93.82,425.0,1689.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo039-rwl-noaa.txt,mo039,White Ranch State Forest,Missouri,32.5,-91.88,280.0,1664.0,1992.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo040-rwl-noaa.txt,mo040,Mill Mtn (+ VAN K1R K2R:Duvick Jack Fork coll.),Missouri,37.12,-91.2,305.0,1693.0,1992.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+mo044-rwl-noaa.txt,mo044,Current River Natural Area Recollection,Missouri,37.25,-91.27,240.0,1588.0,1992.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo047-rwl-noaa.txt,mo047,Grand River Basin,Missouri,40.08,-93.58,240.0,986.0,2004.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+mo048-rwl-noaa.txt,mo048,Bon Femme Creek,Missouri,38.835,-92.305,190.0,1824.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+mo049-rwl-noaa.txt,mo049,Gans Creek,Missouri,38.875,-92.32,190.0,1897.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+mo050-rwl-noaa.txt,mo050,Current River Natural Area Update 2,Missouri,37.25,-91.27,240.0,1739.0,2003.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo052-rwl-noaa.txt,mo052,Southeastern Missouri,Missouri,37.2,-91.2,220.0,1897.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo053-rwl-noaa.txt,mo053,Southeastern Missouri,Missouri,37.2,-91.2,220.0,1839.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo054-rwl-noaa.txt,mo054,Southeastern Missouri,Missouri,37.2,-91.2,220.0,1895.0,2002.0,QUFA,Quercus falcata Michx.,Quercus,ring width,EA
+mo057-rwl-noaa.txt,mo057,MOFEP Site 1,Missouri,37.17,-91.14,270.0,1901.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo058-rwl-noaa.txt,mo058,MOFEP Site 1,Missouri,37.17,-91.14,270.0,1867.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo060-rwl-noaa.txt,mo060,MOFEP Site 2,Missouri,37.15,-91.14,270.0,1829.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo061-rwl-noaa.txt,mo061,MOFEP Site 3,Missouri,37.15,-91.14,220.0,1907.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo062-rwl-noaa.txt,mo062,MOFEP Site 3,Missouri,37.15,-91.14,220.0,1849.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo063-rwl-noaa.txt,mo063,MOFEP Site 4,Missouri,37.14,-91.08,240.0,1937.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo064-rwl-noaa.txt,mo064,MOFEP Site 4,Missouri,37.14,-91.08,240.0,1877.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo065-rwl-noaa.txt,mo065,MOFEP Site 5,Missouri,37.16,-91.04,240.0,1883.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo066-rwl-noaa.txt,mo066,MOFEP Site 5,Missouri,37.16,-91.04,240.0,1863.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo067-rwl-noaa.txt,mo067,MOFEP Site 6,Missouri,37.18,-91.04,280.0,1895.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo068-rwl-noaa.txt,mo068,MOFEP Site 6,Missouri,37.18,-91.04,280.0,1890.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo069-rwl-noaa.txt,mo069,MOFEP Site 7,Missouri,37.01,-91.2,260.0,1901.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo070-rwl-noaa.txt,mo070,MOFEP Site 7,Missouri,37.01,-91.2,260.0,1875.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo071-rwl-noaa.txt,mo071,MOFEP Site 8,Missouri,37.0,-91.18,260.0,1899.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo072-rwl-noaa.txt,mo072,MOFEP Site 8,Missouri,37.0,-91.18,260.0,1897.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo073-rwl-noaa.txt,mo073,MOFEP Site 9,Missouri,37.07,-91.12,250.0,1891.0,2002.0,QUCO,Quercus coccinea Muenchh.,Quercus,ring width,EA
+mo074-rwl-noaa.txt,mo074,MOFEP Site 9,Missouri,37.07,-91.12,250.0,1869.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+mo076-rwl-noaa.txt,mo076,Baskett Wildlife Area,Missouri,38.75,-92.2,185.0,1887.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+mo077-rwl-noaa.txt,mo077,Missouri,Missouri,40.0,-93.4167,,912.0,2008.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+mo078-rwl-noaa.txt,mo078,Babler State Park,Missouri,38.62,-90.6947,210.0,1641.0,2015.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo080-rwl-noaa.txt,mo080,Missouri Ozark Site Flux Tower,Missouri,38.7441,-92.2,230.0,1907.0,2015.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+mo084-rwl-noaa.txt,mo084,Drury Point,Missouri,36.555385,-93.062955,240.0,1782.0,2013.0,QUST,Quercus stellata Wangenh.,Quercus,width,EA
+nc004-rwl-noaa.txt,nc004,Joyce Kilmer Wilderness,North Carolina,35.22,-83.97,1000.0,1641.0,1983.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nc007-rwl-noaa.txt,nc007,Linville Gorge,North Carolina,35.88,-81.93,1000.0,1617.0,1977.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nc014-rwl-noaa.txt,nc014,Shot Beech Ridge,North Carolina,35.6,-83.42,1372.0,1771.0,1997.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+nc020-rwl-noaa.txt,nc020,Bent Creek Experimental Forest,North Carolina,35.5,-82.625,790.0,1716.0,1996.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+nc021-rwl-noaa.txt,nc021,Bent Creek Experimental Forest,North Carolina,35.5,-82.625,790.0,1733.0,1996.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nc022-rwl-noaa.txt,nc022,Bent Creek Experimental Forest,North Carolina,35.5,-82.625,790.0,1716.0,1996.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+nc023-rwl-noaa.txt,nc023,Lil Scaly Mountain,North Carolina,35.03,-83.26,1280.0,1599.0,2003.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nj001-rwl-noaa.txt,nj001,Hutchenson Forest with Long Cores,New Jersey,40.5,-74.57,50.0,1620.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nj002-rwl-noaa.txt,nj002,Hutchenson Forest,New Jersey,40.5,-74.57,50.0,1674.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+nj006-rwl-noaa.txt,nj006,Uttertown,New Jersey,41.12,-74.47,366.0,1785.0,2001.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+nj007-rwl-noaa.txt,nj007,Uttertown,New Jersey,41.12,-74.47,366.0,1577.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+nj008-rwl-noaa.txt,nj008,Greater Hutchenson Forest Region,New Jersey,40.5,-74.5,,1563.0,1838.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+nj009-rwl-noaa.txt,nj009,Northern New Jersey Region,New Jersey,41.0,-74.5,,1491.0,1737.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ny002-rwl-noaa.txt,ny002,Dark Hollow Trail,New York,41.42,-74.08,200.0,1648.0,1977.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ny003-rwl-noaa.txt,ny003,Mohonk Lake,New York,41.77,-74.18,200.0,1690.0,1973.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ny016-rwl-noaa.txt,ny016,Goose Egg Ridge,New York,43.09,-73.39,366.0,1704.0,2002.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ny017-rwl-noaa.txt,ny017,Goose Egg Ridge,New York,43.09,-73.39,366.0,1666.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ny018-rwl-noaa.txt,ny018,Goose Egg Ridge,New York,43.09,-73.39,366.0,1799.0,2002.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+ny019-rwl-noaa.txt,ny019,"Hunter Island, Bronx",New York,40.96,-73.8,3.0,1773.0,2002.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ny020-rwl-noaa.txt,ny020,Lake George NY,New York,43.7,-73.64,387.0,1836.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+ny022-rwl-noaa.txt,ny022,Lisha Kill,New York,42.98,-74.02,122.0,1816.0,2002.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ny026-rwl-noaa.txt,ny026,Mohonk Preserve,New York,41.798633,-74.11255,220.0,1793.0,2002.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+ny031-rwl-noaa.txt,ny031,Montgomery Place,New York,42.19,-73.98,61.0,1727.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ny032-rwl-noaa.txt,ny032,Montgomery Place,New York,42.19,-73.98,61.0,1787.0,2002.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+ny035-rwl-noaa.txt,ny035,Prospect Mountain,New York,43.43,-73.92,305.0,1659.0,2001.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ny036-rwl-noaa.txt,ny036,Prospect Mountain,New York,43.43,-73.92,305.0,1816.0,2001.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+ny037-rwl-noaa.txt,ny037,Old Maids Woods,New York,42.82,-73.99,107.0,1802.0,2001.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+ny038-rwl-noaa.txt,ny038,Dark Hollow Trail,New York,41.42,-74.08,200.0,1704.0,2001.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+ny039-rwl-noaa.txt,ny039,Middleburgh Oak,New York,42.74,-74.34,366.0,1674.0,2002.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+ny040-rwl-noaa.txt,ny040,Greater Albany Region,New York,42.9,-74.0,,1507.0,1838.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ny041-rwl-noaa.txt,ny041,Mid Hudson Valley Region,New York,41.65,-74.0,,1449.0,1805.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ny044-rwl-noaa.txt,ny044,Mabee Farm,New York,42.8667,-74.0333,78.0,1549.0,1793.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ny046-rwl-noaa.txt,ny046,Crailo House Rensselaer,New York,42.6333,-73.75,5.0,1507.0,1706.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ny053-rwl-noaa.txt,ny053,Hither Woods,New York,41.0194,-72.021,3.0,1737.0,2018.0,QUAL,Quercus alba L.,Quercus,width,EA
+ny054-rwl-noaa.txt,ny054,"Shelter Island, Mashomack Preserve",New York,41.054,-72.291,15.0,1835.0,2002.0,QUST,Quercus stellata Wangenh.,Quercus,width,EA
+ny055-rwl-noaa.txt,ny055,Hither Woods Subset,New York,41.0194,-72.021,3.0,1853.0,2018.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh001-rwl-noaa.txt,oh001,Andrew Johnson Woods,Ohio,40.88,-81.75,200.0,1626.0,1985.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh002-rwl-noaa.txt,oh002,Stebbin's Gulch Holden Arb.,Ohio,41.55,-81.27,200.0,1612.0,1983.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+oh003-rwl-noaa.txt,oh003,Davis Purdue-Glen Helen,Ohio,39.9,-84.4,200.0,1662.0,1985.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh004-rwl-noaa.txt,oh004,Buffalo Beats North  Ridgetop Forest Site,Ohio,39.45,-82.15,314.0,1856.0,1995.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh005-rwl-noaa.txt,oh005,Buffalo Beats North  Clay Lens Prairie Soil,Ohio,39.45,-82.15,314.0,1681.0,1995.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh006-rwl-noaa.txt,oh006,Dysart Woods,Ohio,39.98,-81.0,384.0,1625.0,1998.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh007-rwl-noaa.txt,oh007,Andrew Johnson Woods,Ohio,40.88,-81.75,200.0,1626.0,2012.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh011-rwl-noaa.txt,oh011,Goll Woods,Ohio,41.553988,-84.36205,217.0,1760.0,2016.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh012-rwl-noaa.txt,oh012,Goll Woods,Ohio,41.553988,-84.36205,217.0,1692.0,2016.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+oh015-rwl-noaa.txt,oh015,Johnson Nature Preserve,Ohio,40.88,-81.75,335.0,1790.0,2016.0,QURU,Quercus rubra L.,Quercus,ring width,EA
+oh016-rwl-noaa.txt,oh016,Riddle State Nature Preserve,Ohio,39.349399,-82.072414,288.0,1773.0,2016.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh017-rwl-noaa.txt,oh017,Riddle State Nature Preserve,Ohio,39.349399,-82.072414,288.0,1825.0,2016.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+oh018-rwl-noaa.txt,oh018,Riddle State Nature Preserve,Ohio,39.349399,-82.072414,288.0,1854.0,2016.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+oh023-rwl-noaa.txt,oh023,Secrest Oaks,Ohio,40.777339,-81.915453,340.0,1912.0,2021.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh024-rwl-noaa.txt,oh024,Wooster Memorial Park Oaks,Ohio,40.819532,-82.029782,310.0,1800.0,2020.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh025-rwl-noaa.txt,oh025,Browns Lake Bog,Ohio,40.680632,-82.065495,290.0,1665.0,2017.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh026-rwl-noaa.txt,oh026,College of Wooster,Ohio,40.810863,-81.935627,330.0,1654.0,2003.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh027-rwl-noaa.txt,oh027,Kline Farm,Ohio,40.659604,-81.817718,335.0,1662.0,2008.0,QUAL,Quercus alba L.,Quercus,width,EA
+oh028-rwl-noaa.txt,oh028,Kinney Field Park,Ohio,40.829343,-81.942201,355.0,1820.0,2019.0,QUAL,Quercus alba L.,Quercus,width,EA
+ok001-rwl-noaa.txt,ok001,Neosho River,Oklahoma,36.68,-94.73,275.0,1675.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ok019-rwl-noaa.txt,ok019,McCurtain County,Oklahoma,34.3,-94.65,260.0,1624.0,1982.0,QUST,Quercus stellata Wangenh.,Quercus,ring width,EA
+ok051-rwl-noaa.txt,ok051,Neosho River,Oklahoma,36.68112133333334,-94.74673146666667,277.0,1746.0,2020.0,QUST,Quercus stellata Wangenh.,Quercus,width,EA
+pa006-rwl-noaa.txt,pa006,Fire Tower Road Cook Forest,Pennsylvania,41.32,-79.22,500.0,1660.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+pa009-rwl-noaa.txt,pa009,Otter Creek Natural Area,Pennsylvania,39.88,-76.4,150.0,1631.0,1981.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+pa015-rwl-noaa.txt,pa015,Raystown Lake,Pennsylvania,40.8333,-78.0167,240.0,1808.0,2006.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+pa017-rwl-noaa.txt,pa017,Alan Seeger Natural Area 2,Pennsylvania,40.6955,-77.755,,1828.0,2016.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+ri002-rwl-noaa.txt,ri002,Aquidneck Island (Newport),Rhode Island,41.557,-71.261,64.0,1778.0,1999.0,QUAL,Quercus alba L.,Quercus,width,EA
+sc005-rwl-noaa.txt,sc005,Francis Beidler Swamp,South Carolina,33.18,-80.42,12.0,1639.0,1992.0,QULY,Quercus lyrata Walter,Quercus,ring width,EA
+tn005-rwl-noaa.txt,tn005,Piney Creek Pocket Wilderness,Tennessee,35.7,-84.88,300.0,1651.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+tn008-rwl-noaa.txt,tn008,Norris Dam State Park,Tennessee,36.22,-84.08,220.0,1633.0,1980.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+tn017-rwl-noaa.txt,tn017,Greenbriar,Tennessee,35.7,-83.35,765.0,1735.0,1994.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+tn020-rwl-noaa.txt,tn020,Lynn Hollow,Tennessee,35.62,-85.43,700.0,1743.0,1997.0,QUVE,Quercus velutina Lam.,Quercus,ring width,EA
+tn021-rwl-noaa.txt,tn021,Lynn Hollow,Tennessee,35.62,-85.43,700.0,1750.0,1997.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+va009-rwl-noaa.txt,va009,Blue Ridge Parkway,Virginia,37.55,-79.45,1000.0,1587.0,1982.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+va011-rwl-noaa.txt,va011,Mountain Lake Virginia,Virginia,37.38,-80.5,1000.0,1552.0,1983.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va014-rwl-noaa.txt,va014,Pinnacle Point/Hawksbill Gap,Virginia,38.5,-78.35,1000.0,1612.0,1981.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va016-rwl-noaa.txt,va016,Watch Dog Massenhutten Mountain,Virginia,38.5,-78.35,1000.0,1642.0,1981.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+va017-rwl-noaa.txt,va017,Patty's Oaks Blue Ridge Parkway,Virginia,37.92,-79.8,1000.0,1569.0,1982.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va019-rwl-noaa.txt,va019,Charlottesville Mt. Jefferson (Observatory Hill),Virginia,38.0,-78.42,245.0,1881.0,1993.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+va026-rwl-noaa.txt,va026,Montpelier National Natural Landmark Forest,Virginia,38.2,-78.15,200.0,1713.0,2000.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va027-rwl-noaa.txt,va027,Sweet Briar College Old-Growth White Oak,Virginia,37.55,-79.07,230.0,1749.0,1998.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va028-rwl-noaa.txt,va028,Reynolds Homestead Forest Resources Research Center,Virginia,36.3833,-80.6167,340.0,1821.0,2000.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va029-rwl-noaa.txt,va029,Craig Creek,Virginia,37.35,-80.3667,550.0,1722.0,2001.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va033-rwl-noaa.txt,va033,Gap Mountain,Virginia,37.2833,-80.4667,730.0,1914.0,2005.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va034-rwl-noaa.txt,va034,Sinking Creek Mountain,Virginia,37.2833,-80.2833,800.0,1814.0,2002.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va035-rwl-noaa.txt,va035,Stroubles Creek,Virginia,37.2833,-80.8,600.0,1919.0,2006.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va036-rwl-noaa.txt,va036,Brush Mountain,Virginia,37.2667,-80.4333,800.0,1918.0,2010.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va037-rwl-noaa.txt,va037,Stadium Woods,Virginia,37.222886,-80.219421,636.0,1697.0,2011.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va038-rwl-noaa.txt,va038,Ellett Valley,Virginia,37.184,-80.378,634.0,1891.0,2010.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+va040-rwl-noaa.txt,va040,Price Mountain,Virginia,37.188089,-80.487222,634.0,1821.0,2010.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+va041-rwl-noaa.txt,va041,Rimer Cabin,Virginia,38.45,-79.53,788.0,1675.0,1840.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+va046-rwl-noaa.txt,va046,Corporate Research Center,Virginia,37.201858,-80.413922,647.0,1857.0,2022.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi006-rwl-noaa.txt,wi006,Pleasant Prairie,Wisconsin,42.67,-87.9,217.0,1807.0,2000.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi008-rwl-noaa.txt,wi008,St. Croix River,Wisconsin,45.683,-92.875,240.0,1695.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi009-rwl-noaa.txt,wi009,Clam River,Wisconsin,45.85,-92.36,290.0,1858.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi010-rwl-noaa.txt,wi010,Brule River,Wisconsin,46.7,-91.6,200.0,1909.0,2008.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi015-rwl-noaa.txt,wi015,Aslek Olson Lie House,Wisconsin,42.969,-90.021,357.0,1713.0,1848.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi016-rwl-noaa.txt,wi016,LeBudde,Wisconsin,43.23,-90.081,280.0,1859.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi017-rwl-noaa.txt,wi017,Bohlin Horse Barn,Wisconsin,42.89,-90.64,310.0,1757.0,1854.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi018-rwl-noaa.txt,wi018,Bohlin,Wisconsin,42.895,-90.642,310.0,1769.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi019-rwl-noaa.txt,wi019,Barham,Wisconsin,42.824,-89.929,317.0,1876.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi020-rwl-noaa.txt,wi020,Blackstone Ranch,Wisconsin,42.81,-90.255,278.0,1855.0,2000.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi021-rwl-noaa.txt,wi021,Boettcher,Wisconsin,43.008,-90.297,364.0,1864.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi022-rwl-noaa.txt,wi022,Barry's Tavern,Wisconsin,42.538,-90.241,352.0,1842.0,1934.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi023-rwl-noaa.txt,wi023,Coglan,Wisconsin,43.171,-90.558,238.0,1810.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi024-rwl-noaa.txt,wi024,Claire,Wisconsin,42.684,-90.493,267.0,1860.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi025-rwl-noaa.txt,wi025,Caswick,Wisconsin,42.73,-90.496,263.0,1717.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi026-rwl-noaa.txt,wi026,Czajkowski,Wisconsin,43.091,-91.007,316.0,1760.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi027-rwl-noaa.txt,wi027,Dry Dog Ranch,Wisconsin,43.156,-91.389,280.0,1788.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi028-rwl-noaa.txt,wi028,Duck Egg County Forest,Wisconsin,43.592,-91.017,339.0,1747.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi029-rwl-noaa.txt,wi029,Fernette,Wisconsin,43.023,-90.563,279.0,1796.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi030-rwl-noaa.txt,wi030,Festge County Park,Wisconsin,43.121,-89.688,293.0,1734.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi031-rwl-noaa.txt,wi031,Gratiot Grove,Wisconsin,42.546,-90.224,359.0,1852.0,2012.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi032-rwl-noaa.txt,wi032,Gratiot House,Wisconsin,42.553,-90.23,330.0,1764.0,1851.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi033-rwl-noaa.txt,wi033,Hirsbrunner,Wisconsin,42.735,-90.084,274.0,1853.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi034-rwl-noaa.txt,wi034,Ingersoll,Wisconsin,43.548,-90.604,354.0,1921.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi035-rwl-noaa.txt,wi035,Jablonowski,Wisconsin,43.661,-90.635,352.0,1839.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi036-rwl-noaa.txt,wi036,Jersey Valley County Park,Wisconsin,43.692,-90.798,360.0,1852.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi037-rwl-noaa.txt,wi037,Kindig,Wisconsin,43.276,-90.395,272.0,1811.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi038-rwl-noaa.txt,wi038,Kuenzi,Wisconsin,42.74,-89.87,271.0,1800.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi039-rwl-noaa.txt,wi039,Liebmann,Wisconsin,43.042,-89.86,321.0,1736.0,2013.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi040-rwl-noaa.txt,wi040,Larson,Wisconsin,43.184,-89.775,246.0,1864.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi041-rwl-noaa.txt,wi041,Moody,Wisconsin,42.802,-90.284,304.0,1834.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi042-rwl-noaa.txt,wi042,Mahoney,Wisconsin,42.734,-90.489,299.0,1827.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi043-rwl-noaa.txt,wi043,Mineral Point Brewery,Wisconsin,42.858,-90.177,292.0,1677.0,1852.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi044-rwl-noaa.txt,wi044,Platte Mound Trail,Wisconsin,42.765,-90.406,431.0,1857.0,2012.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi045-rwl-noaa.txt,wi045,Perkins,Wisconsin,42.99,-90.343,363.0,1715.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi046-rwl-noaa.txt,wi046,Pleasant Valley Conservancy,Wisconsin,43.107,-89.81,289.0,1735.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi047-rwl-noaa.txt,wi047,Pavick,Wisconsin,43.516,-90.435,343.0,1909.0,2014.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi048-rwl-noaa.txt,wi048,Richland,Wisconsin,43.415,-90.139,345.0,1763.0,2014.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi049-rwl-noaa.txt,wi049,Roy,Wisconsin,43.075,-90.741,333.0,1762.0,2013.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi050-rwl-noaa.txt,wi050,Kelly,Wisconsin,43.825,-90.83,380.0,1767.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi051-rwl-noaa.txt,wi051,Rudd,Wisconsin,42.783,-89.676,281.0,1765.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi052-rwl-noaa.txt,wi052,Schindler,Wisconsin,42.888,-90.724,282.0,1864.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi053-rwl-noaa.txt,wi053,Shake Rag Alley,Wisconsin,42.861,-90.176,305.0,1751.0,1853.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wi054-rwl-noaa.txt,wi054,Swamplovers,Wisconsin,42.729,-90.499,252.0,1807.0,2012.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wi055-rwl-noaa.txt,wi055,University Wisconsin-Platteville,Wisconsin,42.73,-90.496,266.0,1842.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi056-rwl-noaa.txt,wi056,Wedel,Wisconsin,42.74,-89.856,260.0,1827.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi057-rwl-noaa.txt,wi057,Wisnefske,Wisconsin,42.695,-89.81,270.0,1730.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi058-rwl-noaa.txt,wi058,Weir White Oaks,Wisconsin,42.577,-89.905,258.0,1788.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi059-rwl-noaa.txt,wi059,Yellowstone State Natural Area,Wisconsin,42.772,-89.965,283.0,1831.0,2014.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi060-rwl-noaa.txt,wi060,Yellowstone State Park,Wisconsin,42.76,-89.96,279.0,1775.0,2013.0,QUMA,Quercus macrocarpa Michx.,Quercus,ring width,EA
+wi063-rwl-noaa.txt,wi063,"Washburn, WI",Wisconsin,46.584,-91.317,386.0,1915.0,2023.0,QURU,Quercus rubra L.,Quercus,width,EA
+wv003-rwl-noaa.txt,wv003,Fernow Experimental Forest,West Virginia,39.1,-79.72,740.0,1865.0,1993.0,QUPR,Quercus prinus L.,Quercus,ring width,EA
+wv011-rwl-noaa.txt,wv011,Carnifex Ferry Battlefield State Park,West Virginia,38.2114,-80.9372,470.0,1670.0,2013.0,QUSP,Quercus spp. L.,Quercus,ring width,EA
+wv012-rwl-noaa.txt,wv012,Cooks Mill,West Virginia,37.5452,-80.6866,488.0,1631.0,1867.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv015-rwl-noaa.txt,wv015,The Barracks,West Virginia,37.8,-80.44,628.0,1683.0,1799.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv016-rwl-noaa.txt,wv016,The Barracks Addition,West Virginia,37.8,-80.44,628.0,1698.0,1877.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv017-rwl-noaa.txt,wv017,Caraway Barn,West Virginia,38.04,-80.31,743.0,1682.0,1824.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv018-rwl-noaa.txt,wv018,Caraway House,West Virginia,38.04,-80.31,743.0,1680.0,1804.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv019-rwl-noaa.txt,wv019,Diamond Barn,West Virginia,38.15,-80.2,700.0,1684.0,1786.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv020-rwl-noaa.txt,wv020,James Jarrett House,West Virginia,37.77,-80.63,509.0,1674.0,1792.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv022-rwl-noaa.txt,wv022,Kile Homestead,West Virginia,38.77,-79.28,457.0,1691.0,1833.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv023-rwl-noaa.txt,wv023,Mallow Church,West Virginia,38.77,-79.26,483.0,1586.0,1794.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv024-rwl-noaa.txt,wv024,McCoy Fort,West Virginia,37.99,-80.48,675.0,1684.0,1871.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv025-rwl-noaa.txt,wv025,Mill Point Barn,West Virginia,38.16,-80.18,674.0,1688.0,1851.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv026-rwl-noaa.txt,wv026,Pitsenbarger Barn,West Virginia,38.58,-79.3,824.0,1714.0,1840.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv028-rwl-noaa.txt,wv028,Stump Cabin,West Virginia,38.91,-79.02,317.0,1591.0,1784.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv029-rwl-noaa.txt,wv029,Sydenstricker House,West Virginia,37.74,-80.54,544.0,1690.0,1831.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv030-rwl-noaa.txt,wv030,Whiskey Barn,West Virginia,38.71,-79.31,472.0,1725.0,1844.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv031-rwl-noaa.txt,wv031,Zigafuss House,West Virginia,37.91,-80.62,745.0,1675.0,1874.0,QUAL,Quercus alba L.,Quercus,ring width,EA
+wv032-rwl-noaa.txt,wv032,Meadow River Wetlands,West Virginia,37.94,-80.67,730.0,1876.0,2016.0,QUPA,Quercus palustris Muenchh.,Quercus,ring width,EA

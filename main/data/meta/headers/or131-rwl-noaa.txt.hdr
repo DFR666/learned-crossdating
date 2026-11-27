@@ -1,0 +1,129 @@
+# Andrus - Mt. Richmond - THPL - ITRDB OR131
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38344
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38344.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or131-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or131.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or131.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-07-24
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-07-24
+#--------------------
+# Title
+#   Study_Name: Andrus - Mt. Richmond - THPL - ITRDB OR131
+#--------------------
+# Investigators
+#   Investigators: Andrus, R.A.; Peach, L.R.; Cinquini, A.R.; Mills, B.; Yusi, J.T.; Buhl, C.; Fischer, M.; Goodrich, B.A.; Hulbert, J.M.; Holz, A.; Meddens, A.J.H.; Moffett, K.B.; Ramirez, A.; Adams, H.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Forest Service
+#   Grant: Region 6 Emerging Pests Program 21-CA-11062765-742
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: NIFA McIntire Stennis project 1019284; NIFA postdoctoral award 2022-67012-37200
+#--------------------
+# Site_Information
+#   Site_Name: Mt. Richmond
+#   Location: Oregon
+#   Northernmost_Latitude: 45.4284
+#   Southernmost_Latitude: 45.4284
+#   Easternmost_Longitude: -123.2311
+#   Westernmost_Longitude: -123.2311
+#   Elevation_m: 202
+#--------------------
+# Data_Collection
+#   Collection_Name: OR131
+#   First_Year: 1913
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Thuja plicata Donn ex D. Don
+#   Common_Name: western redcedar
+#   Tree_Species_Code: THPL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MR1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MR20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MR21A_raw	total ring width,,,millimeter,,tree ring,

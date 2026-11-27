@@ -1,0 +1,113 @@
+# Pearl - Mule Slide Reference - ABMA - ITRDB CA742
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/39741
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-39741.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca742-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca742.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca742.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-08-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-08-06
+#--------------------
+# Title
+#   Study_Name: Pearl - Mule Slide Reference - ABMA - ITRDB CA742
+#--------------------
+# Investigators
+#   Investigators: Pearl, Jessie K. (0000-0002-1556-2159); Kelsey, Harvey M. (0000-0001-6284-2658); Angster, Stephen (0000-0001-9250-8415); Caldwell, Dylan; Pryor, Ian (0009-0001-4447-7375); Sherrod, Brian L.(0000-0002-4492-8631)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Latitude bounds: 40.3283, 40.329485
+#--------------------
+# Publication
+#   Authors: Pearl, J.K., H.M. Kelsey, S. Angster, D. Caldwell, I. Pryor, and B.L. Sherrod
+#   Published_Date_or_Year: 2024
+#   Published_Title: Debris avalanches in the northern California Coast Range triggered by plate boundary earthquakes
+#   Journal_Name: Bulletin of the Seismological Society of America
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI: 10.5066/P13TERWP
+#   Full_Citation:
+#   Abstract: Determining the timing and cause for ancient hillslope failures is challenging in the western United States, yet it is critical because it can inform ground-motion estimates for large-togreat earthquakes on plate-boundary faults. We identify two preinstumental debris avalanches (3 × 106 and 4:28 × 106 m3) in the Coast Ranges of northern California. These debris avalanches are well suited for studying the timing (to the exact year) and trigger, as the densely forested landscape enables effective use of dendrochronology and high-resolution radiocarbon to pinpoint the time of failure, and the legacy of landslide studies in the region provides context for evaluating a seismic trigger as the most likely triggering mechanism. Neither of the debris avalanches was triggered by the largest precipitation event of the instrumental record in 1964 C.E., and the two debris avalanche sites are physiographically suited to experience topographic amplification of seismic shaking. Through a suite of geologic and dendrochronologic evidence, we establish the likely time of failure of the two debris avalanches as 1906 C.E. and 933 C.E. The failure of the younger landslide coincides with the 1906 C.E. San Francisco earthquake on the Pacific/North American plate boundary, whereas the older landslide dates to 933 C.E., within the broad age range (850–966 C.E.) of a likely megathrust earthquake on the Cascadia subduction zone as recorded in coastal marshes in Humboldt Bay, California. If the older landslide was triggered by a subduction earthquake, then the precise age of the 933 C.E. debris avalanchewould trimthe uncertainty on a Cascadia subduction zone event from 116 yr to 1 yr. Utilizing debris avalanche records from sites suitable to record seismic shaking improves understanding of plate-boundary earthquake timing and extent of shaking.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Mule Slide Reference
+#   Location: California
+#   Northernmost_Latitude: 40.329
+#   Southernmost_Latitude: 40.329
+#   Easternmost_Longitude: -123.541
+#   Westernmost_Longitude: -123.541
+#   Elevation_m: 1574
+#--------------------
+# Data_Collection
+#   Collection_Name: CA742
+#   First_Year: 1832
+#   Last_Year: 2021
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Abies magnifica A. Murray
+#   Common_Name: California red fir
+#   Tree_Species_Code: ABMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MSF09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF10A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF10A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF10B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF10B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF10B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF10B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MSF13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MSF13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of

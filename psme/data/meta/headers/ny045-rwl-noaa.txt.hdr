@@ -1,0 +1,145 @@
+# Griggs - Four Structures East of Lake Ontario - TSCA - ITRDB NY045
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/18202
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-18202.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny045-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ny045-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ny045.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ny045.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-11-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-11-12
+#--------------------
+# Title
+#   Study_Name: Griggs - Four Structures East of Lake Ontario - TSCA - ITRDB NY045
+#--------------------
+# Investigators
+#   Investigators: Griggs, C.; Wazny, T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:
+# # Archaeology - construction (felling dates)
+# # Cores are stored at:
+# # Cornell Tree Ring Laboratory Archive, Cornell University
+# # Notes:
+# # Most probable source is western Adirondacks; all buildings were constructed 
+# # after the lumber trade began.  Historic dates are from crossdating site 
+# # chronologies with each other and with the Adirondack TSCA and Roaring Brook TSCA chronologies of ER Cook (on ITRDB).  Cook's data sets are from the northeastern Adirondacks, and the statistics between site chronologies (average ~10.00 Student's t-score) are much higher than those between them and the eastern Adirondack chronologies (~5.00 t-scores). 
+# # References:
+# # Spooner House report (ID#102___) available at 
+# # http://dendro.cornell.edu/projects/nena/Spooner.pdf, 
+# # and through the New York State Museum, Albany, NY.  
+# # Reports on the two Ives Houses (ID#s 707___ and 708___) 
+# # and the Chemung Canal Lock #3 (ID# UCCL__) are available upon request. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Four Structures East of Lake Ontario
+#   Location: New York
+#   Northernmost_Latitude: 43.55
+#   Southernmost_Latitude: 43.55
+#   Easternmost_Longitude: -75.6
+#   Westernmost_Longitude: -75.6
+#   Elevation_m: 180
+#--------------------
+# Data_Collection
+#   Collection_Name: NY045
+#   First_Year: 1566
+#   Last_Year: 1832
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 707121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 707121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 707170_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 707170; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 707180_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 707180; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 708011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 708011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 708031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 708031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 708041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 708041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 708051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 708051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 708061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 708061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UCCL01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UCCL01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UCCL09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UCCL09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UCCL10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UCCL10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## UCCL19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: UCCL19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 102041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 102041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	707121_raw	707170_raw	707180_raw	708011_raw	708031_raw	708041_raw	708051_raw	708061_raw	UCCL01_raw	UCCL09_raw	UCCL10_raw	UCCL19_raw	102021_raw	102041_raw
+1566	NA	NA	NA	NA	NA	NA	0.73	NA	NA	NA	NA	NA	NA	NA
+1567	NA	NA	NA	NA	NA	NA	0.81	NA	NA	NA	NA	NA	NA	NA
+1568	NA	NA	NA	NA	NA	NA	0.72	NA	NA	NA	NA	NA	NA	NA
+1569	NA	NA	NA	NA	NA	NA	0.79	NA	NA	NA	NA	NA	NA	NA
+1570	NA	NA	NA	NA	NA	NA	0.76	NA	NA	NA	NA	NA	NA	NA
+1571	NA	NA	NA	NA	NA	NA	0.78	NA	NA	NA	NA	NA	NA	NA
+1572	NA	NA	NA	NA	NA	NA	0.79	NA	NA	NA	NA	NA	NA	NA
+1573	NA	NA	NA	NA	NA	NA	0.67	NA	NA	NA	NA	NA	NA	NA
+1574	NA	NA	NA	NA	NA	NA	1.07	NA	NA	NA	NA	NA	NA	NA
+1575	NA	NA	NA	NA	NA	NA	1.07	NA	NA	NA	NA	NA	NA	NA
+1576	NA	0.93	NA	NA	NA	NA	0.81	1.02	NA	NA	NA	NA	NA	NA
+1577	NA	0.72	NA	NA	NA	NA	0.67	0.78	NA	NA	NA	NA	N

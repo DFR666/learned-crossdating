@@ -1,0 +1,127 @@
+# Thomason - Boen Gulf West - PIEC - ITRDB AR085
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38924
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38924.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar085-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar085.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar085.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2024-01-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2024-01-17
+#--------------------
+# Title
+#   Study_Name: Thomason - Boen Gulf West - PIEC - ITRDB AR085
+#--------------------
+# Investigators
+#   Investigators: Thomason, Willa; Stahle, David W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: UAFACC#=23-203
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Boen Gulf West
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.87673
+#   Southernmost_Latitude: 35.87673
+#   Easternmost_Longitude: -93.40775
+#   Westernmost_Longitude: -93.40775
+#   Elevation_m: 600
+#--------------------
+# Data_Collection
+#   Collection_Name: AR085
+#   First_Year: 1795
+#   Last_Year: 2022
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BGU01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BGU31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BGU32A_raw	total ring width,,,millimeter,,tree ring,,,N,

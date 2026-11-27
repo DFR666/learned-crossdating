@@ -1,0 +1,167 @@
+# Holmes - Donner Summit - PIJE - ITRDB CA074
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3519
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3519.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca074-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca074-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca074.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca074.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1996-05-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1996-05-08
+#--------------------
+# Title
+#   Study_Name: Holmes - Donner Summit - PIJE - ITRDB CA074
+#--------------------
+# Investigators
+#   Investigators: Holmes, R.L.; Adams, R.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Donner Summit
+#   Location: California
+#   Northernmost_Latitude: 39.32
+#   Southernmost_Latitude: 39.32
+#   Easternmost_Longitude: -120.35
+#   Westernmost_Longitude: -120.35
+#   Elevation_m: 2265
+#--------------------
+# Data_Collection
+#   Collection_Name: CA074
+#   First_Year: 1510
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus jeffreyi Balf.
+#   Common_Name: Jeffrey pine
+#   Tree_Species_Code: PIJE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DON06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DON11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DON11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	DON06A_raw	DON06B_raw	DON07A_raw	DON07B_raw	DON08A_raw	DON08B_raw	DON09B_raw	DON10A_raw	DON10B_raw	DON11A_raw	DON11B_raw
+1510	NA	NA	NA	2.29	NA	NA	NA	NA	NA	NA	NA
+1511	NA	NA	NA	3.12	NA	NA	NA	NA	NA	NA	NA
+1512	NA	NA	NA	3.61	NA	NA	NA	NA	NA	NA	NA
+1513	NA	NA	NA	3.37	NA	NA	NA	NA	NA	NA	NA
+1514	NA	NA	NA	2.76	NA	NA	NA	NA	NA	NA	NA
+1515	NA	NA	NA	3.27	NA	NA	NA	NA	NA	NA	NA
+1516	NA	NA	NA	3.46	NA	NA	NA	NA	NA	NA	NA
+1517	NA	NA	NA	3.22	NA	NA	NA	NA	NA	NA	NA
+1518	NA	NA	NA	2.74	NA	NA	NA	NA	NA	NA	NA
+1519	NA	NA	NA	2.22	NA	NA	NA	NA	NA	NA	NA
+1520	NA	NA	NA	2.37	NA	NA	NA	NA	NA	NA	NA
+1521	NA	NA	NA	2.71	NA	NA	NA	NA	NA	NA	NA
+1522	NA	NA	NA	2.18	NA	NA	NA	NA	NA	NA	NA
+1523	NA	NA	NA	1.47	NA	NA	NA	NA	NA	NA	NA
+1524	NA	NA	NA	1.69	NA	NA	NA	NA	NA	NA	NA
+1525	NA	NA	NA	2.08	NA	NA	NA	NA	NA	NA	NA
+1526	NA	NA	NA	1.34	NA	NA	NA	NA	NA	NA	NA
+1527	NA	NA	NA	1.98	NA	NA	NA	NA	NA	NA	NA
+1528	NA	NA	NA	1.99	NA	NA	NA	NA	NA	NA	NA
+1529	NA	NA	NA	1.95	NA	2.91	NA	NA	NA	NA	NA
+1530	NA	NA	NA	1.19	NA	1.9	NA	NA	NA	NA	NA
+1531	NA	NA	NA	1.74	NA	2.58	NA	NA	NA	NA	NA
+1532	NA	NA	NA	1.7	NA	2.17	NA	NA	NA	NA	NA
+1533	NA	NA	NA	0.87	NA	1.96	NA	NA	NA	NA	NA
+1534	NA	NA	NA	2.15	NA	2.51	NA	NA	NA	NA	NA
+1535	NA	NA	NA	1.89	NA	2.07	NA	NA	NA	NA	NA
+1536	NA	NA	NA	1.9	NA	2.95	NA	NA	NA	NA	3.45
+1537	NA	NA	NA	1.21	NA	2.73	NA	NA	NA	NA	3
+1538	NA	NA	NA	1.69	NA	2.65	NA	NA	NA	NA	2.07
+1539	NA	NA	NA	2.94	NA	2.79	NA	NA	NA	NA	3.15
+1540	NA	NA	NA	2.12	NA	2.61	NA	NA	NA	NA	2.42
+1541	NA	NA	NA	1.4	NA	2.51	NA	NA	NA	NA	3.42
+1542	NA	NA	NA	2.13	NA	3.02	NA	NA	NA	NA	3.4
+1543	NA	NA	NA	2.41	NA	2.87	NA	NA	NA	NA	2.88
+1544	NA	NA	NA	2.94	NA	3.84	NA	NA	NA	NA	2.83
+1545	NA	NA	NA	2.3	NA	3.5	NA	NA	NA	NA	2.64
+1546	NA	NA	NA	1.73	NA	1.81	NA	NA	NA	NA	1.52
+1547	NA	NA	NA	2.27	NA	2.59	NA	NA	NA	NA	2.15
+1548	NA	NA	NA	2.32	NA	2.23	NA	NA	NA	NA	2.22
+1549	NA	NA	NA	1.73	NA	2.33	NA	NA	NA	NA	2.54
+1550	NA	NA	2.9	2.12	3.09	3.05	NA	NA	NA	NA	2.56
+1551	NA	NA	3.33	2.34	3.32	2.59	NA	NA	NA	NA	3.36
+1552	NA	NA	2.57	1.98	3.88	3.42	NA	NA	NA	NA	3.04
+1553	NA	NA	2.58	2.03	2.39	2.73	NA	NA	NA	NA	2.53
+1554	NA	NA	1.97	1.4	2.65	2.31	NA	NA	NA	NA	1.7
+1555	NA	NA	2.16	1.19	2.61	2.71	NA	NA	NA	NA	1.92
+1556	NA	NA	2.87	1.53	3.5	2.55	NA	NA	NA	NA	2.19
+1557	NA	NA	1.8	1.02	2.56	2.28	NA	NA	NA	NA	2.2
+1558	NA	NA	2.21	1.95	3.38	2.72	NA	NA	NA	NA	2.68
+1559	NA	NA	1.58	1.96	3.18	2.29	NA	NA	NA	NA	2.76

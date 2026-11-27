@@ -1,0 +1,115 @@
+# Marquardt - Mt. Lemmon 3-needle - PIPO - ITRDB AZ602
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28414
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28414.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az602-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az602-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az602.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az602.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-11-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-11-15
+#--------------------
+# Title
+#   Study_Name: Marquardt - Mt. Lemmon 3-needle - PIPO - ITRDB AZ602
+#--------------------
+# Investigators
+#   Investigators: Marquardt, P.E.; Miranda, B.R.; Telewski, F.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Sky Island Pines, Arizona (USA): 3-needle Pinus ponderosa var. brachyptera. NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Paula E. Marquardt, Brian R. Miranda, Frank W. Telewski
+#   Journal_Name: Forests
+#   Published_Title: Shifts in Climate-Growth Relationships of the Sky Island Pines
+#   Published_Date_or_Year: 2019
+#   Volume: 10
+#   Pages: 
+#   Issue: 11
+#   Report_Number: 
+#   DOI: 10.3390/f10111011
+#   Full_Citation: None
+#   Abstract: Rising temperatures and changes in precipitation may affect plant responses, and mountainous regions in particular are sensitive to the impacts of climate change. The Santa Catalina Mountains, near Tucson, Arizona, USA, are among the best known Madrean Sky Islands, which are defined by pine-oak forests. We compared the sensitivity and temporal stability of climate-growth relationships to quantify the growth responses of sympatric taxa of ponderosa pine to changing climate. Three taxa (three-needle, mixed-needle, and five-needle types) collected from southern slopes of two contact zones (Mt. Lemmon, Mt. Bigelow) were evaluated. Positive climate-growth correlations in these semiarid high-elevation pine forests indicated a seasonal shift from summer- to spring-dominant precipitation since 1950, which is a critical time for reproduction. Mixed- and five-needle types responded to winter precipitation, and growth was reduced for the five-needle type when spring conditions were dry. Growth trends in response to temperature and specific to site were observed, which indicated the climate signal can be weakened when data are combined into a single chronology. Significant fluctuations in temperature-growth correlations since 1950 occurred for all needle types. These results demonstrated a dramatic shift in sensitivity of annual tree growth to the seasonality of the limiting factor, and a climatic trend that increases local moisture stress may impact the stability of climate-growth relationships. Moreover, output from temperature-growth analyses based on ring-width data (for example from semiarid sites) that does not account for positive and negative growth trends may be adversely affected, potentially impacting climate reconstructions.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: USDA Forest Service
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mt. Lemmon
+#   Location: Arizona
+#   Northernmost_Latitude: 32.433619
+#   Southernmost_Latitude: 32.433619
+#   Easternmost_Longitude: -110.790248
+#   Westernmost_Longitude: -110.790248
+#   Elevation_m: 2577
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ602
+#   First_Year: 1907
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MTL054A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL054A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL054AW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL054AW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL054B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL054B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL054BE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL054BE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL195F_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL195F; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL197A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL197A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL197B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL197B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTL197C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTL197C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if

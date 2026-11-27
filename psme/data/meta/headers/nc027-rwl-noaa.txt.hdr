@@ -1,0 +1,118 @@
+# Stahle - Black River Update 2 - TADI - ITRDB NC027
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26896
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26896.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc027-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nc027-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc027.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nc027.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-24
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-24
+#--------------------
+# Title
+#   Study_Name: Stahle - Black River Update 2 - TADI - ITRDB NC027
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Cleaveland, M.K.; Edmondson, J.R.; Griffin, D.(https://orcid.org/0000-0002-1547-3615); Howard, I.M.; Robbins, C.; Stahle, D.K.; Wolff, K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Updated collection of ITRDB ID's NC008 and NC026, extending the record from -604 to 2017 CE NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: DW Stahle, JR Edmondson, IM Howard, CR Robbins, RD Griffin, A Carl, CB Hall, DK Stahle, MCA Torbenson
+#   Journal_Name: Environmental Research Communications
+#   Published_Title: Longevity, climate sensitivity, and conservation status of wetland trees at Black River, North Carolina
+#   Published_Date_or_Year: 2019
+#   Volume: 1
+#   Pages: 
+#   Issue: 4
+#   Report_Number: 
+#   DOI: 10.1088/2515-7620/ab0c4a
+#   Full_Citation: None
+#   Abstract: Bald cypress trees over 2,000-years old have been discovered in the forested wetlands along Black River using dendrochronology and radiocarbon dating. The oldest bald cypress yet documented is at least 2,624-years old, making Taxodium distichum the oldest-known wetland tree species, the oldest living trees in eastern North America, and the fifth oldest known non-clonal tree species on earth. The annual ring-width chronology developed from the ancient Black River bald cypress trees is positively correlated with growing season precipitation totals over the southeastern United States and with atmospheric circulation over the Northern Hemisphere, providing the longest exactly-dated climate proxy yet developed in eastern North America. The Nature Conservancy owns 6,400 ha in their Black River Preserve and the North Carolina legislature is considering establishment of a Black River State Park, but ancient forested wetlands are found along most of this 106 km stream and remain threatened by logging, water pollution, and sea level rise.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: AGS-1266014
+#--------------------
+# Site_Information
+#   Site_Name: Black River North Carolina
+#   Location: North Carolina
+#   Northernmost_Latitude: 34.32
+#   Southernmost_Latitude: 34.32
+#   Easternmost_Longitude: -78.22
+#   Westernmost_Longitude: -78.22
+#   Elevation_m: 2
+#--------------------
+# Data_Collection
+#   Collection_Name: NC027
+#   First_Year: -604
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Taxodium distichum (L.) Rich.
+#   Common_Name: baldcypress
+#   Tree_Species_Code: TADI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BLK02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK06D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK06D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK06E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK06E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK10C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK17C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK17C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BLK18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BLK18A; units are 0.01 mm if end-of-series

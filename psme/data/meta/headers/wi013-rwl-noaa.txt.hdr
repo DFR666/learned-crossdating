@@ -1,0 +1,133 @@
+# Kaiser - Two Creeks - PCMA - ITRDB WI013
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16825
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16825.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi013-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wi013-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi013.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi013.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-06-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-06-10
+#--------------------
+# Title
+#   Study_Name: Kaiser - Two Creeks - PCMA - ITRDB WI013
+#--------------------
+# Investigators
+#   Investigators: Kaiser, F.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collection purpose: 
+# # Determination of Two Creeks Insterstadial, meltwater event
+# # 
+# # Cores are stored at: 
+# # WSL
+# # 
+# # Notes: 
+# # Older Dryas/early Alleroed, cal. 12000-11750 BP
+# # Formerly Two Creeks (TC)
+# # 
+# # References:
+# # Kaiser K.F.(1994) 
+# # Two Creeks Interstadial dated through dendrochronology and AMS, 
+# # QR 42, 288-298.; 
+# # Kaiser, K.F. (1993): Beitrage zur Klimageschichte 
+# # vom spaten Hochglazial bis ins fruhe Holozan ... 
+# # Ziegler Druck- und Verlags-AG, Winterthur. 203p. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Klaus Felix Kaiser
+#   Journal_Name: Quaternary Research
+#   Published_Title: Two Creeks Interstade Dated through Dendrochronology and AMS
+#   Published_Date_or_Year: 1994
+#   Volume: 42
+#   Pages: 288-298
+#   Issue: 3
+#   Report_Number: 
+#   DOI: 10.1006/qres.1994.1079
+#   Full_Citation: None
+#   Abstract: Dendrochronological analysis of fossil wood from Two Creeks, Wisconsin, reveals that the Two Creekan Intetstade lasted at least 252 yr. The sites crossdated by tree rings cover an area of about 970 km2. AMS determinations from the beginning and end of the chronology open a 14 C time window for the episode from 12,050 to 11,750 yr B.P. The interval is contemporaneous with the Older Dryas in northern Europe. The development of a forest covering at least 970 km2 on the western shore of Lake Michigan indicates a water level about as low as in modern times. Glacier retreat must have opened drainage channels either through the Straits of Mackinac or via the Indian River Plateau into the eastern lakes. The beginning of the tree-ring chronology coincides with the peak of meltwater pulse 1A at 12,000 yr B.P. Increased amounts of meltwater seem to have disturbed the heat exchange between the waters and the atmosphere in the North Atlantic off the Gulf of St. Lawrence or affected the d18O-ratio of the evaporation, causing the climatic or isotopic reversal of the Older Dryas in Greenland and northern Europe.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Two Creeks
+#   Location: Wisconsin
+#   Northernmost_Latitude: 44.3067
+#   Southernmost_Latitude: 44.3067
+#   Easternmost_Longitude: -87.5283
+#   Westernmost_Longitude: -87.5283
+#   Elevation_m: 630
+#--------------------
+# Data_Collection
+#   Collection_Name: WI013
+#   First_Year: 12000
+#   Last_Year: 11750
+#   Time_Unit: cal yr BP
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TC84_54_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC84_54; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_78_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_78; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_85_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_85; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_301_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_301; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC84_131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC84_131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_96_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_96; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_99_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_99; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_91_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_91; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_50_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_50; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_70_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_70; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC84_48_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC84_48; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_31_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TC80_31; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TC80_32_raw	total ring width,,,millimeter,,tree ring,,,N,

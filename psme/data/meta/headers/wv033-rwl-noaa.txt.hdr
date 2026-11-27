@@ -1,0 +1,127 @@
+# Saladyga - Wall Fork, Kanawha State Forest - PIEC - ITRDB WV033
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36274
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36274.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv033-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv033-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv033.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv033.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-04-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-04-12
+#--------------------
+# Title
+#   Study_Name: Saladyga - Wall Fork, Kanawha State Forest - PIEC - ITRDB WV033
+#--------------------
+# Investigators
+#   Investigators: Saladyga, T.(https://orcid.org/0000-0002-6304-4428); Palmquist, K.A.(https://orcid.org/0000-0001-7665-4105); Bacon, C.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-05-31.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wall Fork - Kanawha State Forest - WV033
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.25
+#   Southernmost_Latitude: 38.25
+#   Easternmost_Longitude: -81.63
+#   Westernmost_Longitude: -81.63
+#   Elevation_m: None
+#--------------------
+# Data_Collection
+#   Collection_Name: WV033
+#   First_Year: 1836
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WF01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WF17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WF18A_raw	total ring width,,,millimeter,,tree ring,,,N,T

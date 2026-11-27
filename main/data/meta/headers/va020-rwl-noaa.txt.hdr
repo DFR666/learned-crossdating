@@ -1,0 +1,126 @@
+# Sutherland - Brush Mtn. Jefferson National Forest - PIPU - ITRDB VA020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3679
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3679.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va020-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va020-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Sutherland - Brush Mtn. Jefferson National Forest - PIPU - ITRDB VA020
+#--------------------
+# Investigators
+#   Investigators: Sutherland, E.K.; Grissino-Mayer, H.D.; Woodhouse, C.A.(https://orcid.org/0000-0003-0545-9753)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Brush Mountain Jefferson National Forest
+#   Location: Virginia
+#   Northernmost_Latitude: 37.25
+#   Southernmost_Latitude: 37.25
+#   Easternmost_Longitude: -80.38
+#   Westernmost_Longitude: -80.38
+#   Elevation_m: 823
+#--------------------
+# Data_Collection
+#   Collection_Name: VA020
+#   First_Year: 1822
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus pungens Lamb.
+#   Common_Name: Table Mountain pine
+#   Tree_Species_Code: PIPU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BR1011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1063_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1063; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR1112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR1112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR3011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR3011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR3012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR3012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BR3021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BR3021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-ser

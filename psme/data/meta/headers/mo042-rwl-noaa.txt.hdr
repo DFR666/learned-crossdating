@@ -1,0 +1,127 @@
+# Stahle - Lower Current River - JUVI - ITRDB MO042
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4889
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4889.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo042-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo042-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo042.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo042.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stahle - Lower Current River - JUVI - ITRDB MO042
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Guyette, R.P.; Therrell, M.D.; Cleaveland, M.K.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Lower Current River
+#   Location: Missouri
+#   Northernmost_Latitude: 37.1
+#   Southernmost_Latitude: 37.1
+#   Easternmost_Longitude: -91.05
+#   Westernmost_Longitude: -91.05
+#   Elevation_m: 183
+#--------------------
+# Data_Collection
+#   Collection_Name: MO042
+#   First_Year: 1391
+#   Last_Year: 1991
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juniperus virginiana L.
+#   Common_Name: eastern red-cedar
+#   Tree_Species_Code: JUVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LCR01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LCR26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LCR26A;

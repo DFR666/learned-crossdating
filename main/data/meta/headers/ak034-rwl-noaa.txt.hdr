@@ -1,0 +1,128 @@
+# Lloyd - Fox River Bank - PCGL - ITRDB AK034
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3889
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3889.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak034-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak034-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak034.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak034.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-07-23
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-07-23
+#--------------------
+# Title
+#   Study_Name: Lloyd - Fox River Bank - PCGL - ITRDB AK034
+#--------------------
+# Investigators
+#   Investigators: Lloyd, A.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Fox River Bank
+#   Location: Alaska
+#   Northernmost_Latitude: 64.82
+#   Southernmost_Latitude: 64.82
+#   Easternmost_Longitude: -163.7
+#   Westernmost_Longitude: -163.7
+#   Elevation_m: 61
+#--------------------
+# Data_Collection
+#   Collection_Name: AK034
+#   First_Year: 1795
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B5B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B5B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B9B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B9B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B20_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B20; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B21_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B21; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B23_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B23; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B25_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B25; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B26_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B26; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B29_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B29; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B8A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B8A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B17_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B17; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B27_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B27; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B30_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B30; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B31_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B31; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## B6RE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: B6RE; units are 0.01 mm if end-of-series marker is 999 an

@@ -1,0 +1,127 @@
+# Knapp - Ferry Landing Research Natural Area - PSME - ITRDB MT129
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17256
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17256.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt129-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt129-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt129.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt129.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-09-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-09-11
+#--------------------
+# Title
+#   Study_Name: Knapp - Ferry Landing Research Natural Area - PSME - ITRDB MT129
+#--------------------
+# Investigators
+#   Investigators: Knapp, P.A.(https://orcid.org/0000-0002-0783-7933); Soulé, P.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Ferry Landing Research Natural Area
+#   Location: Montana
+#   Northernmost_Latitude: 47.3333
+#   Southernmost_Latitude: 47.3333
+#   Easternmost_Longitude: -114.8667
+#   Westernmost_Longitude: -114.8667
+#   Elevation_m: 1340
+#--------------------
+# Data_Collection
+#   Collection_Name: MT129
+#   First_Year: 1690
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## FLD01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD13C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD13C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: FLD16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## FLD16B_raw	total ring width,,,millimeter,,tree ring,,,

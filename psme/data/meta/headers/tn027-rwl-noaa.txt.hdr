@@ -1,0 +1,129 @@
+# Stahle - Porter's Creek - LITU - ITRDB TN027
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4925
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4925.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn027-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tn027-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn027.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tn027.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Porter's Creek - LITU - ITRDB TN027
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Porter's Creek
+#   Location: Tennessee
+#   Northernmost_Latitude: 35.67
+#   Southernmost_Latitude: 35.67
+#   Easternmost_Longitude: -82.38
+#   Westernmost_Longitude: -82.38
+#   Elevation_m: 1005
+#--------------------
+# Data_Collection
+#   Collection_Name: TN027
+#   First_Year: 1698
+#   Last_Year: 1997
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## POR21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR29B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR29B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR41A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR41A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR41B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR41B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR44A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR44A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR44B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR44B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR46A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR46A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR46B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR46B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR47A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR47A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## POR47B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: POR47B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	POR21A_raw	POR21B_raw	POR22A_raw	POR22B_raw	POR23A_raw	POR23B_raw	POR24A_raw	POR24B_raw	POR25A_raw	POR25B_raw	POR26B_raw	POR27A_raw	POR27B_raw	POR29B_raw	POR30A_raw	POR41A_raw	POR41B_raw	POR44A_raw	POR44B_raw	POR46A_raw	POR46B_raw	POR

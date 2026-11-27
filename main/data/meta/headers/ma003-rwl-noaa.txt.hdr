@@ -1,0 +1,127 @@
+# Krusic - Boston Archaeological Timbers - QUSP - ITRDB MA003
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3767
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3767.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma003-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ma003-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma003.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ma003.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-12
+#--------------------
+# Title
+#   Study_Name: Krusic - Boston Archaeological Timbers - QUSP - ITRDB MA003
+#--------------------
+# Investigators
+#   Investigators: Krusic, P.J.; Cook, E.R.(https://orcid.org/0000-0001-7478-4176); Grady, A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Boston Archaeological Timbers
+#   Location: Massachusetts
+#   Northernmost_Latitude: 42.3
+#   Southernmost_Latitude: 42.3
+#   Easternmost_Longitude: -71.07
+#   Westernmost_Longitude: -71.07
+#   Elevation_m: 15
+#--------------------
+# Data_Collection
+#   Collection_Name: MA003
+#   First_Year: 1578
+#   Last_Year: 1785
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RCC01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCC01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCC08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCC08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RHM09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RHM09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HH10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HH10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NPC08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NPC08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-seri

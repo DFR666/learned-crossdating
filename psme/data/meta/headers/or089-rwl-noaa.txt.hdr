@@ -1,0 +1,127 @@
+# Knapp - The Island Natural Research Area - JUOC - ITRDB OR089
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/6127
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-6127.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or089-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or089-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or089.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or089.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2008-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2008-10-30
+#--------------------
+# Title
+#   Study_Name: Knapp - The Island Natural Research Area - JUOC - ITRDB OR089
+#--------------------
+# Investigators
+#   Investigators: Knapp, P.A.(https://orcid.org/0000-0002-0783-7933); Soulé, P.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: The Island Natural Research Area
+#   Location: Oregon
+#   Northernmost_Latitude: 44.57
+#   Southernmost_Latitude: 44.57
+#   Easternmost_Longitude: -121.27
+#   Westernmost_Longitude: -121.27
+#   Elevation_m: 730
+#--------------------
+# Data_Collection
+#   Collection_Name: OR089
+#   First_Year: 1733
+#   Last_Year: 1996
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juniperus occidentalis Hook.
+#   Common_Name: western juniper
+#   Tree_Species_Code: JUOC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## IRN1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN1B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN1B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN38A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN38A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN65B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN65B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN67A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN67A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN67B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN67B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN78A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN78A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN80A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN80A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN80B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN80B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN83A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN83A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN83B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN83B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN84A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN84A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN88B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN88B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN106B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN106B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN108A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN108A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN108B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN108B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN109B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN109B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN110A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN110A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN110B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN110B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN111A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN111A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN111B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN111B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN112B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN112B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN112C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: IRN112C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## IRN113A_r

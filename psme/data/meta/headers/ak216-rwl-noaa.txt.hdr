@@ -1,0 +1,129 @@
+# Wiles - Hamilton Grove - THPL - ITRDB AK216
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44483
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44483.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak216-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak216.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak216.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-03-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-03-03
+#--------------------
+# Title
+#   Study_Name: Wiles - Hamilton Grove - THPL - ITRDB AK216
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.; Wiesenberg, N.; Zhao, W.; Hinkley, L.; Kake AYS
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Kake Alaskan Youth Stewards were part of collection team
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Hamilton Grove
+#   Location: Alaska
+#   Northernmost_Latitude: 56.881
+#   Southernmost_Latitude: 56.881
+#   Easternmost_Longitude: -133.628
+#   Westernmost_Longitude: -133.628
+#   Elevation_m: 110
+#--------------------
+# Data_Collection
+#   Collection_Name: AK216
+#   First_Year: 1621
+#   Last_Year: 2021
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Thuja plicata Donn ex D. Don
+#   Common_Name: western redcedar
+#   Tree_Species_Code: THPL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HRC01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HRC14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HRC14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HRC01A_raw	HRC01B_raw	HRC02_raw	HRC03A_raw	HRC03B_raw	HRC04A_raw	HRC04B_raw	HRC05A_raw	HRC05B_raw	HRC06A_raw	HRC06

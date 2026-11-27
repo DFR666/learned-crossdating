@@ -1,0 +1,116 @@
+# Nolin - Antora Peak South - PIAR - ITRDB CO701
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# Data License: CC 0
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/45302
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-45302.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co701-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co701.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co701.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-08-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-08-11
+#--------------------
+# Title
+#   Study_Name: Nolin - Antora Peak South - PIAR - ITRDB CO701
+#--------------------
+# Investigators
+#   Investigators: Nolin, Alexandre F.; Tintor, Will L.; Woodhouse, Connie A.; Routson, Cody C.; Losleben, Mark
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Tree-ring sites are located within high-elevation treeline forests of the southern Colorado Rocky Mountains, in the vicinity of Antora Peak. The precise geographic coordinates of the sites have not been disclosed in accordance with US Forest Service efforts to protect these unique trees. 
+#--------------------
+# Publication
+#   Authors: Alexandre F. Nolin, Connie A. Woodhouse, Cody C. Routson
+#   Published_Date_or_Year: 2026
+#   Published_Title: A 2,623-Year Temperature Reconstruction from the Colorado Rocky Mountains Reveals Warm and Cool Droughts
+#   Journal_Name: Proceedings of the National Academy of Sciences (PNAS)
+#   Volume: 123
+#   Edition: 
+#   Issue: 41
+#   Pages: 
+#   Report_Number: e2612779123
+#   DOI: 10.1073/pnas.2612779123
+#   Online_Resource: 
+#   Full_Citation: 
+#   Abstract: Recent hydrological drought in the US Southwest has occurred under exceptional warming, intensifying water deficits in the Colorado River and Rio Grande basins. Yet the long-term role of temperature in modulating severe and persistent droughts remains poorly understood because regional temperature reconstructions are scarce. We present a 2,623-year June–September minimum temperature reconstruction from the southern Colorado Rocky Mountains based on Pinus aristata tree rings, spanning 600 BCE to 2022 CE. The reconstruction reveals decadal-to-multidecadal variability but limited expression of sustained hemispheric climate phases. In contrast, late 20th and early 21st century warming is unprecedented in magnitude, persistence, and spatial coherence across western North America. By pairing this reconstruction with a continuous 2,000-year reconstruction of upper Colorado River streamflow, we evaluate temperature conditions during major droughts. The most severe and persistent drought of the Common Era, during the 2nd century CE, developed under a persistent cool anomaly, indicating that extreme hydrologic deficit can arise from precipitation forcing alone. Over the last two millennia, warm droughts were more frequent than cool droughts (56% vs 44%), but both produced comparable cumulative flow deficits. In contrast to the conventional characterization of droughts as hot and dry, these findings demonstrate that extreme droughts developed under both cool and warm regimes and suggest that natural climate variability in this region can produce extremely persistent drought without the added influence of anthropogenic warming.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 1702271, 2202400, 2202406
+#--------------------
+# Site_Information
+#   Site_Name: Antora Peak South
+#   Location: Colorado
+#   Northernmost_Latitude: 38
+#   Southernmost_Latitude: 38
+#   Easternmost_Longitude: -106
+#   Westernmost_Longitude: -106
+#   Elevation_m: 4000
+#--------------------
+# Data_Collection
+#   Collection_Name: CO701
+#   First_Year: -1072
+#   Last_Year: 2022
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus aristata Engelm.
+#   Common_Name: Rocky Mountain bristlecone pine
+#   Tree_Species_Code: PIAR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 001A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 001A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 001A1b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 001A1b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 001A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 001A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 001A2b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 001A2b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 002A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 002A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 003A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 003A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 004A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 004A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 004A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 004A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 005B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 005B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 005B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 005B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 005B3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 005B3; units are 0.01 mm if end-of-series marker

@@ -1,0 +1,138 @@
+# de Graauw - Rimer Cabin - QUAL - ITRDB VA041
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28230
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28230.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va041-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va041-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va041.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va041.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - Rimer Cabin - QUAL - ITRDB VA041
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log building (Rimer Cabin; RC). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rimer Cabin
+#   Location: Virginia
+#   Northernmost_Latitude: 38.45
+#   Southernmost_Latitude: 38.45
+#   Easternmost_Longitude: -79.53
+#   Westernmost_Longitude: -79.53
+#   Elevation_m: 788
+#--------------------
+# Data_Collection
+#   Collection_Name: VA041
+#   First_Year: 1675
+#   Last_Year: 1840
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RCW104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCW104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCE210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCE210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCE106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCE106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCW210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCW210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCE103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCE103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCS210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCS210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCE209A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCE209A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCS105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCS105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCS103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCS103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCN104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCN104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCE104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCE104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCN211A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCN211A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCS209A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCS209A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCN105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCN105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCN209A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCN209A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCW208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCW208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	RCW104A_raw	RCE210A_raw	RCE106A_raw	RCW210A_raw	RCE103A_raw	RCS210A_raw	RCE209A_raw	RCS105A_raw	RCS103A_raw	RCN104A_raw	RCE104A_raw	RCN211A_raw	RCS209A_raw	RCN105A_raw	RCN209A_raw	RCW208A_raw
+1675	NA	NA	NA	NA	NA	0.504	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1676	NA	NA	NA	NA	NA	0.805	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1677	NA	NA	NA	NA	NA	0.865	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1678	NA	NA	NA	NA	NA	0.905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1679	NA	NA	0.837	NA	NA	0.846	NA	NA	NA	0.901	NA	NA	NA	NA	NA	NA
+1680	NA	NA	1.024	NA	NA	1.333	NA	NA	NA	1.289	NA	NA	NA	NA	NA	NA
+1681	NA	NA	0.808	NA	NA	0.818	NA	NA	NA	0.791	NA	NA	NA	NA	NA	NA
+1682	NA	NA	1.048	NA	NA	1.27	NA	NA	NA	0.908	NA	NA	NA	NA	NA	NA
+1683	NA	NA	1.156	NA	NA	2.063	NA	NA	NA	1.431	NA	NA	NA	NA	NA	NA
+1684	NA	NA	1.524	NA	NA	1.43	NA	NA	NA	1.361	NA	NA	NA	NA	NA	NA
+1685	NA	NA	1.179	NA	NA	1.037	NA	NA	NA	1.167	NA	NA	NA	1.188	NA	NA
+1686	NA	NA	1.433	NA	NA	1.247	NA	NA	NA	1.252	NA	NA	NA	1.727	NA	NA
+1687	NA	NA	1.321	NA	NA	1.094	NA	NA	NA	0.814	NA	NA	0.726	1.308	0.835	NA
+1688	NA	NA	0.807	NA	NA	1.025	NA	NA	NA	0.887	NA	NA	0.634	1.074	0.715	NA
+1689	NA	NA	1.534	NA	NA	0.707	NA	NA	NA	1.143	NA	NA	0.962	1.386	1.205	NA
+1690	NA	NA	0.794	NA	NA	0.

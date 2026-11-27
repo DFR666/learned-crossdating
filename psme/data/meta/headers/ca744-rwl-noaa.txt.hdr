@@ -1,0 +1,136 @@
+# Birch - Golden Trout Wilderness - PIPO - ITRDB CA744
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/40660
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-40660.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca744-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca744.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca744.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-01-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-01-21
+#--------------------
+# Title
+#   Study_Name: Birch - Golden Trout Wilderness - PIPO - ITRDB CA744
+#--------------------
+# Investigators
+#   Investigators: Birch, Joseph. D. (0000-0001-8644-7345); Miesel, Jessica R. (0000-0001-7446-464X); Dickinson, Matthew B. (0000-0003-3635-1219)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Sampled from mature, live Pinus ponderosa on a slope above the Little Kern River. Despite being nominally outside of the 2011 Lion fire footprint (WGIS 2025) , several trees had evidence of having been burned in that fire (partial fire scars in 2011 with charcoal evident). Sampled in May of 2024. Site bounding box: 36.26429-36.26415 N, 118.51836-118.51886 W
+#---------------------------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: Joint Fire Science Progam
+#   Grant: BLM-JFSP-2023-000217
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: California Department of Forestry and Fire Protection
+#   Grant:  8GG19804, 8GG21817
+#--------------------
+# Site_Information
+#   Site_Name: Golden Trout Wilderness
+#   Location: California
+#   Northernmost_Latitude: 36.26422
+#   Southernmost_Latitude: 36.26422
+#   Easternmost_Longitude: -118.51861
+#   Westernmost_Longitude: -118.51861
+#   Elevation_m: 1959
+#--------------------
+# Data_Collection
+#   Collection_Name: CA744
+#   First_Year: 1776
+#   Last_Year: 2023
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PL11_09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PL11_06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PL11_06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	PL11_09_raw	PL11_07_raw	PL11_16_raw	PL11_10_raw	PL11_02_raw	PL11_04_raw	PL11_15_raw	PL11_03_raw	PL11_13_raw	PL11_01_raw	PL11_14_raw	PL11_05_raw	PL11_11_raw	PL11_08_raw	PL11_12_raw	PL11_06_raw
+1776	NA	NA	NA	NA	NA	NA	NA	NA	0.498	NA	NA	NA	NA	NA	NA	NA
+1777	NA	NA	NA	NA	NA	NA	NA	NA	0.484	NA	NA	NA	NA	NA	NA	NA
+1778	NA	NA	NA	NA	NA	NA	NA	NA	1.08	NA	NA	NA	NA	NA	NA	NA
+1779	NA	NA	NA	NA	NA	NA	NA	NA	1.512	NA	NA	NA	NA	NA	NA	NA
+1780	NA	NA	NA	NA	NA	NA	NA	NA	0.913	NA	NA	NA	NA	NA	NA	NA
+1781	NA	NA	NA	NA	NA	NA	NA	NA	0.824	NA	NA	NA	NA	NA	NA	NA
+1782	NA	NA	NA	NA	NA	NA	NA	NA	0.581	NA	NA	NA	NA	NA	NA	NA
+1783	NA	NA	NA	NA	NA	NA	NA	NA	0.807	NA	NA	NA	NA	NA	NA	NA
+1784	NA	NA	NA	NA	NA	NA	NA	NA	1.214	NA	NA	NA	NA	NA	NA	NA
+1785	NA	NA	NA	NA	NA	NA	NA	NA	1.625	NA	NA	NA	NA	NA	NA	NA
+1786	NA	NA	NA	NA	NA	NA	NA	NA	1.398	NA	NA	NA	NA	NA	NA	N

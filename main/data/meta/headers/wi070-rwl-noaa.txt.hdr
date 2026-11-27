@@ -1,0 +1,128 @@
+# Trumper - Bagley Bottoms - ACSA - ITRDB WI070
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44690
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44690.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi070-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi070.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi070.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-05-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-05-11
+#--------------------
+# Title
+#   Study_Name: Trumper - Bagley Bottoms - ACSA - ITRDB WI070
+#--------------------
+# Investigators
+#   Investigators: Trumper, Matthew L.; Voth Rurup, Lydia; Griffin, Daniel; Crawford, Daniel J.; Toczydlowski, Alan; Nielsen, Daniel M.; Meier, Andrew R.; Van Appledorn, Molly; Windmuller-Campione, Marcella
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Trumper et al. (2026) Meticulous crossdating for silver maple chronology development in the Upper Mississippi River floodplain. In Review
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Geological Survey (USGS) Midwest Climate Adaptation Science Center
+#   Grant: G22AC004300 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Army Corps of Engineers
+#   Grant: Upper Mississippi River Restoration Program
+#--------------------
+# Site_Information
+#   Site_Name: Bagley Bottoms
+#   Location: Wisconsin
+#   Northernmost_Latitude: 42.892
+#   Southernmost_Latitude: 42.892
+#   Easternmost_Longitude: -91.106
+#   Westernmost_Longitude: -91.106
+#   Elevation_m: 189
+#--------------------
+# Data_Collection
+#   Collection_Name: WI070
+#   First_Year: 1928
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Acer saccharinum L.
+#   Common_Name: silver maple
+#   Tree_Species_Code: ACSA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BB0102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0102B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0102B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0105B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0105B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0106A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0106A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0106B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0106B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0107A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0107A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0107B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0107B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0108A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0108A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0108B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0108B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0109A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0109A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0203B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0203B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0205B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0205B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0206A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0206A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0206B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0206B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0207A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0207A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0207B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0207B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0208B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0208B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0208C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BB0208C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BB0209A_raw	total

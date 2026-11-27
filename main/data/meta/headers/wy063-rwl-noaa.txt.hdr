@@ -1,0 +1,127 @@
+# Wise - East Table Creek - PSME - ITRDB WY063
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27626
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27626.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy063-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wy063-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy063.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy063.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Wise - East Table Creek - PSME - ITRDB WY063
+#--------------------
+# Investigators
+#   Investigators: Wise, E.K.; Knight, T.A.; Bigio, E.R.(https://orcid.org/0000-0002-6530-9493)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: East Table Creek
+#   Location: Wyoming
+#   Northernmost_Latitude: 43.23
+#   Southernmost_Latitude: 43.23
+#   Easternmost_Longitude: -110.8
+#   Westernmost_Longitude: -110.8
+#   Elevation_m: 2100
+#--------------------
+# Data_Collection
+#   Collection_Name: WY063
+#   First_Year: 1558
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ETC23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC28B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC28B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC20E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC20E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ETC22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ETC22A; units are 0.01 mm if end-of-series

@@ -1,0 +1,140 @@
+# King - Cooking Hillside - PICO - ITRDB  WY035
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8519
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8519.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy035-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wy035-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy035.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy035.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-02
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-02
+#--------------------
+# Title
+#   Study_Name: King - Cooking Hillside - PICO - ITRDB  WY035
+#--------------------
+# Investigators
+#   Investigators: King, J.C.; Evans, W.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Cooking Hillside
+#   Location: Wyoming
+#   Northernmost_Latitude: 44.62
+#   Southernmost_Latitude: 44.62
+#   Easternmost_Longitude: -110.43
+#   Westernmost_Longitude: -110.43
+#   Elevation_m: 2400
+#--------------------
+# Data_Collection
+#   Collection_Name: WY035
+#   First_Year: 1900
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus contorta Douglas ex Loudon
+#   Common_Name: lodgepole pine
+#   Tree_Species_Code: PICO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ref101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref103_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref103; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref104_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref104; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref105_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref105; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref106_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref106; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref108_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref108; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref109_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref109; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref110_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref110; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref113_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref113; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref114_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref114; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref115_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref115; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref116_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref116; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref117_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref117; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref120_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref120; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ref122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ref122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ref101_raw	ref102_raw	ref103_raw	ref104_raw	ref105_raw	ref106_raw	ref108_raw	ref109_raw	ref110_raw	ref113_raw	ref114_raw	ref115_raw	ref116_raw	ref117_raw	ref120_raw	ref121_raw	ref122_raw
+1900	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.014	1.712	2.033	NA	NA	NA	NA
+1901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	3.116	2.191	1.628	NA	NA	NA	NA
+1902	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.499	1.806	1.237	NA	NA	NA	NA
+1903	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.95	1.615	1.719	NA	NA	NA	NA
+1904	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.298	1.478	1.499	NA	NA	NA	NA
+1905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.185	1.892	1.409	NA	NA	NA	NA
+1906	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.961	1.857	1.316	NA	NA	NA	NA
+1907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.79	1.414	1.863	NA	NA	NA	NA
+1908	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.507	1.928	1.922	NA	NA	NA	NA
+1909	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.854	1.732	1.152	NA	NA	NA	NA
+1910	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.712	1.516	1.101	NA	NA	NA	NA
+1911	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.328	1.801	1.065	NA	NA	NA	NA
+1912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.066	2.044	1.349	NA	NA	NA	NA
+1913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.075	2.587	1.374	NA	NA	NA	NA
+1914	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.888	1.664	1.106	NA	NA	NA	NA
+1915	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.461	1.8	1.43	NA	NA	NA	NA
+1916	NA	NA	NA	NA	

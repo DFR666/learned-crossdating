@@ -1,0 +1,119 @@
+# Stahle - Mancos River - PSME - ITRDB CO651
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/19079
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-19079.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co651-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co651-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co651.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co651.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-07-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-07-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Mancos River - PSME - ITRDB CO651
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Edmondson, J.R.; Burns, J.N.; Stahle, D.K.; Kvamme, E.; LeQuesne, C.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Stahle, D.W., J.R. Edmondson, J.N. Burns, D.K. Stahle, D.J. Burnette, E. Kvamme, C. Lequesne, and M.D. Therrell 
+#   Journal_Name: Tree-Ring Research
+#   Published_Title: Bridging the Gap with Subfossil Douglas-fir at Mesa Verde, Colorado
+#   Published_Date_or_Year: 2015
+#   Volume: 71
+#   Pages: 53-66
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.3959/1536-1098-71.2.53
+#   Full_Citation: None
+#   Abstract: Old Rocky Mountain Douglas-fir (Pseudotsuga menziesii) trees and remnant "subfossil" logs have been found on the outcrop of a mafic igneous intrusion above the Mancos River Valley near Mesa Verde National Park. These trees and logs have been used to develop earlywood (EW), latewood (LW), and total ring width (TRW) chronologies dating from AD 722-2011. The new chronologies include good series replication during the former chronological "gap" from AD 1250 to 1400, which was so problematic for the initial development of the "Central Pueblo" chronology by A. E. Douglas. Discrete reconstructions of the cool-season (September-May) and early warm-season (June-July) moisture balance for Mesa Verde have been derived from the EW and adjusted LW width chronologies from the Mancos Valley. Cool-season drought is estimated to have been more severe and sustained than early warm-season conditions during the "Great Drought" of the late-13th Century when southwestern Colorado was depopulated. The combined archaeological, subfossil, and living tree chronologies of EW, LW, and TRW for the Mancos River and Mesa Verde Douglas-fir now date from AD 480-2011.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mancos River
+#   Location: Colorado
+#   Northernmost_Latitude: 37.2739
+#   Southernmost_Latitude: 37.2739
+#   Easternmost_Longitude: -108.3478
+#   Westernmost_Longitude: -108.3478
+#   Elevation_m: 2226
+#--------------------
+# Data_Collection
+#   Collection_Name: CO651
+#   First_Year: 722
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MAN08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MAN18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MAN18A; 

@@ -1,0 +1,127 @@
+# Graybill - Gus Pearson - PIPO - ITRDB AZ521
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3362
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3362.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az521-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az521-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az521.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az521.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Gus Pearson - PIPO - ITRDB AZ521
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Gus Pearson
+#   Location: Arizona
+#   Northernmost_Latitude: 35.27
+#   Southernmost_Latitude: 35.27
+#   Easternmost_Longitude: -111.75
+#   Westernmost_Longitude: -111.75
+#   Elevation_m: 2255
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ521
+#   First_Year: 1550
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GPN011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GPN132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GPN132; units are 0.01 mm if end-of-series marker is 999 and

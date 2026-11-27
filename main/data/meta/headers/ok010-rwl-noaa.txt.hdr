@@ -1,0 +1,127 @@
+# Stahle - Oakwood - QUST - ITRDB OK010
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4911
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4911.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok010-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok010-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok010.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok010.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Stahle - Oakwood - QUST - ITRDB OK010
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Oakwood
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.85
+#   Southernmost_Latitude: 35.85
+#   Easternmost_Longitude: -98.55
+#   Westernmost_Longitude: -98.55
+#   Elevation_m: 500
+#--------------------
+# Data_Collection
+#   Collection_Name: OK010
+#   First_Year: 1772
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OWE02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OWE11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OWE11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is 

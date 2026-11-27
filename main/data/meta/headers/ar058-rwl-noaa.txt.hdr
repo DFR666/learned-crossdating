@@ -1,0 +1,127 @@
+# Cleaveland - Malcolm's Ridge - QUST - ITRDB AR058
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2945
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2945.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar058-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar058-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar058.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar058.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Cleaveland - Malcolm's Ridge - QUST - ITRDB AR058
+#--------------------
+# Investigators
+#   Investigators: Cleaveland, M.K.; Stahle, D.W.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Malcolm's Ridge
+#   Location: Arkansas
+#   Northernmost_Latitude: 36.1
+#   Southernmost_Latitude: 36.1
+#   Easternmost_Longitude: -94.15
+#   Westernmost_Longitude: -94.15
+#   Elevation_m: 438
+#--------------------
+# Data_Collection
+#   Collection_Name: AR058
+#   First_Year: 1679
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MKC01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC11C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC11C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MKC17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MKC17A; units are 0.01 mm if end-

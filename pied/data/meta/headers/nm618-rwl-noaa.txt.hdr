@@ -1,0 +1,152 @@
+# Griffin - Jimez Mountains - PIPO - ITRDB NM618
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/26411
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-26411.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm618-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm618-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm618.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm618.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-03-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-03-21
+#--------------------
+# Title
+#   Study_Name: Griffin - Jimez Mountains - PIPO - ITRDB NM618
+#--------------------
+# Investigators
+#   Investigators: Griffin, D.(https://orcid.org/0000-0002-1547-3615); Guiterman, C.H.(https://orcid.org/0000-0002-9706-9332); Macalady, A.; Speer, J.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collected during the 2012 North American Dendroecological Fieldweek (NADEF) NOAA Template Raw Measurements file added 2019-08-22.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Jimez Mountains
+#   Location: New Mexico
+#   Northernmost_Latitude: 35.818615
+#   Southernmost_Latitude: 35.818615
+#   Easternmost_Longitude: -106.624086
+#   Westernmost_Longitude: -106.624086
+#   Elevation_m: 2500
+#--------------------
+# Data_Collection
+#   Collection_Name: NM618
+#   First_Year: 1681
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CMM002A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM002A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM006B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM006B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM022B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM022B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM023B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM023B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM029A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM029A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM029B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM029B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM031B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM031B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM036A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM036A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM042A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM042A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM072A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM072A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM086A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM086A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CMM086B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CMM086B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	CMM002A_raw	CMM006B_raw	CMM022B_raw	CMM023B_raw	CMM029A_raw	CMM029B_raw	CMM031B_raw	CMM036A_raw	CMM042A_raw	CMM004B_raw	CMM072A_raw	CMM086A_raw	CMM086B_raw
+1681	NA	NA	NA	NA	NA	NA	NA	NA	2.234	NA	NA	NA	NA
+1682	NA	NA	NA	NA	NA	NA	NA	NA	1.776	NA	NA	NA	NA
+1683	NA	NA	NA	NA	NA	NA	NA	NA	1.829	NA	NA	NA	NA
+1684	NA	NA	NA	NA	NA	NA	NA	NA	1.495	NA	NA	NA	NA
+1685	NA	NA	NA	NA	NA	NA	NA	NA	1.103	NA	NA	NA	NA
+1686	NA	NA	NA	NA	NA	NA	NA	NA	1.068	NA	NA	NA	NA
+1687	NA	NA	NA	NA	NA	NA	NA	NA	1.496	NA	NA	NA	NA
+1688	NA	NA	NA	NA	NA	NA	NA	NA	2.718	NA	NA	NA	NA
+1689	NA	NA	NA	NA	NA	NA	NA	NA	2.582	NA	NA	NA	NA
+1690	NA	NA	NA	NA	NA	NA	NA	NA	2.547	NA	NA	NA	NA
+1691	NA	NA	NA	NA	NA	NA	NA	NA	1.296	NA	NA	NA	NA
+1692	NA	NA	NA	NA	NA	NA	NA	NA	1.591	NA	NA	NA	NA
+1693	NA	NA	NA	NA	NA	NA	NA	NA	1.388	NA	NA	NA	NA
+1694	NA	NA	NA	NA	NA	NA	NA	NA	1.442	NA	NA	NA	NA
+1695	NA	NA	NA	NA	NA	NA	NA	NA	2.326	NA	NA	NA	NA
+1696	NA	NA	NA	NA	NA	NA	NA	NA	1.05	NA	NA	NA	NA
+1697	NA	NA	NA	NA	NA	NA	NA	NA	2.001	NA	NA	NA	NA
+1698	NA	NA	NA	NA	NA	NA	NA	NA	1.177	NA	NA	NA	NA
+1699	NA	NA	NA	NA	NA	NA	NA	NA	1.848	NA	NA	NA	NA
+1700	NA	NA	NA	NA	NA	NA	NA	NA	0.748	NA	NA	NA	NA
+1701	NA	NA	NA	NA	NA	NA	NA	NA	0.962	NA	NA	NA	NA
+1702	NA	NA	NA	NA	NA	NA	NA	NA	1.194	NA	NA	NA	NA
+1703	NA	NA	NA	NA	NA	NA	NA	NA	1.385	NA	NA	NA	NA
+1704	NA	NA	NA	NA	NA	NA	NA	NA	0.857	NA	NA	NA	NA
+1705	NA	NA	NA	NA	NA	NA	NA	NA	1.375	NA	NA	NA	NA
+1706	NA	NA	NA	NA	NA	NA	NA	NA	2.554	NA	NA	NA	NA
+1707	NA	NA	NA	NA	NA	NA	NA	NA	2.032	NA	NA	NA	NA
+1708	NA	NA	NA	NA	NA	NA	NA	NA	2.75	NA	NA	NA	NA
+1709	NA	NA	NA	NA	NA	NA	NA	NA	1.967	NA	NA	NA	NA
+1710	NA	NA	NA	NA	NA	NA	NA	NA	2.847	NA	NA	NA	NA
+1711	NA	NA	NA	NA	NA	NA	NA	NA	2.101	NA	NA	NA	NA
+1712	NA	NA	NA	NA	NA	NA	NA	NA	2.149	NA	NA	NA	NA
+1713	NA	NA	NA	NA	NA	NA	NA	

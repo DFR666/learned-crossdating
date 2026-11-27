@@ -1,0 +1,127 @@
+# Friedman - Theodore Roosevelt National Park South Unit - PPDE - ITRDB ND014
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/23658
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-23658.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nd014-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nd014-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nd014.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nd014.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2018-03-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2018-03-14
+#--------------------
+# Title
+#   Study_Name: Friedman - Theodore Roosevelt National Park South Unit - PPDE - ITRDB ND014
+#--------------------
+# Investigators
+#   Investigators: Friedman, J.; Edmondson, J.R.; Edmondson, A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Theodore Roosevelt National Park South Unit
+#   Location: North Dakota
+#   Northernmost_Latitude: 46.9525
+#   Southernmost_Latitude: 46.9525
+#   Easternmost_Longitude: -103.5195
+#   Westernmost_Longitude: -103.5195
+#   Elevation_m: 685
+#--------------------
+# Data_Collection
+#   Collection_Name: ND014
+#   First_Year: 1829
+#   Last_Year: 2011
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Populus deltoides Bartr. ex Marsh.
+#   Common_Name: eastern cottonwood
+#   Tree_Species_Code: PPDE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## CT01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO3a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO3a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO3b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO3b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO3c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO3c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO3d_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO3d; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO4C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO4C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT04D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT04D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CTO7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CTO7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT16-L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT16-L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT16-R_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT16-R; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT17-L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT17-L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CT17-R_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CT17-R; units are 0.01 mm if end

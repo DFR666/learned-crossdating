@@ -1,0 +1,123 @@
+# Blomdahl - Bird Mountain - PICO - ITRDB WY072
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38122
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38122.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy072-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy072.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy072.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-05-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-05-26
+#--------------------
+# Title
+#   Study_Name: Blomdahl - Bird Mountain - PICO - ITRDB WY072
+#--------------------
+# Investigators
+#   Investigators: Blomdahl, E.M.; Speer, J.H.; Kaye, M.; Zampieri, N.E.; Rochner, M.; Currey, B.; Alving, D.; Cahalan, G.D.; Hagedorn, B.; Li, H.; Oelkers, R.; Pelletier, L.; Thapa, I.; Willson, K.; Woodward, B.D.; DeRose, R.J
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Blomdahl, Erika M.; James H. Speer; Margot Kaye; Nicole E. Zampieri; Maegen Rochner; Bryce Currey; Denise Alving; Gabriel D. Cahalan; Ben Hagedorn; Hang Li; Rose Oelkers; Lissa Pelletier; Ichchha Thapa; Kevin Willson; Brian D. Woodward; R. Justin DeRose
+#   Published_Date_or_Year: 2022
+#   Published_Title: Drivers of forest change in the Greater Yellowstone Ecosystem
+#   Journal_Name: Journal of Vegetation Science
+#   Volume: 33
+#   Edition:
+#   Issue:
+#   Pages: 1-14
+#   DOI: 10.1111/jvs.13141
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Bird Mountain
+#   Location: Wyoming
+#   Northernmost_Latitude: 44.914
+#   Southernmost_Latitude: 44.914
+#   Easternmost_Longitude: -109.573
+#   Westernmost_Longitude: -109.573
+#   Elevation_m: 2800
+#--------------------
+# Data_Collection
+#   Collection_Name: WY072
+#   First_Year: 1814
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus contorta Douglas ex Loudon
+#   Common_Name: lodgepole pine
+#   Tree_Species_Code: PICO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SBM208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM208B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM208B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM406A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM406A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM406B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM406B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM501A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM501A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM502B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM502B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM504A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM504A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM504B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM504B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM505B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM505B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM509B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM509B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBM607B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBM607B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO101A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO101A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO102B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO102B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO103B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO103B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO104B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO104B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO105B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO105B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO204A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO204A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ECO204B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ECO204B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series mark

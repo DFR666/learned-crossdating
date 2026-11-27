@@ -1,0 +1,130 @@
+# Graybill - Horsetooth Reservior B - PSME - ITRDB CO537
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3369
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3369.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co537-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co537-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co537.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co537.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Horsetooth Reservior B - PSME - ITRDB CO537
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Horsetooth Reservior B
+#   Location: Colorado
+#   Northernmost_Latitude: 40.53
+#   Southernmost_Latitude: 40.53
+#   Easternmost_Longitude: -105.2
+#   Westernmost_Longitude: -105.2
+#   Elevation_m: 2097
+#--------------------
+# Data_Collection
+#   Collection_Name: CO537
+#   First_Year: 1800
+#   Last_Year: 1987
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HTF011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HTF112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HTF112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HTF011_raw	HTF012_raw	HTF021_raw	HTF022_raw	HTF031_raw	HTF032_raw	HTF041_raw	HTF042_raw	HTF051_raw	HTF052_raw	HTF061_raw	HTF062_raw	HTF071_raw	HTF072_raw	HTF081_raw	HTF082_raw	HTF091_raw	HTF092_raw	HTF101_raw	HTF102_raw	HTF111_raw	HTF112_raw
+1797	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.47	NA	NA	NA	NA
+1798	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.81	NA	

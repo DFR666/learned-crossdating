@@ -1,0 +1,144 @@
+# Young - Snake Den Trail - TSCA - ITRDB TN026
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5397
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5397.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn026-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tn026-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tn026.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tn026.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Young - Snake Den Trail - TSCA - ITRDB TN026
+#--------------------
+# Investigators
+#   Investigators: Young, J.; Keeland, R.; Alford, J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Snake Den Trail
+#   Location: Tennessee
+#   Northernmost_Latitude: 35.75
+#   Southernmost_Latitude: 35.75
+#   Easternmost_Longitude: -83.23
+#   Westernmost_Longitude: -83.23
+#   Elevation_m: 925
+#--------------------
+# Data_Collection
+#   Collection_Name: TN026
+#   First_Year: 1895
+#   Last_Year: 1995
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SDH01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SDH10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SDH10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	SDH01A_raw	SDH01B_raw	SDH02A_raw	SDH03A_raw	SDH03B_raw	SDH04A_raw	SDH04B_raw	SDH06A_raw	SDH06B_raw	SDH07A_raw	SDH07B_raw	SDH08A_raw	SDH08B_raw	SDH09B_raw	SDH10A_raw	SDH10B_raw
+1895	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.247	NA	NA	NA	NA	NA
+1896	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.44	NA	NA	NA	NA	NA
+1897	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.382	NA	NA	NA	NA	NA
+1898	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.399	NA	NA	NA	NA	NA
+1899	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.922	NA	NA	NA	NA	NA
+1900	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.846	NA	NA	NA	NA	NA
+1901	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.392	NA	NA	NA	NA	NA
+1902	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.326	NA	NA	NA	NA	NA
+1903	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.243	NA	NA	NA	NA	NA
+1904	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.391	NA	NA	NA	NA	NA
+1905	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.561	NA	NA	NA	NA	NA
+1906	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.064	NA	NA	NA	NA	NA
+1907	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.299	NA	NA	NA	NA	NA
+1908	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.283	NA	NA	NA	NA	NA
+1909	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.749	NA	NA	NA	NA	NA
+1910	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.609	NA	NA	NA	NA	NA
+1911	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.399	NA	NA	NA	NA	NA
+1912	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.883	NA	NA	NA	NA	NA
+1913	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.35	NA	NA	NA	NA	NA
+1914	NA	NA	NA	NA	5.876	NA	NA	NA	NA	NA	2.659	NA	NA	NA	NA	NA
+1915	NA	NA	NA	NA	6.402	NA	NA	NA	NA	NA	3.03	NA	NA	NA	NA	NA
+1916	3.488	NA	NA	NA	7.785	NA	NA	NA	NA	NA	3.294	N

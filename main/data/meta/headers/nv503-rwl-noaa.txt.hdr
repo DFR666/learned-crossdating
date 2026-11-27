@@ -1,0 +1,134 @@
+# Ferguson - Little Whiskey Flat - PIED - ITRDB NV503
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3237
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3237.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv503-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nv503-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv503.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nv503.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Ferguson - Little Whiskey Flat - PIED - ITRDB NV503
+#--------------------
+# Investigators
+#   Investigators: Ferguson, C.W.; Parker, M.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Little Whiskey Flat
+#   Location: Nevada
+#   Northernmost_Latitude: 38.22
+#   Southernmost_Latitude: 38.22
+#   Easternmost_Longitude: -118.67
+#   Westernmost_Longitude: -118.67
+#   Elevation_m: 2256
+#--------------------
+# Data_Collection
+#   Collection_Name: NV503
+#   First_Year: 1614
+#   Last_Year: 1964
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 030011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 030102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 030102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	030011_raw	030012_raw	030021_raw	030022_raw	030031_raw	030032_raw	030041_raw	030042_raw	030051_raw	030052_raw	030061_raw	030062_raw	030071_raw	030072_raw	030081_raw	030082_raw	030091_raw	030092_raw	030101_raw	030102_raw
+1614	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.95	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1615	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.08	NA	NA	NA	3.28	NA	NA	NA	NA	NA
+1616	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.27	NA	NA	NA	2.52	NA	NA	NA	NA	NA
+1617	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.19	NA	NA	NA	2.9	4.02	NA	NA	NA	NA
+1618	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.8	NA	NA	NA	2.78	3.12	NA	NA	NA	NA
+1619	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.95	NA	NA	NA	1.79	2.03	NA	NA	NA	NA
+1620	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.24	NA	NA	NA	1.61	2.05	NA	NA	NA	NA
+1621	NA	NA	NA	NA	NA	NA	NA	

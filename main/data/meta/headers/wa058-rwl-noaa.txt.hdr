@@ -1,0 +1,127 @@
+# Graumlich - Wynoochee Falls - TSME - ITRDB WA058
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3337
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3337.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa058-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa058-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa058.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa058.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2003-05-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2003-05-14
+#--------------------
+# Title
+#   Study_Name: Graumlich - Wynoochee Falls - TSME - ITRDB WA058
+#--------------------
+# Investigators
+#   Investigators: Graumlich, L.J.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wynoochee Falls
+#   Location: Washington
+#   Northernmost_Latitude: 47.48
+#   Southernmost_Latitude: 47.48
+#   Easternmost_Longitude: -123.58
+#   Westernmost_Longitude: -123.58
+#   Elevation_m: 1140
+#--------------------
+# Data_Collection
+#   Collection_Name: WA058
+#   First_Year: 1417
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 013011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 013131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 013131; units are 0.01 mm if end-of-serie

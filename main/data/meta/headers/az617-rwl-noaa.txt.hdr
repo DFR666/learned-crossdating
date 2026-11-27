@@ -1,0 +1,112 @@
+# Fule - G.A. Pearson Natural Area - PIPO - ITRDB AZ617
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36579
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36579.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az617-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; az617-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/az617.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/az617.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-06-15
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-06-15
+#--------------------
+# Title
+#   Study_Name: Fule - G.A. Pearson Natural Area - PIPO - ITRDB AZ617
+#--------------------
+# Investigators
+#   Investigators: Fule, P.Z.; Sánchez, M.; Moore, M.M.; Covington, W.W.; Kolb, T.E.; Huffman, D.W.; Normandin, D.P.; Roccaforte, J.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2022-09-08.
+#--------------------
+# Publication
+#   Authors: Peter Z. Fulé, Andrew Sánchez Meador, Margaret M. Moore, W.Wallace Covington, Thomas E. Kolb, David W. Huffman, Donald P. Normandin, John Paul Roccaforte
+#   Journal_Name: Ecological Applications
+#   Published_Title: Forest restoration treatments increased growth and did not change survival of ponderosa pines in severe drought, Arizona
+#   Published_Date_or_Year: 2022
+#   Volume: in-press
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: We report on survival and growth of ponderosa pines (Pinus ponderosa Douglas ex P. Lawson & C. Lawson) two decades after forest restoration treatments in the G. A. Pearson Natural Area, northern Arizona. Despite protection from harvest that conserved old trees, a dense forest susceptible to uncharacteristically severe disturbance had developed during more than a century of exclusion of the previous frequent surface-fire regime that ceased upon Euro-American settlement circa 1876. Trees were thinned in 1993 to emulate pre-fire-exclusion forest conditions, accumulated forest floor was removed, and surface fire was re-introduced at 4-year intervals (full restoration). There was also a partial restoration treatment consisting of thinning alone. Compared to untreated controls, mortality of old trees (mean age 243 yr, max 462 yr) differed by < 1 tree ha-1 and old tree survival was statistically indistinguishable between treatments (90.5% control, 92.3% full, 82.6% partial). Post-treatment growth as measured by basal area increment of both old (pre-1876) and young (post-1876) pines was significantly higher in both treatments than counterpart control trees for more than two decades following thinning. Drought meeting the definition of megadrought affected the region almost all the time since the onset of the experiment, including three severe dry years. Growth of all trees declined in the three driest years but old and young treated trees had significantly less decline.  Association of tree growth with temperature (negative correlation) and precipitation (positive correlation) was much weaker in treated trees, indicating that they may experience less growth decline from warmer, drier conditions predicted in future decades. Overall, tree responses after the first two decades following treatment suggest that forest restoration treatments have led to substantial, sustained improvement in the growth of old and young ponderosa pines without affecting old tree survival, thereby improving resilience to warming climate.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: DOA/DOI Joint Fire Science Program
+#   Grant: RMRS Joint Venture agreements #15-JV-11221633-176 and 15-JV-11221633-179
+#--------------------
+# Site_Information
+#   Site_Name: GPNA (G.A. Pearson Natural Area) - AZ617
+#   Location: Arizona
+#   Northernmost_Latitude: 35.268981
+#   Southernmost_Latitude: 35.268981
+#   Easternmost_Longitude: -111.743513
+#   Westernmost_Longitude: -111.743513
+#   Elevation_m: 2213
+#--------------------
+# Data_Collection
+#   Collection_Name: AZ617
+#   First_Year: 1767
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: Most are short cores, approx 1950-2016. Not cored to pith.
+#--------------------
+# Species
+#   Species_Name: Pinus ponderosa Douglas ex C. Lawson
+#   Common_Name: ponderosa pine
+#   Tree_Species_Code: PIPO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 301-1475_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 301-1475; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 303-95_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 303-95; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 273-3495_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 273-3495; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 262-1298_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 262-1298; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 262-130_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 262-130; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 262-211_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 262-211; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 292-393_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 292-393; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 292-68_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 292-68; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 292-311_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 292-311; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 304-397_raw	total ring width,,,millimeter,,tree ri

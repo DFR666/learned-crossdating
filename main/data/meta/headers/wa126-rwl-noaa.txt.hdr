@@ -1,0 +1,127 @@
+# Peterson - Blue Mountain Medium - ABLA - ITRDB WA126
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4114
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4114.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa126-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa126-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa126.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa126.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-12-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-12-09
+#--------------------
+# Title
+#   Study_Name: Peterson - Blue Mountain Medium - ABLA - ITRDB WA126
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Blue Mountain Medium
+#   Location: Washington
+#   Northernmost_Latitude: 47.92
+#   Southernmost_Latitude: 47.92
+#   Easternmost_Longitude: -123.25
+#   Westernmost_Longitude: -123.25
+#   Elevation_m: 1595
+#--------------------
+# Data_Collection
+#   Collection_Name: WA126
+#   First_Year: 1857
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DP0701A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0701A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0702A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0702A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0703B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0703B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0705B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0705B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0706B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0706B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0707B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0707B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0708B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0708B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0709A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0709A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0710B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0710B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0713A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0713A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0714A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0714A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0715A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0715A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0717B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0717B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0718A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0718A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0721B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0721B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0722B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0722B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0723A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0723A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0724B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0724B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0725B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0725B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0726A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0726A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0727A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0727A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0728A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0728A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0729A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0729A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0731A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0731A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DP0732B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DP0732B; units are 0

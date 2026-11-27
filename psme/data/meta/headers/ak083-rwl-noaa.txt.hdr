@@ -1,0 +1,127 @@
+# Lloyd - Dalton Highway Mile Post 200 - PCMA - ITRDB AK083
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3884
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3884.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak083-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak083-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak083.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak083.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-12-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-12-14
+#--------------------
+# Title
+#   Study_Name: Lloyd - Dalton Highway Mile Post 200 - PCMA - ITRDB AK083
+#--------------------
+# Investigators
+#   Investigators: Lloyd, A.H.; Fastie, C.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Dalton Highway Mile Post 200
+#   Location: Alaska
+#   Northernmost_Latitude: 67.55
+#   Southernmost_Latitude: 67.55
+#   Easternmost_Longitude: -149.83
+#   Westernmost_Longitude: -149.83
+#   Elevation_m: 443
+#--------------------
+# Data_Collection
+#   Collection_Name: AK083
+#   First_Year: 1912
+#   Last_Year: 2001
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea mariana (Mill.) Britton, Sterns, & Poggenb.
+#   Common_Name: black spruce
+#   Tree_Species_Code: PCMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 200-7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-16_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-16; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-22_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-22; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-26_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-26; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-28_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-28; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-42_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-42; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-43_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-43; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-47_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-47; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-55_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-55; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-61_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-61; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-66_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-66; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-67_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-67; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-75_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-75; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-76_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-76; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-77_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-77; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-81_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-81; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-83_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-83; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-92_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-92; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-96_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 200-96; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 200-97_raw	total ring width,,,millimeter,,tree ring,,,N,Tree I

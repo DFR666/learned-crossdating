@@ -1,0 +1,124 @@
+# Patterson - Wonderland - PIRI - ITRDB ME037
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/22310
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-22310.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me037-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; me037-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me037.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/me037.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2017-05-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2017-05-11
+#--------------------
+# Title
+#   Study_Name: Patterson - Wonderland - PIRI - ITRDB ME037
+#--------------------
+# Investigators
+#   Investigators: Patterson, T.W.; Maxwell, R.S.(https://orcid.org/0000-0002-4811-5929); Harley, G.L.(https://orcid.org/0000-0003-1557-8465); Oliver, J.S.; Speer, J.H.; Collins, S.; Downe, M.; Gannon, B.; Ma, L.; Raso, C.; Russell, C.; Teets, A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Collected during NADEF 2015.  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Thomas Patterson, R. Stockton Maxwell, Grant L. Harley, Joshua S. Oliver, James H. Speer, Savannah Collins, Madison Downe, Benjamin Gannon, Lan Ma, Chance Raso, Cody Russell, and Aaron Teets
+#   Journal_Name: Northeastern Naturalist
+#   Published_Title: Climate-Growth Relationships of Pinus rigida (Mill.) at the Species' Northern Range Limit, Acadia National Park, ME
+#   Published_Date_or_Year: 2016
+#   Volume: 23
+#   Pages: 490-500
+#   Issue: 4
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wonderland
+#   Location: Maine
+#   Northernmost_Latitude: 44.23139
+#   Southernmost_Latitude: 44.23139
+#   Easternmost_Longitude: -68.3147
+#   Westernmost_Longitude: -68.3147
+#   Elevation_m: None
+#--------------------
+# Data_Collection
+#   Collection_Name: ME037
+#   First_Year: 1804
+#   Last_Year: 2014
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus rigida Mill.
+#   Common_Name: pitch pine
+#   Tree_Species_Code: PIRI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WL07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL101A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL101A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL52A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL52A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL31B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL31B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL47A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL47A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL49B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL49B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL03C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL03C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL29B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL29B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WL17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WL17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker

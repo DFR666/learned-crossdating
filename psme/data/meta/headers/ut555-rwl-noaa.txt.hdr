@@ -1,0 +1,126 @@
+# Birch - T.W. Daniel Experimental Forest - PCEN - ITRDB UT555
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/35078
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-35078.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut555-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut555-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut555.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut555.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-12-07
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-12-07
+#--------------------
+# Title
+#   Study_Name: Birch - T.W. Daniel Experimental Forest - PCEN - ITRDB UT555
+#--------------------
+# Investigators
+#   Investigators: Birch, J.D.(https://orcid.org/0000-0001-8644-7345); Bekker, M.F.; DeRose, R.J.(https://orcid.org/0000-0002-4849-7744); Jess, R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2021-12-29.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: T.W. Daniel Experimental Forest
+#   Location: Utah
+#   Northernmost_Latitude: 41.856
+#   Southernmost_Latitude: 41.856
+#   Easternmost_Longitude: -111.503
+#   Westernmost_Longitude: -111.503
+#   Elevation_m: 2650
+#--------------------
+# Data_Collection
+#   Collection_Name: UT555
+#   First_Year: 1790
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea engelmannii Parry ex Engelm.
+#   Common_Name: Engelmann spruce
+#   Tree_Species_Code: PCEN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 1-1-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 1-1-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 3-2-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 3-2-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 5-3-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 5-3-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 7-4-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 7-4-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 9-5-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 9-5-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11-6-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11-6-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 13-7-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 13-7-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 15-8-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 15-8-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 17-9-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 17-9-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 19-10-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 19-10-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 21-11-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 21-11-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 23-12-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 23-12-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 25-15-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 25-15-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 27-14-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 27-14-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 29-15-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 29-15-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 31-16-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 31-16-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 33-17-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 33-17-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 35-18-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 35-18-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 37-19-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 37-19-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 39-20-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 39-20-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 41-21-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 41-21-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 43-22-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 43-22-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 45-23-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 45-23-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 47-24-W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 47-24-W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series mar

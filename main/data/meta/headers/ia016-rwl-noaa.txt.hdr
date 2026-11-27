@@ -1,0 +1,127 @@
+# Landers - Preparation Canyon State Park - QUMA - ITRDB IA016
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3859
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3859.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia016-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ia016-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ia016.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ia016.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1996-05-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1996-05-08
+#--------------------
+# Title
+#   Study_Name: Landers - Preparation Canyon State Park - QUMA - ITRDB IA016
+#--------------------
+# Investigators
+#   Investigators: Landers, R.; Duvick, D.N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Preparation Canyon State Park
+#   Location: Iowa
+#   Northernmost_Latitude: 41.88
+#   Southernmost_Latitude: 41.88
+#   Easternmost_Longitude: -95.92
+#   Westernmost_Longitude: -95.92
+#   Elevation_m: 396
+#--------------------
+# Data_Collection
+#   Collection_Name: IA016
+#   First_Year: 1714
+#   Last_Year: 1977
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 785043_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785043; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785044_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785044; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785132_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785132; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785142_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785142; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785171_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785171; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785172_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785172; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 785041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 785041; units are 0.

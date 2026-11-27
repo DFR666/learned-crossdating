@@ -1,0 +1,132 @@
+# Trumper - Mud Lake - ACSA - ITRDB WI068
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44688
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44688.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi068-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi068.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi068.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-05-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-05-11
+#--------------------
+# Title
+#   Study_Name: Trumper - Mud Lake - ACSA - ITRDB WI068
+#--------------------
+# Investigators
+#   Investigators: Trumper, Matthew L.; Voth Rurup, Lydia; Griffin, Daniel; Crawford, Daniel J.; Toczydlowski, Alan; Nielsen, Daniel M.; Meier, Andrew R.; Van Appledorn, Molly; Windmuller-Campione, Marcella
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation: Trumper et al. (2026) Meticulous crossdating for silver maple chronology development in the Upper Mississippi River floodplain. In Review
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Geological Survey (USGS) Midwest Climate Adaptation Science Center
+#   Grant: G22AC004300 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: U.S. Army Corps of Engineers
+#   Grant: Upper Mississippi River Restoration Program
+#--------------------
+# Site_Information
+#   Site_Name: Mud Lake
+#   Location: Wisconsin
+#   Northernmost_Latitude: 43.983
+#   Southernmost_Latitude: 43.983
+#   Easternmost_Longitude: -91.404
+#   Westernmost_Longitude: -91.404
+#   Elevation_m: 196
+#--------------------
+# Data_Collection
+#   Collection_Name: WI068
+#   First_Year: 1944
+#   Last_Year: 2018
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Acer saccharinum L.
+#   Common_Name: silver maple
+#   Tree_Species_Code: ACSA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## ML0102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0102B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0102B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0103B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0103B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0110A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0110A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0110B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0110B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0202A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0202A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0202B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0202B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0208B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0208B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0303A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0303A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0303B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0303B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0305A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0305A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0305B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0305B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0309A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0309A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0309B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0309B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0316A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0316A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0316B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0316B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ML0405B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ML0405B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	ML0102A_raw	ML0102B_raw	ML0103A_raw	ML0103B_raw	ML0110A_raw	ML0110B_raw	ML0202A_raw	ML0202B_raw	ML0208A_raw	ML0208B_raw	ML0303A_raw	ML0303B_raw	ML0305A_raw	ML0305B_raw	ML0309A_raw	ML0309B_raw	ML0316A_raw	ML0316B_raw	ML0405B_raw
+1944	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.883	15.425
+1945	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.729	NA	NA	1.354	13.949
+1946	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.776	NA	NA	0.912	14.113
+1947	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.452	

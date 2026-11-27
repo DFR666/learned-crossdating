@@ -1,0 +1,115 @@
+# Buma - Glacier Bay National Park and Preserve - PCSI - ITRDB AK173
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/29170
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-29170.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak173-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak173-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak173.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak173.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-02-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-02-22
+#--------------------
+# Title
+#   Study_Name: Buma - Glacier Bay National Park and Preserve - PCSI - ITRDB AK173
+#--------------------
+# Investigators
+#   Investigators: Buma, B.; Bisbing, S.M.; Wiles, G.(https://orcid.org/0000-0001-7977-5383); Bidlack, A.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2020-05-12.
+#--------------------
+# Publication
+#   Authors: B. Buma, S.M. Bisbing, G. Wiles, A.L. Bidlack
+#   Journal_Name: Ecology
+#   Published_Title: 100 yr of primary succession highlights stochasticity and competition driving community establishment and stability
+#   Published_Date_or_Year: 2019
+#   Volume: 100
+#   Pages: 
+#   Issue: 12
+#   Report_Number: 
+#   DOI: 10.1002/ecy.2885
+#   Full_Citation: None
+#   Abstract: The study of community succession is one of the oldest pursuits in ecology. Challenges remain in terms of evaluating the predictability of succession and the reliability of the chronosequence methods typically used to study community development. The research of William S. Cooper in Glacier Bay National Park is an early and well-known example of successional ecology that provides a long-term observational data set to test hypotheses derived from space-for-time substitutions. It also provides a unique opportunity to explore the importance of historical contingencies and as an example of a revitalized historical study system. We test the textbook successional trajectory in Glacier Bay and evaluate long-term plant community development via primary succession through extensive fieldwork, remote sensing, dendrochronological methods, and newly discovered data that fills in data gaps (1940s to late 1980s) in continuous measurement over 100+ years. To date, Cooper's quadrats do not support the classic facilitation model of succession in which a sequence of species interacts to form predictable successional trajectories. Rather, stochastic early community assembly and subsequent inhibition have dominated; most species arrived shortly after deglaciation and have remained stable for 50+ years. Chronosequence studies assuming prior composition are thus questionable, as no predictable species sequence or timeline was observed. This underscores the significance of assumptions about early conditions in chronosequences and the need to defend such assumptions. Furthermore, this work brings a classic study system in ecology up to date via a plot size expansion, new baseline biogeochemical data, and spatial mapping for future researchers for its second century of observation.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Glacier Bay National Park and Preserve
+#   Location: Alaska
+#   Northernmost_Latitude: 58.9667
+#   Southernmost_Latitude: 58.9667
+#   Easternmost_Longitude: -136.8167
+#   Westernmost_Longitude: -136.8167
+#   Elevation_m: 477
+#--------------------
+# Data_Collection
+#   Collection_Name: AK173
+#   First_Year: 1950
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea sitchensis (Bong.) Carrière
+#   Common_Name: Sitka spruce
+#   Tree_Species_Code: PCSI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## Q1-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-07C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-07C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q1-09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q1-09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q2-01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q2-01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Q2-01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Q2-01A; units are 0.01 mm if end-of-series marker is 999 a

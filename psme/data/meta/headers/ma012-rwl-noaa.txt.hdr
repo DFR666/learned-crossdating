@@ -1,0 +1,132 @@
+# Miles - Pierce House, Dorchester - QUSP - ITRDB MA012
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4030
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4030.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma012-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ma012-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ma012.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ma012.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-07-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-07-12
+#--------------------
+# Title
+#   Study_Name: Miles - Pierce House, Dorchester - QUSP - ITRDB MA012
+#--------------------
+# Investigators
+#   Investigators: Miles, D.W.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pierce House, Dorchester
+#   Location: Massachusetts
+#   Northernmost_Latitude: 42.3
+#   Southernmost_Latitude: 42.3
+#   Easternmost_Longitude: -71.07
+#   Westernmost_Longitude: -71.07
+#   Elevation_m: 15
+#--------------------
+# Data_Collection
+#   Collection_Name: MA012
+#   First_Year: 1362
+#   Last_Year: 1682
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus spp. L.
+#   Common_Name: oak
+#   Tree_Species_Code: QUSP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## phd1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd2a1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd2a1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd2a2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd2a2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ph2a3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ph2a3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd2b2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd2b2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd3a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd3a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd4a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd4a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd4b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd4b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd5b1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd5b1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd6a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd6a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd6b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd6b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd8a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd8a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd8b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd8b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd9_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd9; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd12a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd12a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd12b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd12b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## phd18_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: phd18; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	phd1_raw	phd2a1_raw	phd2a2_raw	ph2a3_raw	phd2b2_raw	phd3a_raw	phd4a_raw	phd4b_raw	phd5b1_raw	phd6a_raw	phd6b_raw	phd7_raw	phd8a_raw	phd8b_raw	phd9_raw	phd10a_raw	phd10b_raw	phd12a_raw	phd12b_raw	phd14_raw	phd15_raw	phd18_raw
+1362	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.45	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1363	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.63	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1364	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.02	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1365	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.33	N

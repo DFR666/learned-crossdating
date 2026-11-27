@@ -1,0 +1,117 @@
+# Wertz - Pembina Golf Course - QUMA - ITRDB ND007
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/16767
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-16767.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nd007-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nd007-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nd007.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nd007.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-02-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-02-01
+#--------------------
+# Title
+#   Study_Name: Wertz - Pembina Golf Course - QUMA - ITRDB ND007
+#--------------------
+# Investigators
+#   Investigators: Wertz, E.; St. George, S.; Zeleznik, J.; Smoter, E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Erika L. Wertz, Scott St. George and Joseph D. Zeleznik
+#   Journal_Name: Water Resources Research
+#   Published_Title: Vessel anomalies in Quercus macrocarpa tree rings associated with recent floods along the Red River of the North, United States
+#   Published_Date_or_Year: 2013
+#   Volume: 49
+#   Pages: 630-634
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1029/2012WR012900
+#   Full_Citation: None
+#   Abstract: Estimates of future flood risks are based on the observations of past floods, but instrumental records of basin hydrology are often too short to assess potential changes in the frequency or magnitude of extreme floods over time. In this study, we show that bur oak (Quercus macrocarpa Michx.) growing along the Red River of the North in North Dakota and Minnesota preserve evidence of past floods within their annual growth rings. Rings formed during major floods often displayed (i) marked reductions in the size of their earlywood vessels or (ii) a more diffuse distribution of vessels throughout the increment. Because of the correspondence between major floods and widespread anatomical anomalies within riparian oaks, we suggest that these features can be described as "flood rings." The frequency of flood-ring formation varied substantially along the river, which implies that this evidence can only provide an accurate estimate of flood history when it is obtained from many trees sampled across a dense network of sites. The rate of flood-ring formation is primarily influenced by flood magnitude but is also controlled by the timing and duration of inundation relative to the period of cambial growth. Although flood-affected oaks are imperfect recorders of past floods, this approach offers significant potential as a means to estimate the preinstrumental flood history of the Red River within the United States.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pembina Golf Course
+#   Location: North Dakota
+#   Northernmost_Latitude: 48.9648
+#   Southernmost_Latitude: 48.9648
+#   Easternmost_Longitude: -97.2386
+#   Westernmost_Longitude: -97.2386
+#   Elevation_m: 236
+#--------------------
+# Data_Collection
+#   Collection_Name: ND007
+#   First_Year: 1856
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## P-PGC01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## P-PGC15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: P-PGC15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-serie

@@ -1,0 +1,127 @@
+# Wiles - Portage Lake - PCGL - ITRDB AK087
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/5564
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-5564.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak087-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak087-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak087.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak087.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2007-12-04
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2007-12-04
+#--------------------
+# Title
+#   Study_Name: Wiles - Portage Lake - PCGL - ITRDB AK087
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.(https://orcid.org/0000-0001-7977-5383); Driscoll, W.; D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Portage Lake
+#   Location: Alaska
+#   Northernmost_Latitude: 60.5
+#   Southernmost_Latitude: 60.5
+#   Easternmost_Longitude: -153.88
+#   Westernmost_Longitude: -153.88
+#   Elevation_m: 580
+#--------------------
+# Data_Collection
+#   Collection_Name: AK087
+#   First_Year: 1672
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PO01NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO01NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO01SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO01SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO01SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO01SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO01NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO01NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO02SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO02SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO02NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO02NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO02NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO02NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO02SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO02SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO03NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO03NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO03SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO03SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO05SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO05SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO05S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO05S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO05NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO05NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO08SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO08SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO09SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO09SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO09NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO09NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO11SS_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO11SS; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO11SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO11SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO11NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO11NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO12SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO12SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO13SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO13SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO13SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO13SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO17NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO17NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO23NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PO23NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PO23SE_raw	total ring width,,,millimeter,,t

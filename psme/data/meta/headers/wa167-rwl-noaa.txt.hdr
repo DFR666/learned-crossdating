@@ -1,0 +1,137 @@
+# King - Paradise - TSME - ITRDB WA167
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43359
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43359.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa167-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa167.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa167.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-09-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-09-19
+#--------------------
+# Title
+#   Study_Name: King - Paradise - TSME - ITRDB WA167
+#--------------------
+# Investigators
+#   Investigators: King, Karen; Harley, Grant
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors: Heeter, K.J.; Harley, G.L.; Abatzoglou, J.T.; Anchukaitis, K.J.; Cook, E.R.; Coulthard, B.L;, Dye, L.A.; Homfeld, I.K.
+#   Published_Date_or_Year: 2023
+#   Published_Title: Unprecedented 21st century heat across the Pacific Northwest of North America
+#   Journal_Name: npj Climate and Atmospheric Science
+#   Volume: 61
+#   Edition:
+#   Issue: 1
+#   Pages: 5
+#   Report_Number: None
+#   DOI: 10.1038/s41612-023-00340-3
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Publication
+#   Authors: King, Karen E., Edward R. Cook, Kevin J. Anchukaitis, Benjamin I. Cook, Jason E. Smerdon, Richard Seager, Grant L. Harley, Benjamin Spei
+#   Published_Date_or_Year: 2024
+#   Published_Title: Increasing prevalence of hot drought across western North America since the 16th century
+#   Journal_Name: Science Advances
+#   Volume: 10
+#   Edition:
+#   Issue: 4
+#   Pages: None
+#   Report_Number: eadj4289
+#   DOI: 10.1126/sciadv.adj4289
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Paradise
+#   Location: Washington
+#   Northernmost_Latitude: 46.79
+#   Southernmost_Latitude: 46.79
+#   Easternmost_Longitude: -121.75
+#   Westernmost_Longitude: -121.75
+#   Elevation_m: 1570
+#--------------------
+# Data_Collection
+#   Collection_Name: WA167
+#   First_Year: 1627
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SKY01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY11C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY11C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY32B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY32B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SKY33A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SKY33A; units are 0.01 mm if end-of-series marker is 999 and 0.

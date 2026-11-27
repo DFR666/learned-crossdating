@@ -1,0 +1,130 @@
+# Bekker - Salt Lake Tabernacle basement timbers - PSME - ITRDB UT523
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2718
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2718.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut523-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut523-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut523.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut523.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2006-11-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2006-11-17
+#--------------------
+# Title
+#   Study_Name: Bekker - Salt Lake Tabernacle basement timbers - PSME - ITRDB UT523
+#--------------------
+# Investigators
+#   Investigators: Bekker, M.F.; Heath, D.M.; Collier, M.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Salt Lake Tabernacle basement timbers
+#   Location: Utah
+#   Northernmost_Latitude: 40.8
+#   Southernmost_Latitude: 40.8
+#   Easternmost_Longitude: -111.9
+#   Westernmost_Longitude: -111.9
+#   Elevation_m: 2835
+#--------------------
+# Data_Collection
+#   Collection_Name: UT523
+#   First_Year: 1702
+#   Last_Year: 1862
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## NS 5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NS 5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW9_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW9; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NS 1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NS 1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NS 4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NS 4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NS 2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NS 2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 2B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 2B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 8_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 8; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EW 3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EW 3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR8_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR8; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR25_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR25; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR19_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR19; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SLTR15_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SLTR15; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	NS 5_raw	EW 6_raw	EW 5_raw	EW 

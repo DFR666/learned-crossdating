@@ -1,0 +1,126 @@
+# Black - Lake Washington - PSME - ITRDB WA155
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38203
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38203.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa155-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa155.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa155.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-12
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-12
+#--------------------
+# Title
+#   Study_Name: Black - Lake Washington - PSME - ITRDB WA155
+#--------------------
+# Investigators
+#   Investigators: Black, Bryan A.; Buckley, Brendan M.; Jacoby, Gordon C.; Williams, Patrick
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: These trees were collected off the southern shore of Mercer Island
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Geological Survey
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Lake Washington
+#   Location: Washington
+#   Northernmost_Latitude: 47.525
+#   Southernmost_Latitude: 47.525
+#   Easternmost_Longitude: -122.234
+#   Westernmost_Longitude: -122.234
+#   Elevation_m: 7
+#--------------------
+# Data_Collection
+#   Collection_Name: WA155
+#   First_Year: 575
+#   Last_Year: 923
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LWA01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA02C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA02C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA04C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA04C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA06C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA06C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA08C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA08C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWA10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWA10C; units are 0.01 mm if end-of-series marke

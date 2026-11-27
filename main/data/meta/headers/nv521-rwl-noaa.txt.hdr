@@ -1,0 +1,127 @@
+# Salzer - Pearl Peak Update - PILO - ITRDB NV521
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8541
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8541.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv521-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nv521-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv521.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nv521.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: Salzer - Pearl Peak Update - PILO - ITRDB NV521
+#--------------------
+# Investigators
+#   Investigators: Salzer, M.W.(https://orcid.org/0000-0001-5353-7459)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Pearl Peak Update
+#   Location: Nevada
+#   Northernmost_Latitude: 40.23
+#   Southernmost_Latitude: 40.23
+#   Easternmost_Longitude: -115.53
+#   Westernmost_Longitude: -115.53
+#   Elevation_m: 3200
+#--------------------
+# Data_Collection
+#   Collection_Name: NV521
+#   First_Year: -2649
+#   Last_Year: 2002
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva
+#   Common_Name: Intermountain bristlecone pine
+#   Tree_Species_Code: PILO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PP343b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP343b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP343a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP343a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP363x_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP363x; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP101c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP101c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP101a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP101a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP101X_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP101X; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP104C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP104C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP104B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP104B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP356a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP356a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP102B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP102B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP356x_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP356x; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP367a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP367a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP137X_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP137X; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP359c_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP359c; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP104D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP104D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP368b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP368b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP127C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP127C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP376a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP376a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP115X_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP115X; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP359a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP359a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP360x_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP360x; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP362x_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP362x; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PP355x_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PP355x; units are 0.

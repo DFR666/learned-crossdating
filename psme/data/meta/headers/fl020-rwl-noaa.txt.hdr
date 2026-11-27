@@ -1,0 +1,125 @@
+# Zampieri - Twin Rivers State Forest - PIPA - ITRDB FL020
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38107
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38107.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl020-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl020.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/fl020.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-05-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-05-19
+#--------------------
+# Title
+#   Study_Name: Zampieri - Twin Rivers State Forest - PIPA - ITRDB FL020
+#--------------------
+# Investigators
+#   Investigators: Zampieri, Nicole; Pau, Stephanie
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Zampieri, Nicole E.; Stephanie Pau
+#   Published_Date_or_Year: 2022
+#   Published_Title: The effects of fire, climate, and species composition on longleaf pine stand structure and growth rates across diverse natural communities in Florida
+#   Journal_Name: Forest Ecology and Management
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.foreco.2022.120568
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Twin Rivers State Forest
+#   Location: Florida
+#   Northernmost_Latitude: 30.5
+#   Southernmost_Latitude: 30.5
+#   Easternmost_Longitude: -83.21
+#   Westernmost_Longitude: -83.21
+#   Elevation_m: nan
+#--------------------
+# Data_Collection
+#   Collection_Name: FL020
+#   First_Year: 1902
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TRSF004A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF004A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF004B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF004B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF005A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF005A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF005B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF005B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF007A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF007A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF007B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF007B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF014A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF014A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF014B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF014B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF015A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF015A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF015B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF015B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF037_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF037; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF038_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF038; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF039_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF039; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF043_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF043; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF053_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF053; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF096A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF096A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF096B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF096B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF097A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF097A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF097B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF097B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSF098A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSF0

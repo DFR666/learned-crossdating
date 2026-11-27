@@ -1,0 +1,127 @@
+# Stahle - Dead Mule Saddle - QUDG - ITRDB CA653
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8548
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8548.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca653-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca653-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca653.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca653.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-02-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-02-08
+#--------------------
+# Title
+#   Study_Name: Stahle - Dead Mule Saddle - QUDG - ITRDB CA653
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Griffin, R.D.; Edmondson, J.R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Dead Mule Saddle
+#   Location: California
+#   Northernmost_Latitude: 35.91
+#   Southernmost_Latitude: 35.91
+#   Easternmost_Longitude: -118.67
+#   Westernmost_Longitude: -118.67
+#   Elevation_m: 1237
+#--------------------
+# Data_Collection
+#   Collection_Name: CA653
+#   First_Year: 1448
+#   Last_Year: 2003
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DMS01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DMS23C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DMS23C; units are 0.01 mm 

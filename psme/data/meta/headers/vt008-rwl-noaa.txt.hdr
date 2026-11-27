@@ -1,0 +1,127 @@
+# Gavin - Bolton Mountain High - ABBA - ITRDB VT008
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8510
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8510.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt008-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; vt008-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/vt008.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/vt008.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-11
+#--------------------
+# Title
+#   Study_Name: Gavin - Bolton Mountain High - ABBA - ITRDB VT008
+#--------------------
+# Investigators
+#   Investigators: Gavin, D.G.(https://orcid.org/0000-0001-8743-3949)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Bolton Mountain High
+#   Location: Vermont
+#   Northernmost_Latitude: 44.45
+#   Southernmost_Latitude: 44.45
+#   Easternmost_Longitude: -72.847
+#   Westernmost_Longitude: -72.847
+#   Elevation_m: 900
+#--------------------
+# Data_Collection
+#   Collection_Name: VT008
+#   First_Year: 1879
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies balsamea (L.) Mill.
+#   Common_Name: balsam fir
+#   Tree_Species_Code: ABBA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BH-R02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-R02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-R02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-R02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B17B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B17B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B28B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B28B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BH-B29A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BH-B29A; units are

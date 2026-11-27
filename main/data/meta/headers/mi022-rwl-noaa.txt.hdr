@@ -1,0 +1,155 @@
+# Stambaugh - Rush Lake - PIRE - ITRDB MI022
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15253
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15253.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi022-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi022-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi022.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi022.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-09-04
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-09-04
+#--------------------
+# Title
+#   Study_Name: Stambaugh - Rush Lake - PIRE - ITRDB MI022
+#--------------------
+# Investigators
+#   Investigators: Stambaugh, M.C.; Guyette, R.P.; Marschall, J.M.; Muzika, R.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:# Event - fire#  # Cores Stored at:# Missouri Tree-Ring Laboratory, Department of Forestry, 21 ABNR Building, # University of Missouri at Columbia, Columbia, MO 65211 USA.# Tel: (573) 884-9262 NOAA Template Raw Measurements file added 2019-02-08
+#--------------------
+# Publication
+#   Authors: Richard P. Guyette, Michael C. Stambaugh, Daniel C. Dey, and Rose-Marie Muzika.
+#   Journal_Name: Ecosystems
+#   Published_Title: Predicting Fire Frequency with Chemistry and Climate
+#   Published_Date_or_Year: 2012
+#   Volume: 15
+#   Pages: 322-335
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1007/s10021-011-9512-0
+#   Full_Citation: None
+#   Abstract: A predictive equation for estimating fire frequency was developed from theories and data in physical chemistry, ecosystem ecology, and climatology. We refer to this equation as the Physical Chemistry Fire Frequency Model (PC2FM). The equation was calibrated and validated with North American fire data (170 sites) prior to widespread industrial influences (before ~1850 CE) related to land use, fire suppression, and recent climate change to minimize non-climatic effects. We derived and validated the empirically based PC2FM for the purpose of estimating mean fire intervals (MFIs) from proxies of mean maximum temperature, precipitation, their interaction, and estimated reactant concentrations. Parameterization of the model uses reaction rate equations based on the concentration and physical chemistry of fuels and climate. The model was then calibrated and validated using centuries of empirical fire history data. An application of the PC2FM regression equation is presented and used to estimate historic MFI as controlled by climate. We discuss the effects of temperature, precipitation, and their interactions on fire frequency using the PC2FM concept and results. The exclusion of topographic, vegetation, and ignition variables from the PC2FM increased error at fine spatial scales, but allowed for the prediction of complex climate effects at broader temporal and spatial scales. The PC2FM equation is used to map coarse-scale historic fire frequency and assess climate impacts on landscape-scale fire regimes.
+#--------------------
+# Publication
+#   Authors: Guyette, R.P., M.C. Stambaugh, and J.M. Marschall 
+#   Journal_Name: Joint Fire Science Program
+#   Published_Title: Developing and using fire scar histories in the southern and eastern United States
+#   Published_Date_or_Year: 2010
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: Guyette, R.P., M.C. Stambaugh, and J.M. Marschall. 2010. Developing and using fire scar histories in the southern and eastern United States. Final Report to the Joint Fire Science Program. 46 pp.
+#   Abstract: Land managers developing fire management plans in the eastern and southern United States lack quantitative information on historic fire regimes. Twelve new fire histories were developed from dated fire scars on trees from regions where no fire scar history data had existed before in the states of Alabama, Louisiana, Kentucky, Iowa, Wisconsin, and Michigan. Sites represent highly variable climates from extreme cold (with long snow cover duration) to subtropical. All sites utilized oak or pine recorder species that were collected from closed forest to open savanna structures. Pre-industrial mean fire intervals ranged from 3 to more than 35 years at sites that typically encompassed less than 2 km2 in area. The most frequent fire regime was found in Louisiana's Kisatchie National Forest (MFI = 3 yrs) while the longest fire intervals were at inland sites near the shore of Lake Superior (MFI > 35 yrs) some 1900 kilometers to the north. The subtropical site in Louisiana is perhaps the only site in the U.S. where fires are documented to have occurred more than once a year. The history of fire at sites in Wisconsin, Louisiana, and Michigan showed distinct temporal progressions in changes in fire frequency that we attributed to changing human population. Sites in Wisconsin showed potential for very large fires associated with drought years. Fire history data analyses and summaries were presented at multiple venues (workshops, conferences) and have been published in scientific journals and reports to regional land managers. Fire history data has also been made publicly available through the International Multiproxy Paleofire Databank (IMPD).# New fire history data from this project combined with previously collected fire history data from the Missouri Tree-Ring Laboratory and published fire histories in North America were used to parameterize and calibrate a continental fire frequency model based on climate. The most important contribution of this model is towards understanding climate forcing of fire regimes across the continental U.S. We have developed a suite of climate-based fire frequency models for the continental U.S. that show to be highly robust. Models and calibrations were validated with empirical fire history data during pre-industrial periods so to minimize non-climate influences associated with U.S. settlement (land conversion, changing cultures). Fire frequency models follow theoretical concepts from physical chemistry, utilize spatially-explicit fire and climate data, and were parameterized and validated using statistical methods. Data from fire history studies were accumulated from 37 states and include data based on fire scars (n = 168), expert estimates (n = 7) and charcoal (n = 3). Historic mean fire interval (MFI) models were parameterized using mean maximum temperature, precipitation, their interaction, and estimated population density (anthropogenic ignitions). Models are being used to: assess the role of climate in forcing fire frequency, map coarse-scale historic fire frequency for the continental U.S., and assess departures in fire regimes and smoke emissions.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Rush Lake
+#   Location: Michigan
+#   Northernmost_Latitude: 46.8833
+#   Southernmost_Latitude: 46.8833
+#   Easternmost_Longitude: -87.9
+#   Westernmost_Longitude: -87.9
+#   Elevation_m: 203
+#--------------------
+# Data_Collection
+#   Collection_Name: MI022
+#   First_Year: 1446
+#   Last_Year: 2009
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus resinosa Aiton
+#   Common_Name: red pine
+#   Tree_Species_Code: PIRE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## R01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: R04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## r05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: r05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## r06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: r06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## r07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: r07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSHC3B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSHC3B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH015_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH015; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH020_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH020; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH013_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH013; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH019_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH019; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH01C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH01C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH20C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH20C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSHPEN_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSHPEN; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RSH014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RSH014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is 

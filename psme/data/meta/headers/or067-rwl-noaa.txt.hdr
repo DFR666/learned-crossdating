@@ -1,0 +1,135 @@
+# Peterson - Mount Jefferson Low - TSME - ITRDB OR067
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4165
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4165.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or067-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; or067-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or067.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or067.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-12-09
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-12-09
+#--------------------
+# Title
+#   Study_Name: Peterson - Mount Jefferson Low - TSME - ITRDB OR067
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Jefferson Low
+#   Location: Oregon
+#   Northernmost_Latitude: 44.67
+#   Southernmost_Latitude: 44.67
+#   Easternmost_Longitude: -121.83
+#   Westernmost_Longitude: -121.83
+#   Elevation_m: 1585
+#--------------------
+# Data_Collection
+#   Collection_Name: OR067
+#   First_Year: 1714
+#   Last_Year: 1993
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HLMJ01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HLMJ20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HLMJ20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	HLMJ01B_raw	HLMJ02B_raw	HLMJ03A_raw	HLMJ04A_raw	HLMJ05B_raw	HLMJ06A_raw	HLMJ08A_raw	HLMJ09A_raw	HLMJ10A_raw	HLMJ11B_raw	HLMJ12A_raw	HLMJ13B_raw	HLMJ14B_raw	HLMJ15A_raw	HLMJ16A_raw	HLMJ17A_raw	HLMJ18A_raw	HLMJ19A_raw	HLMJ20A_raw
+1714	NA	NA	NA	NA	NA	NA	NA	2.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1715	NA	NA	NA	NA	NA	NA	NA	1.15	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1716	NA	NA	NA	NA	NA	NA	NA	2.52	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1717	NA	NA	NA	NA	NA	NA	NA	1.95	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1718	NA	NA	NA	NA	NA	NA	NA	1.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1719	NA	NA	NA	NA	NA	NA	NA	2.16	NA	NA	NA	NA	NA	1.77	NA	NA	NA	NA	NA
+1720	NA	NA	NA	NA	NA	NA	NA	2.81	NA	2.2	NA	NA	NA	2.42	NA	NA	NA	NA	NA
+1721	NA	NA	NA	NA	NA	NA	NA	2.23	NA	1.76	NA	NA	NA	2.04	NA	NA	NA	NA	NA
+1722	NA	NA	NA	NA	NA	NA	NA	1.95	NA	2.22	NA	NA	NA	1.97	NA	NA	NA	NA	NA
+1723	NA	NA	NA	NA	NA	NA	NA	1.96	NA	2.41	NA	NA	NA	2.35	NA	NA	NA	NA	NA

@@ -1,0 +1,127 @@
+# Cerny - Shortleaf Canyon - PIEC - ITRDB OK038
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17223
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17223.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok038-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok038-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok038.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok038.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-08-18
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-08-18
+#--------------------
+# Title
+#   Study_Name: Cerny - Shortleaf Canyon - PIEC - ITRDB OK038
+#--------------------
+# Investigators
+#   Investigators: Cerny, K.; Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Shortleaf Canyon
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.4167
+#   Southernmost_Latitude: 35.4167
+#   Easternmost_Longitude: -95.7833
+#   Westernmost_Longitude: -95.7833
+#   Elevation_m: 249
+#--------------------
+# Data_Collection
+#   Collection_Name: OK038
+#   First_Year: 1781
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Pinus echinata Mill.
+#   Common_Name: shortleaf pine
+#   Tree_Species_Code: PIEC
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## slp011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp014_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp014; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp028_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp028; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp049A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp049A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp050_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp050; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp056_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp056; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp058_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp058; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp059_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp059; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp060_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp060; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp074_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp074; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp076_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp076; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp081_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp081; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp094_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp094; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp096_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp096; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp113_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp113; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp114_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp114; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp118_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp118; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp123_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp123; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp125_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp125; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## slp126_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: slp126; units are 0.01 mm if end-of-series marker is

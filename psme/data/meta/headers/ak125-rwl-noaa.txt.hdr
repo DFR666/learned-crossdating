@@ -1,0 +1,135 @@
+# Lloyd - Salcha Bluff - PCGL - ITRDB AK125
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13718
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13718.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak125-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak125-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak125.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak125.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-09-11
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-09-11
+#--------------------
+# Title
+#   Study_Name: Lloyd - Salcha Bluff - PCGL - ITRDB AK125
+#--------------------
+# Investigators
+#   Investigators: Lloyd, A.H.; Mann, D.H.; Duffy, P.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Third letter (B, F, or U) of the site code represents 
+# # the topographic position on these steep river bluffs: 
+# # B=trees towards the base of the bluff, F=trees out on 
+# # the face of the bluff, and U=trees on the upper bluff. 
+# #  NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Salcha Bluff
+#   Location: Alaska
+#   Northernmost_Latitude: 64.4833
+#   Southernmost_Latitude: 64.4833
+#   Easternmost_Longitude: -146.9667
+#   Westernmost_Longitude: -146.9667
+#   Elevation_m: 245
+#--------------------
+# Data_Collection
+#   Collection_Name: AK125
+#   First_Year: 1890
+#   Last_Year: 2009
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SBU001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBU010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBU010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF006_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF006; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF007_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF007; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF008_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF008; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF009_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF009; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SBF010_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SBF010; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	SBU001_raw	SBU002_raw	SBU003_raw	SBU004_raw	SBU005_raw	SBU006_raw	SBU007_raw	SBU008_raw	SBU009_raw	SBU010_raw	SBF001_raw	SBF002_raw	SBF003_raw	SBF004_raw	SBF005_raw	SBF006_raw	SBF007_raw	SBF008_raw	SBF009_raw	SBF010_raw
+1890	NA	0.67	0.64	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1891	NA	0.87	1.07	NA	0.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1892	NA	0.85	0.98	NA	0.98	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1893	NA	0.73	0.66	NA	0.9	NA	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1894	NA	0.72	0.51	NA	0.53	NA	0.81	NA	NA	NA

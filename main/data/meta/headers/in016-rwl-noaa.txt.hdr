@@ -1,0 +1,118 @@
+# Maxwell - Latimer Woods - LITU - ITRDB IN016
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30561
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30561.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in016-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; in016-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/in016.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/in016.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-07-01
+#--------------------
+# Title
+#   Study_Name: Maxwell - Latimer Woods - LITU - ITRDB IN016
+#--------------------
+# Investigators
+#   Investigators: Maxwell, J.T.(https://orcid.org/0000-0001-9195-3146); Wilde, E.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Eastern Deciduous Forest, Climate response, Palmer Drought Severity Index, Urban NOAA Template Raw Measurements file added 2020-09-03.
+#--------------------
+# Publication
+#   Authors: Erin M. Wilde, Justin T. Maxwell
+#   Journal_Name: Urban Forestry & Urban Greening
+#   Published_Title: Comparing climate-growth responses of urban and non-urban forests using L. tulipifera tree-rings in southern Indiana, USA
+#   Published_Date_or_Year: 2018
+#   Volume: 31
+#   Pages: 103-108
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.ufug.2018.01.003
+#   Full_Citation: None
+#   Abstract: Urban forests have many positive effects on human health and recreation. However, urban areas can create stressful environments for native trees, leading to increased mortality and an altered ecosystem. Here, we compare growth variability and the climate response from old (>200 years) L. tulipifera growing in an urban forest in Bloomington, IN to surrounding non-urban sites in southern Indiana using dendrochronological techniques. We found that L. tulipifera growing in the urban forest responded similarly with small differences to climate compared to the non-urban sites. Radial growth from urban L. tulipifera had statistically similar correlation values with temperature, soil moisture, and precipitation compared to the trees in non-urban forests. Growth variability between the urban and non-urban L. tulipifera trees showed good agreement through time with the exception of the 20th century, where the urban forest experienced a stand-wide release from competition. Our results indicate that some urban forests may function similarly to non-urban forests from an ecological perspective. These findings suggest management practices from non-urban old-growth forest could be useful for management of rare urban old-growth forests.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Latimer Woods
+#   Location: Indiana
+#   Northernmost_Latitude: 39.158303
+#   Southernmost_Latitude: 39.158303
+#   Easternmost_Longitude: -86.493394
+#   Westernmost_Longitude: -86.493394
+#   Elevation_m: 277
+#--------------------
+# Data_Collection
+#   Collection_Name: IN016
+#   First_Year: 1770
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Liriodendron tulipifera L.
+#   Common_Name: tuliptree
+#   Tree_Species_Code: LITU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LWT01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT07A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT07A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT07B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT07B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LWT8B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LWT8B; units are 0.01 mm if end-of-series marker is 999

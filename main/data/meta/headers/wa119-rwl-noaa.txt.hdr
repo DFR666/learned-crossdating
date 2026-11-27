@@ -1,0 +1,127 @@
+# Peterson - Mount Dana Low - ABLA - ITRDB WA119
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4158
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4158.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa119-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa119-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa119.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa119.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2005-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2005-08-25
+#--------------------
+# Title
+#   Study_Name: Peterson - Mount Dana Low - ABLA - ITRDB WA119
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Dana Low
+#   Location: Washington
+#   Northernmost_Latitude: 47.85
+#   Southernmost_Latitude: 47.85
+#   Easternmost_Longitude: -123.48
+#   Westernmost_Longitude: -123.48
+#   Elevation_m: 1540
+#--------------------
+# Data_Collection
+#   Collection_Name: WA119
+#   First_Year: 1787
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies lasiocarpa (Hook.) Nutt.
+#   Common_Name: subalpine fir
+#   Tree_Species_Code: ABLA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MD0201B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0201B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0202B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0202B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0203A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0203A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0204B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0204B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0207A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0207A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0208A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0208A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0209B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0209B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0210A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0210A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0211B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0211B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0212A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0212A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0213A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0213A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0214A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0214A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0215A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0215A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0216B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0216B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0217A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0217A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0218A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0218A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0219B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0219B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0220A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0220A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0221A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0221A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0222B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0222B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0223A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0223A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0224A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0224A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0225A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0225A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MD0227A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MD0227A; units are 0.01 mm if end-of-s

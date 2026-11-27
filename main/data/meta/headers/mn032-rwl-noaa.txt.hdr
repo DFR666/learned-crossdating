@@ -1,0 +1,120 @@
+# Larson - Duquette General Store - QURU - ITRDB MN032
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/33701
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-33701.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn032-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mn032-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mn032.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mn032.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-07-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-07-01
+#--------------------
+# Title
+#   Study_Name: Larson - Duquette General Store - QURU - ITRDB MN032
+#--------------------
+# Investigators
+#   Investigators: Larson, E.R.(https://orcid.org/0000-0001-6628-1659); Elliott, G.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2021-08-05.
+#--------------------
+# Publication
+#   Authors: Grant P. Elliott and Evan R. Larson
+#   Journal_Name: Geographical Bulletin
+#   Published_Title: Disturbance and Successional Dynamics in an Old-Growth White Pine-Mixed Hardwood Forest in the Great Lakes Region of Minnesota
+#   Published_Date_or_Year: 2021
+#   Volume: 50
+#   Pages: 
+#   Issue: 1
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: Concern exists regarding the decline of Eastern white pine (Pinus strobus L.) in the pine-mixed hardwood forests of the Great Lakes region. Using dendroecological techniques, we reconstructed the disturbance history and successional dynamics of an isolated old-growth white pine-mixed hardwood forest in northeastern Minnesota. The oldest trees in the stand were white pine, but a transition to late-successional species began in the mid-1800s prior to extensive anthropogenic influences in the region. This was facilitated by a change in the dominant disturbance type from fire to a combination of wind throw and white-tailed deer browsing. This transition appears to have occurred under natural conditions and will continue to favor both the establishment and continued dominance of late-successional species. This study highlights the importance of studying the natural range of variability of white pine forests in the Great Lakes region of Minnesota.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Duquette General Store
+#   Location: Minnesota
+#   Northernmost_Latitude: 46.3697
+#   Southernmost_Latitude: 46.3697
+#   Easternmost_Longitude: -92.5533
+#   Westernmost_Longitude: -92.5533
+#   Elevation_m: 349
+#--------------------
+# Data_Collection
+#   Collection_Name: MN032
+#   First_Year: 1813
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus rubra L.
+#   Common_Name: red oak
+#   Tree_Species_Code: QURU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DGS901b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS901b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS903A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS903A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS903b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS903b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS904a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS904a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS904b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS904b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS906a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS906a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS906b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS906b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS907a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS907a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS907b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS907b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS908a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS908a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS908b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS908b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS910a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS910a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS910b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS910b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS911a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS911a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS911b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS911b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS141_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS141; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS144_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS144; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DGS201_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DGS201; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if

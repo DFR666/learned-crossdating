@@ -1,0 +1,132 @@
+# Peterson - San Bernardino Mountains M - PSMA - ITRDB CA548
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4185
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4185.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca548-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca548-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca548.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca548.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Peterson - San Bernardino Mountains M - PSMA - ITRDB CA548
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: San Bernardino Mountains M
+#   Location: California
+#   Northernmost_Latitude: 34.15
+#   Southernmost_Latitude: 34.15
+#   Easternmost_Longitude: -117.02
+#   Westernmost_Longitude: -117.02
+#   Elevation_m: 1400
+#--------------------
+# Data_Collection
+#   Collection_Name: CA548
+#   First_Year: 1800
+#   Last_Year: 1988
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga macrocarpa (Vasey) Mayr
+#   Common_Name: bigcone Douglas-fir
+#   Tree_Species_Code: PSMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BC2801B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2801B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2802B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2802B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2803A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2803A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2804A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2804A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2805A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2805A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2806A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2806A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2807B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2807B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2808B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2808B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2809B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2809B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2810A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2810A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2811B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2811B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2812B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2812B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2813B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2813B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2814A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2814A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2815A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2815A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2816B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2816B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2817A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2817A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2818A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2818A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2819A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2819A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BC2820A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BC2820A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	BC2801B_raw	BC2802B_raw	BC2803A_raw	BC2804A_raw	BC2805A_raw	BC2806A_raw	BC2807B_raw	BC2808B_raw	BC2809B_raw	BC2810A_raw	BC2811B_raw	BC2812B_raw	BC2813B_raw	BC2814A_raw	BC2815A_raw	BC2816B_raw	BC2817A_raw	BC2818A_raw	BC2819A_raw	BC2820A_raw
+1800	1.67	1.09	1.2	0.93	1.03	NA	NA	NA	NA	NA	0.73	0.85	0.72	1.28	NA	NA	NA	NA	NA	NA
+1801	2.05	1.33	1.74	0.97	1.45	NA	NA	NA	NA	NA	0.84	1.04	0.84	0.82	NA	NA	NA	NA	NA	NA
+1802	1.92	1.53	1.62	1.08	1.3	NA	NA	NA	NA	NA	0.77	1.25	0.8	1.31	NA	NA	NA	NA	NA	NA
+1803	2.56	1.99	1.52	1.07	1.01	NA	NA	NA	NA	NA	0.89	1.42	1.02	1.42	NA	NA	NA	NA	NA	NA
+1804	4.65	3.84	2.57	1.44	2.13	NA	NA	NA	NA	NA	1.25	2.13	1.47	2.1	NA	NA	NA	NA	NA	NA
+1805	

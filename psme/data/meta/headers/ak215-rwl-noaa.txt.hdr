@@ -1,0 +1,126 @@
+# Wiles - Bridget Cove Western Hemlock - TSHE - ITRDB AK215
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/44482
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-44482.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak215-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak215.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak215.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2026-03-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2026-03-03
+#--------------------
+# Title
+#   Study_Name: Wiles - Bridget Cove Western Hemlock - TSHE - ITRDB AK215
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.; Wiesenberg, N.; Charleton, J.; Keck SEAK17
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Keck SEAK'17 initiative
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Bridget Cove Western Hemlock
+#   Location: Alaska
+#   Northernmost_Latitude: 58.629
+#   Southernmost_Latitude: 58.629
+#   Easternmost_Longitude: -134.932
+#   Westernmost_Longitude: -134.932
+#   Elevation_m: 145
+#--------------------
+# Data_Collection
+#   Collection_Name: AK215
+#   First_Year: 1444
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Tsuga heterophylla (Raf.) Sarg.
+#   Common_Name: western hemlock
+#   Tree_Species_Code: TSHE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BCHEM01E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM01E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM01W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM01W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM02N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM02N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM02S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM02S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM03E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM03E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM03W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM03W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM04N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM04N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM04S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM04S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM05N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM05N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM05S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM05S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM06N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM06N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM06S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM06S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM07N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM07N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM07S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM07S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM08E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM08E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM08W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM08W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM09E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM09E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM09W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM09W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM10E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM10E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM10W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM10W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM11W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM11W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM12W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM12W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM13E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BCHEM13E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BCHEM13W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree 

@@ -1,0 +1,134 @@
+# Estes - Van Buren - QUAL - ITRDB AR015
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3216
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3216.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar015-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ar015-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ar015.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ar015.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1996-05-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1996-05-08
+#--------------------
+# Title
+#   Study_Name: Estes - Van Buren - QUAL - ITRDB AR015
+#--------------------
+# Investigators
+#   Investigators: Estes, E.T.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Van Buren
+#   Location: Arkansas
+#   Northernmost_Latitude: 35.7
+#   Southernmost_Latitude: 35.7
+#   Easternmost_Longitude: -94.32
+#   Westernmost_Longitude: -94.32
+#   Elevation_m: 366
+#--------------------
+# Data_Collection
+#   Collection_Name: AR015
+#   First_Year: 1870
+#   Last_Year: 1959
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 341212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341312_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341312; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341322_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341322; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341512_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341512; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341522_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341522; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341612_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341612; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341622_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341622; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341712_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341712; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341722_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341722; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341812_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341812; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341822_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341822; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341912_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341912; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 341922_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 341922; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342212_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342212; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 342222_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 342222; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	341212_raw	341222_raw	341312_raw	341322_raw	341512_raw	341522_raw	341612_raw	341622_raw	341712_raw	341722_raw	341812_raw	341822_raw	341912_raw	341922_raw	342012_raw	342022_raw	342112_raw	342122_raw	342212_raw	342222_raw
+1870	0.21	0.49	0.56	0.73	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1871	0.23	0.41	0.58	0.51	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1872	0.16	0.26	0.49	0.49	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.36	NA	NA	NA
+1873	0.16	0.24	0.44	0.54	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.26	NA	NA	NA
+1874	0.17	0.23	0.38	0.39	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.34	NA	NA	NA
+1875	0.15	0.2	0.25	0.23	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.23	NA	NA	NA
+1876	0.25	0.3	0.38	0.5	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	0.54	NA	NA	NA
+1877	0.36	0.32	0.6	0.6	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	

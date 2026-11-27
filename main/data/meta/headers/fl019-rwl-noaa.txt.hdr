@@ -1,0 +1,125 @@
+# Zampieri - Ocala National Forest Update - PIPA - ITRDB FL019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38106
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38106.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl019-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/fl019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-05-19
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-05-19
+#--------------------
+# Title
+#   Study_Name: Zampieri - Ocala National Forest Update - PIPA - ITRDB FL019
+#--------------------
+# Investigators
+#   Investigators: Zampieri, Nicole; Pau, Stephanie
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors: Zampieri, Nicole E.; Stephanie Pau
+#   Published_Date_or_Year: 2022
+#   Published_Title: The effects of fire, climate, and species composition on longleaf pine stand structure and growth rates across diverse natural communities in Florida
+#   Journal_Name: Forest Ecology and Management
+#   Volume: 
+#   Edition:
+#   Issue:
+#   Pages: 
+#   DOI: 10.1016/j.foreco.2022.120568
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Ocala National Forest North
+#   Location: Florida
+#   Northernmost_Latitude: 29.45
+#   Southernmost_Latitude: 29.45
+#   Easternmost_Longitude: -81.8
+#   Westernmost_Longitude: -81.8
+#   Elevation_m: nan
+#--------------------
+# Data_Collection
+#   Collection_Name: FL019
+#   First_Year: 1921
+#   Last_Year: 2017
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OCNF001_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF001; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF002_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF002; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF003_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF003; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF004_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF004; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF005_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF005; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF016_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF016; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF017_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF017; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF018_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF018; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF023_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF023; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF026A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF026A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF026B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF026B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF027A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF027A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF027B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF027B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF028A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF028A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF028B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF028B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF029A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF029A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF029B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF029B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF043A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF043A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF043B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF043B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF044A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF044A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF044B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF044B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF045A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OCNF045A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OCNF045B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree 

@@ -1,0 +1,127 @@
+# Jacoby - Sukak Pak - PCGL - ITRDB AK106
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/12464
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-12464.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak106-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak106-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak106.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak106.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2011-08-31
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2011-08-31
+#--------------------
+# Title
+#   Study_Name: Jacoby - Sukak Pak - PCGL - ITRDB AK106
+#--------------------
+# Investigators
+#   Investigators: Jacoby, G.C.; D'Arrigo, R.D.(https://orcid.org/0000-0002-9797-0796); Buckley, B.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 High outliers divided by 10- 036011, 036012, 036022, 036023, 036024, 036061, 036062, 036101, 036102, 036111, 036121, 036122, 036132, 036133, 036134, 036232, 036261, 036262, 036271, 036272 
+# NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Sukak Pak
+#   Location: Alaska
+#   Northernmost_Latitude: 67.35
+#   Southernmost_Latitude: 67.35
+#   Easternmost_Longitude: -149.46667
+#   Westernmost_Longitude: -149.46667
+#   Elevation_m: 811
+#--------------------
+# Data_Collection
+#   Collection_Name: AK106
+#   First_Year: 952
+#   Last_Year: 1979
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Picea glauca (Moench) Voss
+#   Common_Name: white spruce
+#   Tree_Species_Code: PCGL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## asmn1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmn1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmn2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmn2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmp1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmp1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmp2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmp2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmq1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmq1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmq2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmq2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmr1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmr1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## asmr2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: asmr2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## csm1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: csm1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CSM2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CSM2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## CSMB1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: CSMB1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## csmb2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: csmb2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rsa1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rsa1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## rsa2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: rsa2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SMA1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SMA1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sma2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sma2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SME1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SME1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## sme2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: sme2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## smf1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: smf1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## smf2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: smf2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## smg1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: smg1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## smg2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: smg2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SMH1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SMH1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## smh2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: smh2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## s

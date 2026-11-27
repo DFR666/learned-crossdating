@@ -1,0 +1,127 @@
+# Buckley - Yolla Bolly - PIBA - ITRDB CA555
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2924
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2924.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: PAGES NAmerica 2k, PAGES 2k Network
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca555-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca555-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca555.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca555.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Buckley - Yolla Bolly - PIBA - ITRDB CA555
+#--------------------
+# Investigators
+#   Investigators: Buckley, B.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Yolla Bolly
+#   Location: California
+#   Northernmost_Latitude: 40.03
+#   Southernmost_Latitude: 40.03
+#   Easternmost_Longitude: -122.87
+#   Westernmost_Longitude: -122.87
+#   Elevation_m: 2460
+#--------------------
+# Data_Collection
+#   Collection_Name: CA555
+#   First_Year: 1177
+#   Last_Year: 1988
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus balfouriana Balf.
+#   Common_Name: foxtail pine
+#   Tree_Species_Code: PIBA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SYB10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SY12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SY12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB19B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB19B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB24B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB24B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB25B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB25B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB03C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB03C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB10B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB10B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB10C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB10C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB12C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB12C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SYB15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SYB15A; units are 0.01 mm if end-of-series

@@ -1,0 +1,117 @@
+# Bekker - Red Canyon - PILO - ITRDB UT550
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/32812
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-32812.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut550-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ut550-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ut550.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ut550.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2021-02-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2021-02-26
+#--------------------
+# Title
+#   Study_Name: Bekker - Red Canyon - PILO - ITRDB UT550
+#--------------------
+# Investigators
+#   Investigators: Bekker, M.F.; DeRose, R.J.(https://orcid.org/0000-0002-4849-7744); Gray, H.; Wortham, S.; Jess, R.; Wheeler, S.H.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Red Canyon Pinus longaeva NOAA Template Raw Measurements file added 2021-05-03.
+#--------------------
+# Publication
+#   Authors: Judson Byrd Finley, Erick Robinson, R. Justin DeRose, Elizabeth Hora
+#   Journal_Name: American Antiquity
+#   Published_Title: Multidecadal Climate Variability and the Florescence of Fremont Societies in Eastern Utah
+#   Published_Date_or_Year: 2020
+#   Volume: 85
+#   Pages: 93-112
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1017/aaq.2019.79
+#   Full_Citation: None
+#   Abstract: Fremont societies of the Uinta Basin incorporated domesticates into a foraging lifeway over a 1,000-year period from AD 300 to 1300. Fremont research provides a unique opportunity to critically examine the social and ecological processes behind the adoption and abandonment of domesticates by hunter-gatherers. We develop and integrate a 2,115-year precipitation reconstruction with a Bayesian chronological model for the growth of Fremont societies in the Cub Creek reach of Dinosaur National Monument. Comparison of the archaeological chronology with the precipitation record suggests that the florescence of Fremont societies was an adaptation to multidecadal precipitation variability with an approximately 30-plus-year periodicity over most, but not all, of the last 2,115 years. Fremont societies adopted domesticates to enhance their resilience to periodic droughts. We propose that reduced precipitation variability from AD 750 to AD 1050, superimposed over consistent mean precipitation availability, was the tipping point that increased maize production, initiated agricultural intensification, and resulted in increased population and development of pithouse communities. Our study develops a multidecadal/multigenerational model within which to evaluate the strategies underwriting the adoption of domesticates by foragers, the formation of Fremont communities, and the inherent vulnerabilities to resource intensification that implicate the eventual dissolution of those communities.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Red Canyon Utah
+#   Location: Utah
+#   Northernmost_Latitude: 38.94
+#   Southernmost_Latitude: 38.94
+#   Easternmost_Longitude: -112.1
+#   Westernmost_Longitude: -112.1
+#   Elevation_m: 2280
+#--------------------
+# Data_Collection
+#   Collection_Name: UT550
+#   First_Year: -504
+#   Last_Year: 2014
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva
+#   Common_Name: Intermountain bristlecone pine
+#   Tree_Species_Code: PILO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## RCB010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB010B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB010B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB018A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB018A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB018B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB018B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB022A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB022A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB022B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB022B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB025A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB025A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB025B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB025B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB026A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB026A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB026B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB026B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB044A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB044A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## RCB044B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: RCB044B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## R

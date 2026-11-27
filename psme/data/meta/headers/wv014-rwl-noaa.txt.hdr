@@ -1,0 +1,114 @@
+# Maxwell - Smokehole - JUVI - ITRDB WV014
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27619
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27619.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv014-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv014-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv014.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv014.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-08-20
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-08-20
+#--------------------
+# Title
+#   Study_Name: Maxwell - Smokehole - JUVI - ITRDB WV014
+#--------------------
+# Investigators
+#   Investigators: Maxwell, R.S.(https://orcid.org/0000-0002-4811-5929)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Cores and cross sections were collected at three sites with similar slope, aspect, and elevation in the Smokehole Canyon, West Virginia. They were compiled into a single chronology for climate reconstruction. NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: R. Stockton Maxwell, Amy E. Hessl, Edward R. Cook,Brendan M. Buckley
+#   Journal_Name: Journal of Climate
+#   Published_Title: A Multicentury Reconstruction of May Precipitation for the Mid-Atlantic Region Using Juniperus virginiana Tree Rings
+#   Published_Date_or_Year: 2012
+#   Volume: 25
+#   Pages: 1045-1056
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1175/JCLI-D-11-00017.1 
+#   Full_Citation: None
+#   Abstract: This paper presents a multicentury reconstruction of May precipitation (1200-1997) for the mid-Atlantic region of the United States. The reconstruction is based on the first principal component (PC1) of two millennial-length Juniperus virginiana L. (eastern red cedar) tree-ring chronologies collected from rocky, limestone sites in the Ridge and Valley province of West Virginia. A split-calibration linear regression model accounted for 27% of the adjusted variance in the instrumental record and was stable through time. The model was verified by the reduction of error (RE = 0.21) and coefficient of efficiency (CE = 0.20) statistics. Multidecadal changes in precipitation were common throughout the reconstruction, and wetter than median conditions and drier than median conditions occurred during the medieval climate anomaly (1200-1300) and the Little Ice Age (1550-1650), respectively. The full reconstruction contained evidence of interannual and decadal variability; however, the twentieth century recorded the greatest number of decadal extreme wet and dry periods. A comparison of the May precipitation reconstruction to other regional reconstructions [Potomac River, Maryland, streamflow (Cook and Jacoby); Virginia/North Carolina July Palmer hydrologic drought index (PHDI; Stahle et al.); Missouri July PHDI (Cleaveland and Stahle); and White River, Arkansas, streamflow (Cleaveland)] showed that the eastern U.S. decadal drought and pluvial events extended into the mid-Atlantic region. A positive correlation between PC1 and the winter North Atlantic Oscillation (NAO) index and comparisons of smoothed May precipitation and the NAO (Luterbacher et al.) indicated that J. virginiana's response to May precipitation was mediated by winter temperature.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: BCS 0925114
+#--------------------
+# Site_Information
+#   Site_Name: Smokehole
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.8833
+#   Southernmost_Latitude: 38.8833
+#   Easternmost_Longitude: -79.2333
+#   Westernmost_Longitude: -79.2333
+#   Elevation_m: 650
+#--------------------
+# Data_Collection
+#   Collection_Name: WV014
+#   First_Year: 517
+#   Last_Year: 2007
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Juniperus virginiana L.
+#   Common_Name: eastern red-cedar
+#   Tree_Species_Code: JUVI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BBN012A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBN012A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBN012B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBN012B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBN027A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBN027A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS001A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS001A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS001B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS001B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS010A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS010A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS010B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS010B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS017A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS017A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS017B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS017B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS018A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS018A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS018B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS018B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BBS021B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BBS021B; units are 0.01

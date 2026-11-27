@@ -1,0 +1,138 @@
+# de Graauw - Kile Homestead - QUAL - ITRDB WV022
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28238
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28238.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv022-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv022-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv022.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv022.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-10-30
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-10-30
+#--------------------
+# Title
+#   Study_Name: de Graauw - Kile Homestead - QUAL - ITRDB WV022
+#--------------------
+# Investigators
+#   Investigators: de Graauw, K.K.; Hessl, A.E.(https://orcid.org/0000-0002-2279-6260)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Chronology derived from log buildings (Kile Homestead; KQ). NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: Kristen K. de Graauw and Amy E. Hessl
+#   Journal_Name: Journal of Biogeography
+#   Published_Title: Do historic log buildings provide evidence of reforestation following depopulation of Indigenous Peoples?
+#   Published_Date_or_Year: 2020
+#   Volume: 47
+#   Pages: 630-642
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1111/jbi.13769
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Kile Homestead
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.77
+#   Southernmost_Latitude: 38.77
+#   Easternmost_Longitude: -79.28
+#   Westernmost_Longitude: -79.28
+#   Elevation_m: 457
+#--------------------
+# Data_Collection
+#   Collection_Name: WV022
+#   First_Year: 1691
+#   Last_Year: 1833
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## KBS101A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: KBS101A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SQW105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SQW105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SQS103B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SQS103B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SQS102A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SQS102A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SQE104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SQE104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SQS104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SQS104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHE105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHE105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHW105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHW105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHN105A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHN105A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHN205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHN205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHS104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHS104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHE205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHE205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHE103A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHE103A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHW205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHW205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHS205A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHS205A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HHE104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HHE104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	KBS101A_raw	SQW105A_raw	SQS103B_raw	SQS102A_raw	SQE104A_raw	SQS104A_raw	HHE105A_raw	HHW105A_raw	HHN105A_raw	HHN205A_raw	HHS104A_raw	HHE205A_raw	HHE103A_raw	HHW205A_raw	HHS205A_raw	HHE104A_raw
+1691	NA	NA	NA	NA	0.69	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1692	NA	NA	NA	NA	0.675	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1693	NA	NA	NA	NA	0.446	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1694	NA	NA	NA	NA	0.827	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1695	NA	1.286	NA	NA	0.904	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1696	NA	1.657	NA	NA	1.015	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1697	NA	1.46	NA	NA	1.086	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1698	NA	0.633	NA	NA	0.44	NA	NA	NA	NA	NA	1.522	NA	NA	NA	NA	NA
+1699	NA	0.789	NA	NA	0.664	NA	NA	NA	NA	NA	1.358	NA	NA	NA	NA	NA
+1700	NA	1.172	NA	NA	0.79	NA	NA	NA	NA	NA	1.134	NA	NA	NA	NA	NA
+1701	NA	0.788	NA	NA	0.282	NA	NA	NA	NA	NA	1.216	NA	NA	NA	NA	NA
+1702	NA	1.575	NA	NA	0.441	NA	NA	NA	NA	NA	1.399	NA	NA	NA	NA	NA
+1703	NA	1.421	NA	NA	0.515	NA	NA	NA	NA	NA	1.134	NA	NA	NA	NA	NA
+1704	NA	1.846	NA	NA	0.583	NA	NA	NA	1.291	NA	1.23	1.816	NA	NA	NA	NA
+1705	NA	1.69	NA	NA	0.797	NA	NA	NA	1.136	NA	1.542	1.796	NA	NA	NA	NA
+1706	NA	1.545	NA	NA	0.768	NA	NA	NA	1.328	

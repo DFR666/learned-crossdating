@@ -1,0 +1,121 @@
+# Barclay - Tebenkof Glacier Hemlock B - TSME - ITRDB AK168
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27411
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27411.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak168-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak168-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak168.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak168.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-09-03
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-09-03
+#--------------------
+# Title
+#   Study_Name: Barclay - Tebenkof Glacier Hemlock B - TSME - ITRDB AK168
+#--------------------
+# Investigators
+#   Investigators: Barclay, D.; Wiles, G.(https://orcid.org/0000-0001-7977-5383)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2020-05-12.
+#--------------------
+# Publication
+#   Authors: David J. Barclay, Gregory C. Wiles, and Parker E. Calkin
+#   Journal_Name: Quaternary Research
+#   Published_Title: Tree-ring crossdates for a First Millennium AD advance of Tebenkof Glacier, southern Alaska
+#   Published_Date_or_Year: 2009
+#   Volume: 71
+#   Pages: 22-26
+#   Issue: 1
+#   Report_Number: 
+#   DOI: 10.1016/j.yqres.2008.09.005
+#   Full_Citation: None
+#   Abstract: Tree-ring crossdates from glacially killed logs show that Tebenkof Glacier advanced into a forefield forest in the AD 710s and 720s. Recession from this First Millennium AD (FMA) advance occurred before the 950s, after which the ice margin readvanced in the 1280s to 1320s at the start of the Little Ice Age (LIA). A more extensive LIA advance was underway from the 1640s to 1670s, and the terminus stayed at or near its LIA maximum until the 1890s. These are the first absolute tree-ring crossdates for a FMA glacier advance in North America and support growing evidence from northwestern North America and Europe for a significant cool interval in the centuries around AD 500.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 9912124, 9910805, 9905493
+#--------------------
+# Site_Information
+#   Site_Name: Tebenkof Glacier
+#   Location: Alaska
+#   Northernmost_Latitude: 60.73
+#   Southernmost_Latitude: 60.73
+#   Easternmost_Longitude: -148.47
+#   Westernmost_Longitude: -148.47
+#   Elevation_m: 50
+#--------------------
+# Data_Collection
+#   Collection_Name: AK168
+#   First_Year: 312
+#   Last_Year: 725
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: Subfossil samples which were from the valley center in till and outwash deposits, pushed into bedrock outcrops, and in modern stream channels
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PW20A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW20A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW20A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW20A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB04A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB04A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB04A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB04A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB04C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB04C1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB04C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB04C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05C1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05E1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05E1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05E2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05E2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05F1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05F1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05F3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05F3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB05F4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB05F4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB09A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TB09A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TB09A2_raw	total ring width,,,millimeter,,tree ring,,,N,

@@ -1,0 +1,124 @@
+# Walker - West Virginia-HWA - TSCA - ITRDB WV008
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/17233
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-17233.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv008-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wv008-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wv008.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wv008.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2014-09-22
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2014-09-22
+#--------------------
+# Title
+#   Study_Name: Walker - West Virginia-HWA - TSCA - ITRDB WV008
+#--------------------
+# Investigators
+#   Investigators: Walker, D.M.; Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection:
+# # Ecology - insect outbreaks
+# # 
+# # Cores are stored at:
+# # Virginia Tech Tree-Ring Lab
+# # 
+# # Notes:
+# # These cores were collected because of an insect outbreak. 
+# # Not recommended for use in climate reconstruction. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: David M. Walker, Carolyn A. Copenheaver, Audrey Zink-Sharp
+#   Journal_Name: Annals of Forest Science
+#   Published_Title: Radial growth changes following hemlock woolly adelgid infestation of eastern hemlock
+#   Published_Date_or_Year: 2014
+#   Volume: 71
+#   Pages: 595-602
+#   Issue: 5
+#   Report_Number: 
+#   DOI: 10.1007/s13595-014-0367-3
+#   Full_Citation: None
+#   Abstract: Context: # Hemlock woolly adelgid (Adelges tsugae) is an invasive insect that is defoliating and killing eastern hemlock (Tsuga canadensis) in the USA.# Aims: # We quantified changes in tree-ring growth rates and wood anatomy for living trees infested with hemlock woolly adelgid across six sites from Massachusetts (42°41'N) to Georgia (34°53'N) to identify growth responses of eastern hemlock that had survived infestation.# Methods: # Annual ring widths from infested eastern hemlocks were cross-dated and measured. Growth rates before and after infestation were compared. Two infested trees from Virginia were cut, and thin sections were prepared to identify changes in cell properties.# Results: # At three sites, trees experienced a significant decrease in radial growth after hemlock woolly adelgid arrival; however, the other three sites showed no change or increase in growth. Latewood produced after hemlock woolly adelgid infestation had significantly smaller cells with reduced cell wall thickness compared to latewood prior to infestation.# Conclusion: # At half the sites where hemlock woolly adelgid infested eastern hemlock trees were sampled, radial growth increased or remained unchanged. This unexpected response may be due to reduced competition due to mortality of other eastern hemlocks or physiological compensatory responses of increased photosynthetic rate and increased water use efficiency experienced by eastern hemlock infested with hemlock woolly adelgid. 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: West Virginia-HWA
+#   Location: West Virginia
+#   Northernmost_Latitude: 38.6167
+#   Southernmost_Latitude: 38.6167
+#   Easternmost_Longitude: -79.7833
+#   Westernmost_Longitude: -79.7833
+#   Elevation_m: 900
+#--------------------
+# Data_Collection
+#   Collection_Name: WV008
+#   First_Year: 1770
+#   Last_Year: 2010
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## wvm01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: wvm08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## wvm09a_raw	total ring width,,

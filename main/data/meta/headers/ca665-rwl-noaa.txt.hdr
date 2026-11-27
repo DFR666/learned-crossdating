@@ -1,0 +1,127 @@
+# Stahle - Tuolumne River - QUDG - ITRDB CA665
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8569
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8569.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca665-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca665-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca665.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca665.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-02-08
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-02-08
+#--------------------
+# Title
+#   Study_Name: Stahle - Tuolumne River - QUDG - ITRDB CA665
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Griffin, R.D.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Tuolumne River
+#   Location: California
+#   Northernmost_Latitude: 37.87
+#   Southernmost_Latitude: 37.87
+#   Easternmost_Longitude: -119.98
+#   Westernmost_Longitude: -119.98
+#   Elevation_m: 1194
+#--------------------
+# Data_Collection
+#   Collection_Name: CA665
+#   First_Year: 1408
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus douglasii Hook. and Arn.
+#   Common_Name: blue oak
+#   Tree_Species_Code: QUDG
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TUO02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO08A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO08A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO24A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO24A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO25A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO25A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TUO32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TUO32A; units are 0.01 mm if end-

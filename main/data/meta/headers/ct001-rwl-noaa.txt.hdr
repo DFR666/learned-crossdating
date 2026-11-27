@@ -1,0 +1,128 @@
+# Cook - Bigelow Pond - TSCA - ITRDB CT001
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2961
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2961.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ct001-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ct001-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ct001.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ct001.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Cook - Bigelow Pond - TSCA - ITRDB CT001
+#--------------------
+# Investigators
+#   Investigators: Cook, E.R.(https://orcid.org/0000-0001-7478-4176)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Bigelow Pond
+#   Location: Connecticut
+#   Northernmost_Latitude: 41.95
+#   Southernmost_Latitude: 41.95
+#   Easternmost_Longitude: -73.22
+#   Westernmost_Longitude: -73.22
+#   Elevation_m: 250
+#--------------------
+# Data_Collection
+#   Collection_Name: CT001
+#   First_Year: 1659
+#   Last_Year: 1985
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BP1S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP1S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP2SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP2SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP2S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP2S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP2N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP2N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP3SW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP3SW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP3N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP3N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP3N2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP3N2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP4S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP4S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP5SE2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP5SE2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP5SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP5SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP5NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP5NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP6W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP6W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP6E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP6E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP7N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP7N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP7S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP7S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP8N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP8N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP8S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP8S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP9SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP9SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP9NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP9NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP10S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP10S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP10N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP10N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP11NE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP11NE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP11S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP11S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP12W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP12W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BP12E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BP12E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#

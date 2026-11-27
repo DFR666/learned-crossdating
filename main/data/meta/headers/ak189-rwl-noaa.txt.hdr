@@ -1,0 +1,114 @@
+# Toolik Field Station, Alaska AB - BESP - ITRDB AK189
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36433
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36433.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: Arctic
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak189-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak189-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak189.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak189.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-05-13
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-05-13
+#--------------------
+# Title
+#   Study_Name: Toolik Field Station, Alaska AB - BESP - ITRDB AK189
+#--------------------
+# Investigators
+#   Investigators: Buchwal, A.; Bret-Harte, M.S.; Bailey, H.; Welker, J.M.(https://orcid.org/0000-0002-3865-4822)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Provided Keywords: Betula nana, dendroclimatology, shrub rings, tundra NOAA Template Raw Measurements file added 2022-09-08.
+#--------------------
+# Publication
+#   Authors: Buchwal, Agata; Bret-Harte, M. Syndonia; Bailey, Hannah; Welker, Jeffrey M.
+#   Journal_Name: Ecosystems
+#   Published_Title: From intra-plant to regional scale: coherent June temperature sensitivity of Betula nana in Arctic Alaska tundra
+#   Published_Date_or_Year: 2022
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1007/s10021-022-00771-8
+#   Full_Citation: None
+#   Abstract: Tundra shrubs reflect climate sensitivities in their growth ring widths, yet tissue-specific shrub chronologies are poorly studied. Further, the relative importance of regional climate patterns that exert mesoscale precipitation and temperature influences on tundra shrub growth has been explored in only a few Arctic locations. Here, we investigate Betula nana growth ring chronologies from adjacent dry heath and moist tussock tundra habitats in arctic Alaska in relation to local and regional climate. Mean shrub and five tissue-specific ring width chronologies were analyzed using serial sectioning of above- and below-ground shrub organs, resulting in 30 shrubs per site with 161 and 104 cross-sections from dry and moist tundra, respectively. Betula nana growth ring widths in both habitats were primarily related to June air temperature (1989-2014). The strongest relationships with air temperature were found for ‘Branch2’ chronologies (dry site: r = 0.78, June 16, DOY = 167; moist site: r = 0.75, June 9, DOY = 160). Additionally, below-ground chronologies (‘Root’ and ‘Root2’) from the moist site were positively correlated with daily mean air temperatures in the previous late-June (‘Root2’ chronology: r = 0.57, pDOY = 173). Most tissue-specific chronologies exhibited the strongest correlations with daily mean air temperature during the period between 8-20 June. Structural equation modelling indicated that shrub growth is indirectly linked to regional Arctic and Pacific Decadal Oscillation (AO and PDO) climate indices through their relation to summer sea ice extent and air temperature. Strong dependence of Betula nana growth on early growing season temperature indicates a highly-coordinated allocation of resources to tissue growth, which might increase its competitive advantage over other shrub species under a rapidly changing Arctic climate.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Toolik Field Station, Alaska AB
+#   Location: Alaska
+#   Northernmost_Latitude: 68.633333
+#   Southernmost_Latitude: 68.633333
+#   Easternmost_Longitude: -149.633333
+#   Westernmost_Longitude: -149.633333
+#   Elevation_m: 760
+#--------------------
+# Data_Collection
+#   Collection_Name: AK189
+#   First_Year: 1957
+#   Last_Year: 2016
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Betula spp. L.
+#   Common_Name: birch
+#   Tree_Species_Code: BESP
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## AB04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB1a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB1a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB93_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB93; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AB03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AB03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999

@@ -1,0 +1,127 @@
+# DeSantis - Okmulgee Game Management Area update - QUST - ITRDB  OK035
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/8505
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-8505.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok035-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ok035-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ok035.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ok035.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-02-10
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-02-10
+#--------------------
+# Title
+#   Study_Name: DeSantis - Okmulgee Game Management Area update - QUST - ITRDB  OK035
+#--------------------
+# Investigators
+#   Investigators: DeSantis, R.; Hallgren, S.; Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Okmulgee Game Management Area update
+#   Location: Oklahoma
+#   Northernmost_Latitude: 35.63
+#   Southernmost_Latitude: 35.63
+#   Easternmost_Longitude: -96.03
+#   Westernmost_Longitude: -96.03
+#   Elevation_m: 235
+#--------------------
+# Data_Collection
+#   Collection_Name: OK035
+#   First_Year: 1691
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OGMA1.4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.8_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.8; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.9_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.9; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.13_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.13; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.7_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.7; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1.12_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1.12; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D36_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D36; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D29_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D29; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D35_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D35; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D34_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D34; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D30_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D30; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D22_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D22; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D4_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D4; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D5_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D5; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D11_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D11; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D14_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OGMA1D14; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OGMA1D49_raw	total 

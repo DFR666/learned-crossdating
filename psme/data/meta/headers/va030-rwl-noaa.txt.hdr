@@ -1,0 +1,126 @@
+# Copenheaver - Zoar State Forest (terrace) - FAGR - ITRDB VA030
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/9962
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-9962.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va030-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; va030-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/va030.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/va030.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2010-07-14
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2010-07-14
+#--------------------
+# Title
+#   Study_Name: Copenheaver - Zoar State Forest (terrace) - FAGR - ITRDB VA030
+#--------------------
+# Investigators
+#   Investigators: Copenheaver, C.A.(https://orcid.org/0000-0003-1778-3593)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Purpose of Collection: 
+# # Climatology NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Copenheaver, C.A., M.W. Yancey, E. Pantaleoni, and V.R. Emrick
+#   Journal_Name: Journal of the Torrey Botanical Society
+#   Published_Title: Dendroclimatic analysis of a bottomland hardwood forest:  Floodplain vs. terrace responses.
+#   Published_Date_or_Year: 2007
+#   Volume: 134
+#   Pages: 505-511
+#   Issue: 
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Zoar State Forest (terrace)
+#   Location: Virginia
+#   Northernmost_Latitude: 37.7833
+#   Southernmost_Latitude: 37.7833
+#   Easternmost_Longitude: -77.1
+#   Westernmost_Longitude: -77.1
+#   Elevation_m: 14
+#--------------------
+# Data_Collection
+#   Collection_Name: VA030
+#   First_Year: 1858
+#   Last_Year: 2004
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Fagus grandifolia Ehrh.
+#   Common_Name: American beech
+#   Tree_Species_Code: FAGR
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## zhbe01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe04b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe04b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe18a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe18a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe12b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe12b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe13b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe13b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe14a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe14a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe14b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe14b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe16a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe16a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zube15b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zube15b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe16b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe16b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe15a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe15a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe18b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe18b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## zhbe17b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: zhbe17b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-se

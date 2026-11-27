@@ -1,0 +1,126 @@
+# Graybill - Mount Washington Nevada - PILO - ITRDB NV513
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3384
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3384.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: PAGES NAmerica 2k, PAGES 2k Network
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv513-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nv513-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nv513.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nv513.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Graybill - Mount Washington Nevada - PILO - ITRDB NV513
+#--------------------
+# Investigators
+#   Investigators: Graybill, D.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Mount Washington Nevada
+#   Location: Nevada
+#   Northernmost_Latitude: 38.9
+#   Southernmost_Latitude: 38.9
+#   Easternmost_Longitude: -114.32
+#   Westernmost_Longitude: -114.32
+#   Elevation_m: 3415
+#--------------------
+# Data_Collection
+#   Collection_Name: NV513
+#   First_Year: 825
+#   Last_Year: 1983
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus longaeva D.K. Bailey = Pinus aristata var. longaeva
+#   Common_Name: Intermountain bristlecone pine
+#   Tree_Species_Code: PILO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## MTW011AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW011AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW012AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW012AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW021AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW021AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW051AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW051AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW052AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW052AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW061AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW061AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW062AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW062AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW071AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW071AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW072AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW072AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW081AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW081AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW082AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW082AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW091AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW091AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW092AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW092AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW101AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW101AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW111AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW111AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW112AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW112AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW113AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW113AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW121AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW121AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW122AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW122AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW131AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW131AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW132AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW132AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW133AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW133AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW134AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW134AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## MTW141AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: MTW141AA; units are 0.01 mm if end

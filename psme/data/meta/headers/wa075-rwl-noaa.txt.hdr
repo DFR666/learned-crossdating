@@ -1,0 +1,127 @@
+# Peterson - Hart's Pass V1 - PCEN - ITRDB WA075
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4136
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4136.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa075-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wa075-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wa075.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wa075.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Peterson - Hart's Pass V1 - PCEN - ITRDB WA075
+#--------------------
+# Investigators
+#   Investigators: Peterson, D.W.; Peterson, D.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Hart's Pass V1
+#   Location: Washington
+#   Northernmost_Latitude: 48.68
+#   Southernmost_Latitude: 48.68
+#   Easternmost_Longitude: -120.65
+#   Westernmost_Longitude: -120.65
+#   Elevation_m: 1875
+#--------------------
+# Data_Collection
+#   Collection_Name: WA075
+#   First_Year: 1809
+#   Last_Year: 1990
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Picea engelmannii Parry ex Engelm.
+#   Common_Name: Engelmann spruce
+#   Tree_Species_Code: PCEN
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DBPC704A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC704A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC704B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC704B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC705A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC705A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC705B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC705B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC706A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC706A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC706B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC706B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC707A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC707A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC707B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC707B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC710A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC710A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC710B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC710B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC711A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC711A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC711B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC711B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC715A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC715A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC715B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC715B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC716A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC716A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC716B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC716B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC717A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC717A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC717B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC717B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC718A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC718A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC718B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC718B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC719A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC719A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC719B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC719B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC721A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC721A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DBPC721B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DBPC721B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## D

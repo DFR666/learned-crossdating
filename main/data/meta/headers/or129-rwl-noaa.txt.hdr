@@ -1,0 +1,129 @@
+# Andrus - Barlow Wayside - THPL - ITRDB OR129
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38342
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38342.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or129-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/or129.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/or129.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-07-24
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-07-24
+#--------------------
+# Title
+#   Study_Name: Andrus - Barlow Wayside - THPL - ITRDB OR129
+#--------------------
+# Investigators
+#   Investigators: Andrus, R.A.; Peach, L.R.; Cinquini, A.R.; Mills, B.; Yusi, J.T.; Buhl, C.; Fischer, M.; Goodrich, B.A.; Hulbert, J.M.; Holz, A.; Meddens, A.J.H.; Moffett, K.B.; Ramirez, A.; Adams, H.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: United States Forest Service
+#   Grant: Region 6 Emerging Pests Program 21-CA-11062765-742
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US Department of Agriculture
+#   Grant: NIFA McIntire Stennis project 1019284; NIFA postdoctoral award 2022-67012-37200
+#--------------------
+# Site_Information
+#   Site_Name: Barlow Wayside
+#   Location: Oregon
+#   Northernmost_Latitude: 45.3842
+#   Southernmost_Latitude: 45.3842
+#   Easternmost_Longitude: -122.0396
+#   Westernmost_Longitude: -122.0396
+#   Elevation_m: 308
+#--------------------
+# Data_Collection
+#   Collection_Name: OR129
+#   First_Year: 1924
+#   Last_Year: 2020
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Thuja plicata Donn ex D. Don
+#   Common_Name: western redcedar
+#   Tree_Species_Code: THPL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## BW11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW13A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW13A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW13B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW13B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW14B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW14B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW15A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW15A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW15B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW15B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW16B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW16B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW18B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW18B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW19A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW19A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW1A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW1A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: BW23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## BW23B_raw	total ring width,,,millimeter,,

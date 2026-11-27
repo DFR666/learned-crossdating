@@ -1,0 +1,126 @@
+# Wiles - Secrest European Larch - LADE - ITRDB OH019
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/38179
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-38179.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh019-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh019.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/oh019.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2023-06-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2023-06-06
+#--------------------
+# Title
+#   Study_Name: Wiles - Secrest European Larch - LADE - ITRDB OH019
+#--------------------
+# Investigators
+#   Investigators: Wiles, G.; Pollock, M.; Wiesenberg, N.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: nan
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Secrest European Larch
+#   Location: Ohio
+#   Northernmost_Latitude: 40.777731
+#   Southernmost_Latitude: 40.777731
+#   Easternmost_Longitude: -81.914876
+#   Westernmost_Longitude: -81.914876
+#   Elevation_m: 330
+#--------------------
+# Data_Collection
+#   Collection_Name: OH019
+#   First_Year: 1915
+#   Last_Year: 2019
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Larix decidua Mill.
+#   Common_Name: European larch
+#   Tree_Species_Code: LADE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## EL20-01a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-01a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-01b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-01b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-02a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-02a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-02b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-02b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-03a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-03a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-03b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-03b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-04a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-04a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-05a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-05a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-05b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-05b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-06a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-06a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-06b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-06b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-07a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-07a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-07b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-07b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-08a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-08a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-08b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-08b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-09a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-09a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-09b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-09b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-10a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-10a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-10b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-10b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-11a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-11a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-11b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-11b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-12a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-12a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-12b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-12b; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-13a_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-13a; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EL20-13b_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EL20-13b; units are 0.01 mm if end-of-series marker is

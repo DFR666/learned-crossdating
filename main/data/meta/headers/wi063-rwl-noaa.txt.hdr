@@ -1,0 +1,141 @@
+# Birch - Washburn - QURU - ITRDB WI063
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/43981
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-43981.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords:
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi063-rwl-noaa.txt
+#   Data_Download_Description: RWL File; Raw Measurements - NOAA Template File
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wi063.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wi063.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#--------------------
+# Contribution_Date
+#   Date: 2025-12-01
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2025-12-01
+#--------------------
+# Title
+#   Study_Name: Birch - Washburn - QURU - ITRDB WI063
+#--------------------
+# Investigators
+#   Investigators: Birch, Joseph D. (0000-0001-8644-7345); Raymond, Patricia (0000-0002-1835-5139); Kern, Christel (0000-0003-4923-6180); McGraw, Amanda (0000-0001-9472-0129); Hayes, Kenneth; Pearson, Teresa (0000-0002-1743-955X)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Tree-rings sampled from live Quercus rubrum in fall of 2023 from the Washburn site in WI, USA. Cores were taken at the end of the growing season from visibly healthy trees. Site bounding box: 45.33629 to 45.34777 N; -88.74163 to -88.73487 W
+#--------------------
+# Publication
+#   Authors:
+#   Published_Date_or_Year:
+#   Published_Title:
+#   Journal_Name:
+#   Volume:
+#   Edition:
+#   Issue:
+#   Pages:
+#   DOI:
+#   Full_Citation:
+#   Abstract:
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: 
+#   Grant: 
+#--------------------
+# Site_Information
+#   Site_Name: Washburn, WI
+#   Location: Wisconsin
+#   Northernmost_Latitude: 46.584
+#   Southernmost_Latitude: 46.584
+#   Easternmost_Longitude: -91.317
+#   Westernmost_Longitude: -91.317
+#   Elevation_m: 386
+#--------------------
+# Data_Collection
+#   Collection_Name: WI063
+#   First_Year: 1915
+#   Last_Year: 2023
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords: width
+#   Notes:
+#--------------------
+# Species
+#   Species_Name: Quercus rubra L.
+#   Common_Name: red oak
+#   Tree_Species_Code: QURU
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WB201.02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB201.02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB110.06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB110.06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB102.04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB102.04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB302.02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB302.02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB303.04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB303.04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB101.10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB101.10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB203.08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB203.08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB202.04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB202.04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB104.01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB104.01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB304.02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB304.02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB111.03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB111.03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB301.03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB301.03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WB103.01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WB103.01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	WB201.02_raw	WB110.06_raw	WB102.04_raw	WB302.02_raw	WB303.04_raw	WB101.10_raw	WB203.08_raw	WB202.04_raw	WB104.01_raw	WB304.02_raw	WB111.03_raw	WB301.03_raw	WB103.01_raw
+1915	NA	NA	NA	NA	NA	NA	NA	NA	1.567	NA	NA	NA	NA
+1916	NA	NA	NA	NA	NA	NA	NA	NA	1.355	NA	NA	NA	NA
+1917	NA	NA	NA	NA	NA	NA	NA	NA	1.515	NA	NA	NA	NA
+1918	NA	NA	NA	NA	NA	NA	NA	NA	1.789	NA	NA	NA	NA
+1919	NA	NA	NA	NA	NA	NA	NA	NA	1.963	NA	NA	NA	NA
+1920	NA	NA	NA	NA	NA	1.067	NA	NA	2.591	NA	NA	NA	NA
+1921	NA	NA	NA	NA	NA	1.148	1.199	NA	2.002	NA	NA	NA	NA
+1922	NA	NA	0.864	NA	NA	1.48	1.707	NA	1.909	NA	1.223	NA	2.258
+1923	NA	NA	0.426	NA	NA	1.719	1.823	NA	1.968	NA	0.978	NA	2.059
+1924	NA	NA	0.963	NA	2.601	2.073	1.082	NA	1.977	NA	1.205	NA	1.741
+1925	NA	NA	0.997	NA	2.389	2.015	1.186	NA	1.649	NA	1.799	NA	1.945
+1926	NA	NA	1.185	NA	2.194	2.178	1.193	NA	1.883	NA	1.419	NA	1.302
+1927	NA	NA	1.038	2.541	2.419	1.607	1.077	NA	1.262	NA	1.097	NA	1.334
+1928	NA	NA	0.952	2.578	1.832	1.132	0.668	NA	1.115	2.225	1.051	NA	1.082
+1929	NA	NA	1.204	2.268	1.895	1.437	0.829	NA	1.219	1.584	1.048	NA	0.984
+1930	NA	NA	1.425	1.532	1.139	0.859	0.966	NA	1.135	1.787	1.26	NA	0.947
+1931	NA	NA	1.936	1.772	1.096	0.946	1.325	NA	1.312	1.77	1.859	NA	0.654
+1932	NA	NA	2.567	1.832	1.729	2.116	2.053	NA	1.729	1.739	2.592	NA	0.674
+1933	NA	NA	2.173	1.308	2.249	1.99	1.346	NA	1.654	1.895	2.172	NA	0.583
+1934	NA	2.584	2.799	1.763	2.374	1.986	1.598	NA	1.381	1.599	2.33	NA	0.641
+1935	NA	3.078	3.87	1.743	2.445	2.407	2.441	2.196	1.833	2.166	2.542	NA	1.167
+1936	NA	2.344	2.278	1.281	1.763	1.651	1.605	1.696	1.205	1.552	1.617	NA	0.825
+1937	2.96	1.973	2.386	1.155	2.122	1.641	1.645	1.821	1.055	1.897	2.136	NA	0.667

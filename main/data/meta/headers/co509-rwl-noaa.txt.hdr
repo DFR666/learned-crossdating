@@ -1,0 +1,134 @@
+# Cleaveland - Spruce Canyon - PSME - ITRDB CO509
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2948
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2948.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co509-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; co509-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/co509.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/co509.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Cleaveland - Spruce Canyon - PSME - ITRDB CO509
+#--------------------
+# Investigators
+#   Investigators: Cleaveland, M.K.; Harlan, T.P.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Spruce Canyon
+#   Location: Colorado
+#   Northernmost_Latitude: 37.18
+#   Southernmost_Latitude: 37.18
+#   Easternmost_Longitude: -108.48
+#   Westernmost_Longitude: -108.48
+#   Elevation_m: 2115
+#--------------------
+# Data_Collection
+#   Collection_Name: CO509
+#   First_Year: 1373
+#   Last_Year: 1978
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pseudotsuga menziesii (Mirb.) Franco
+#   Common_Name: Douglas-fir
+#   Tree_Species_Code: PSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## SD011W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD011W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD021W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD021W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD023W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD023W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD024W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD024W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD032W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD032W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD064W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD064W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD101W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD101W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD102W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD102W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD103W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD103W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD104W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD104W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD109W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD109W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD111W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD111W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD121W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD121W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD152W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD152W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD153W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD153W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD154W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD154W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD161W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD161W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD163W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD163W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD164W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD164W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## SD169W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: SD169W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	SD011W_raw	SD021W_raw	SD023W_raw	SD024W_raw	SD032W_raw	SD064W_raw	SD101W_raw	SD102W_raw	SD103W_raw	SD104W_raw	SD109W_raw	SD111W_raw	SD121W_raw	SD152W_raw	SD153W_raw	SD154W_raw	SD161W_raw	SD163W_raw	SD164W_raw	SD169W_raw
+1373	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.09	NA	NA	NA	NA
+1374	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.55	NA	NA	NA	NA
+1375	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.15	NA	NA	NA	NA
+1376	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.13	NA	NA	NA	NA
+1377	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.76	NA	NA	NA	NA
+1378	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	1.89	NA	2.15	NA	NA	NA	NA
+1379	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	2.11	NA	1.69	NA	NA	NA	NA
+1380	NA	NA	NA	NA	NA	NA	NA	NA	

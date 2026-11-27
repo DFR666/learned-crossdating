@@ -1,0 +1,160 @@
+# Voelker - Gans Creek - QUMA - ITRDB MO049
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/15255
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-15255.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo049-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mo049-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mo049.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mo049.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2013-05-16
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2013-05-16
+#--------------------
+# Title
+#   Study_Name: Voelker - Gans Creek - QUMA - ITRDB MO049
+#--------------------
+# Investigators
+#   Investigators: Voelker, S.L.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Cores Stored at:
+# # Oregon State University
+# # 
+# # These cores were taken to measure growth rates, wood anatomy and stable 
+# # isotope measurements from dominant and co-dominant trees across tree 
+# # ages. Two cores were taken for each tree but in most cases only one 
+# # was measured for ring-widths. The other was destructively sampled for 
+# # stable isotope measurements. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Voelker, Steven L., Paul-Emile Noirot-Cosson, Michael C. Stambaugh, Erin R. McMurry, Frederick C. Meinzer, Barbara Lachenbruch, and Richard P. Guyette
+#   Journal_Name: Ecological Monographs
+#   Published_Title: Spring temperature responses of oaks are synchronous with  North Atlantic conditions during the last deglaciation
+#   Published_Date_or_Year: 2012
+#   Volume: 82
+#   Pages: 169-187
+#   Issue: 2
+#   Report_Number: 
+#   DOI: 10.1890/11-0848.1
+#   Full_Citation: 
+#   Abstract: Paleoclimate proxies based on the measurement of xylem cell anatomy have rarely been developed across the temperature range of a species or applied to wood predating the most recent millennium. Here we describe wood anatomy-based proxies for spring temperatures in central North America from modern bur oaks (Quercus macrocarpa Michx.). The strong coherence of temperature signals across the species range supports the use of these proxies across thousands of years of climatic change. We also used 79 subfossil oak log cross sections from northern Missouri, 14C-dated to 9.9 - 3.63 ka (ka is 1000 cal yr BP), to assess the frequency of oak deposition into alluvial sediments and a subset of these oaks for a wood anatomy-based reconstruction of spring paleotemperatures. Temperatures during the Younger Dryas cold period (YD) were up to 3.5°C lower than modern temperatures for that region, equivalent to or lower than those experienced at the northern edge of the modern species range. Compared to extant oaks growing at much higher [CO2], subfossil oaks had greater vessel frequencies. Besides very low theoretical (or estimated) xylem conductivity near the beginning of the oak record near 13.6 ka, vessel frequencies greater than modern trees compensated for reduced vessel dimensions so that theoretical xylem conductivity was consistently above that of modern trees at the cold northern sites. Significant correlations were found between the frequency of 14C-dated oaks and either d18O from the NGRIP (North Greenland Ice Core Project) ice core or from the Cariaco grayscale marine-sediment record from the southern Caribbean sea. Oak deposition into alluvial sediments during the YD was significantly lower than expected given the average sample depth of oaks from 9.9 to 13.6 ka. Reduced oak deposition during the YD suggests that an abrupt shift in climate reduced oak populations across the region and/or changed the rates of channel movement across drainages.# 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Gans Creek
+#   Location: Missouri
+#   Northernmost_Latitude: 38.875
+#   Southernmost_Latitude: 38.875
+#   Easternmost_Longitude: -92.32
+#   Westernmost_Longitude: -92.32
+#   Elevation_m: 190
+#--------------------
+# Data_Collection
+#   Collection_Name: MO049
+#   First_Year: 1897
+#   Last_Year: 2008
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Quercus macrocarpa Michx.
+#   Common_Name: burr oak
+#   Tree_Species_Code: QUMA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## Gan011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Gan011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Gan021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Gan021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## Gan031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: Gan031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	Gan011_raw	Gan021_raw	Gan031_raw
+1897	3.957	2.9	3.633
+1898	4.629	2.452	4.013
+1899	2.885	3.586	2.543
+1900	3.64	2.985	3.339
+1901	2.681	2.379	2.568
+1902	4.653	2.51	4.83
+1903	4.549	4.094	4.961
+1904	5.578	3.236	5.232
+1905	5.283	2.593	5.66
+1906	5.064	2.901	4.679
+1907	3.488	2.582	5.581
+1908	4.108	1.759	4.377
+1909	4.138	2.11	4.158
+1910	5.272	1.452	4.06
+1911	4.048	1.244	2.735
+1912	6.924	1.288	3.362
+1913	4.333	1.717	2.549
+1914	3.779	1.822	2.185
+1915	6.628	3.655	4.982
+1916	4.966	3.468	3.84
+1917	3.708	2.644	2.783
+1918	3.582	2.312	3.046
+1919	4.162	2.459	4.049
+1920	3.813	2.504	2.94
+1921	2.463	2.448	2.944
+1922	2.203	2.32	3.178
+1923	2.414	2.47	2.712
+1924	2.527	2.991	3.595
+1925	2.246	3.124	3.077
+1926	2.532	2.932	2.966
+1927	2.435	3.309	2.956
+1928	1.664	3.105	3.039
+1929	1.383	2.078	2.441
+1930	1.012	1.927	2.248
+1931	0.777	1.132	1.426
+1932	1.199	1.946	2.522
+1933	0.79	1.694	1.945
+1934	0.632	1.832	1.495
+1935	1.376	2.075	2.791
+1936	0.886	1.238	1.482
+1937	0.946	1.098	1.262
+1938	1.965	1.877	2.067
+1939	1.554	1.992	1.943
+1940	1.714	2.463	1.

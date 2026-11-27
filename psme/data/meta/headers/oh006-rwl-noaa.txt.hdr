@@ -1,0 +1,177 @@
+# Rubino - Dysart Woods - QUAL - ITRDB OH006
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4278
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4278.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh006-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; oh006-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/oh006.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/oh006.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2003-08-25
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2003-08-25
+#--------------------
+# Title
+#   Study_Name: Rubino - Dysart Woods - QUAL - ITRDB OH006
+#--------------------
+# Investigators
+#   Investigators: Rubino, D.L.; McCarthy, B.C.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Dysart Woods
+#   Location: Ohio
+#   Northernmost_Latitude: 39.98
+#   Southernmost_Latitude: 39.98
+#   Easternmost_Longitude: -81.0
+#   Westernmost_Longitude: -81.0
+#   Elevation_m: 384
+#--------------------
+# Data_Collection
+#   Collection_Name: OH006
+#   First_Year: 1625
+#   Last_Year: 1998
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus alba L.
+#   Common_Name: white oak
+#   Tree_Species_Code: QUAL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DYS01_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS01; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS08_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS08; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS02_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS02; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS03_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS03; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS04_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS04; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS06_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS06; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS07_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS07; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS05_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS05; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS09_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS09; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DYS10_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DYS10; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	DYS01_raw	DYS08_raw	DYS02_raw	DYS03_raw	DYS04_raw	DYS06_raw	DYS07_raw	DYS05_raw	DYS09_raw	DYS10_raw
+1625	NA	0.45	NA	NA	NA	NA	NA	NA	NA	NA
+1626	NA	0.38	NA	NA	NA	NA	NA	NA	NA	NA
+1627	NA	0.28	NA	NA	NA	NA	NA	NA	NA	NA
+1628	NA	0.32	NA	NA	NA	NA	NA	NA	NA	NA
+1629	NA	0.63	NA	NA	NA	NA	NA	NA	NA	NA
+1630	NA	0.32	NA	NA	NA	NA	NA	NA	NA	NA
+1631	NA	0.25	NA	NA	NA	NA	NA	NA	NA	NA
+1632	NA	0.33	NA	NA	NA	NA	NA	NA	NA	NA
+1633	NA	0.22	NA	NA	NA	NA	NA	NA	NA	NA
+1634	NA	0.62	NA	NA	NA	NA	NA	NA	NA	NA
+1635	NA	0.43	NA	NA	NA	NA	NA	NA	NA	NA
+1636	NA	0.33	NA	NA	NA	NA	NA	NA	NA	NA
+1637	NA	0.33	NA	NA	NA	NA	NA	NA	NA	NA
+1638	NA	0.46	NA	NA	NA	NA	NA	NA	NA	NA
+1639	NA	0.64	NA	NA	NA	NA	NA	NA	NA	NA
+1640	NA	0.69	NA	NA	NA	NA	NA	NA	NA	NA
+1641	NA	0.76	NA	NA	NA	NA	NA	NA	NA	NA
+1642	NA	1.18	NA	NA	NA	NA	NA	NA	NA	NA
+1643	NA	0.71	NA	NA	NA	NA	NA	NA	NA	NA
+1644	NA	1.05	NA	NA	NA	NA	NA	NA	NA	NA
+1645	NA	0.59	NA	NA	NA	NA	NA	NA	NA	NA
+1646	NA	0.5	NA	NA	NA	NA	NA	NA	NA	NA
+1647	NA	0.55	NA	NA	NA	NA	NA	NA	NA	NA
+1648	NA	0.84	NA	NA	NA	NA	NA	NA	NA	NA
+1649	NA	0.45	NA	NA	NA	NA	NA	NA	NA	NA
+1650	NA	0.87	NA	NA	NA	NA	NA	NA	NA	NA
+1651	NA	0.52	NA	NA	NA	NA	NA	NA	NA	NA
+1652	NA	0.83	NA	NA	NA	NA	NA	NA	NA	NA
+1653	NA	0.21	NA	NA	NA	NA	NA	NA	NA	NA
+1654	NA	0.44	NA	NA	NA	NA	NA	NA	NA	NA
+1655	NA	0.22	NA	NA	NA	NA	NA	NA	NA	NA
+1656	NA	0.44	NA	NA	NA	NA	NA	NA	NA	NA
+1657	NA	0.66	NA	NA	NA	NA	NA	NA	NA	NA
+1658	NA	0.52	NA	NA	NA	NA	NA	NA	NA	NA
+1659	NA	1.3	NA	NA	NA	NA	NA	NA	1.6	0.61
+1660	NA	0.99	NA	NA	NA	NA	NA	NA	1.17	0.43
+1661	NA	0.71	NA	NA	NA	NA	NA	NA	1.69	0.42
+1662	NA	0.64	NA	NA	NA	NA	NA	NA	1.94	0.45
+1663	NA	0.93	NA	NA	NA	NA	NA	NA	1.73	0.72
+1664	NA	0.78	NA	NA	NA	NA	NA	NA	0.88	0.66
+1665	NA	1.04	NA	NA	NA	NA	NA	NA	1.18	0.97
+1666	NA	1.12	NA	NA	NA	NA	NA	NA	2.35	1.02
+1667	NA	1.36	NA	NA	NA	NA	NA	NA	2.87	0.89
+1668	NA	1.26	NA	NA	NA	NA	NA	NA	2.69	0.84
+1669	NA	0.98	NA	NA	NA	NA	NA	NA	2.44	0.75
+1670	NA	0.41	NA	NA	NA	NA	NA	NA	1.51	0.49
+1671	NA	1.13	NA	NA	NA	NA	NA	NA	1.27	0.52
+1672	NA	0.21	NA	NA	NA	NA	NA	NA	1.92	0.68
+1673	NA	0.67	NA	NA	NA	NA	NA	NA	2.87	0.69
+1674	NA	0.61	NA	NA	NA	NA	NA	NA	2.66	0.52
+1675	NA	0.91	NA	NA	NA	NA	NA	NA	2.77	0.53
+1676	NA	1.04	NA	NA	NA	NA	1.26	NA	2.46	0.6
+1677	NA	0.99	NA	NA	NA	NA	1.33	NA	2.39	0.58
+1678	NA	1.15	NA	NA	NA	NA	1.04	NA	2.7	0.8
+1679	NA	1.11	NA	NA	NA	NA	0.75	NA	2.36	0.78
+1680	NA	0.64	NA	NA	NA	NA	0.5	NA	1.59	0.33
+1681	NA	0.85	NA	NA	NA	NA	0.38	NA	1.9	0.37
+1682	NA	0.61	NA	NA	NA	NA	0.24	NA	0.94	0.2
+1683	NA	0.9	NA	NA	NA	NA	0.7	NA	2.52	0.83
+1684	NA	1.04	NA	NA	NA	NA	0.51	NA	3.22	1.11
+1685	NA	0.79	NA	NA	NA	N

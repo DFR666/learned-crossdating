@@ -1,0 +1,127 @@
+# Stahle - Nichols Ranch - QUST - ITRDB TX009
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/4908
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-4908.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tx009-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; tx009-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/tx009.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/tx009.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-05-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-05-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Nichols Ranch - QUST - ITRDB TX009
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Nichols Ranch
+#   Location: Texas
+#   Northernmost_Latitude: 32.98
+#   Southernmost_Latitude: 32.98
+#   Easternmost_Longitude: -99.17
+#   Westernmost_Longitude: -99.17
+#   Elevation_m: 425
+#--------------------
+# Data_Collection
+#   Collection_Name: TX009
+#   First_Year: 1681
+#   Last_Year: 1980
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Quercus stellata Wangenh.
+#   Common_Name: post oak
+#   Tree_Species_Code: QUST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## DNR01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR02E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR02E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR09B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR09B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR12A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR12A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR12B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR12B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR14A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR14A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR16A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR16A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR18A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR18A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR20A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR20A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR22A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR22A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## DNR23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: DNR23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-se

@@ -1,0 +1,127 @@
+# Wise - Wagonhound - PIFL - ITRDB WY069
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27632
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27632.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy069-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; wy069-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/wy069.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/wy069.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Wise - Wagonhound - PIFL - ITRDB WY069
+#--------------------
+# Investigators
+#   Investigators: Wise, E.K.; Knight, T.A.; Bigio, E.R.(https://orcid.org/0000-0002-6530-9493)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Wagonhound
+#   Location: Wyoming
+#   Northernmost_Latitude: 43.82
+#   Southernmost_Latitude: 43.82
+#   Easternmost_Longitude: -108.69
+#   Westernmost_Longitude: -108.69
+#   Elevation_m: 1750
+#--------------------
+# Data_Collection
+#   Collection_Name: WY069
+#   First_Year: 1061
+#   Last_Year: 2006
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus flexilis E. James
+#   Common_Name: limber pine
+#   Tree_Species_Code: PIFL
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## WGH21B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH21B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH17A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH17A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH11A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH11A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH08B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH08B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH21A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH21A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH26B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH26B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH11B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH11B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH09A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH09A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH20B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH20B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH10A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH10A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH28B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH28B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH23A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH23A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH23B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH23B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH37B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH37B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH40B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH40B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH40A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH40A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH22B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH22B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH12Aa_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH12Aa; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH12Ab_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH12Ab; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH19Ba_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH19Ba; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH19Bb_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH19Bb; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## WGH19Bc_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: WGH19Bc; units are 0.01 mm if end-of-series marker is 999 and 

@@ -1,0 +1,154 @@
+# Harley - Kissimmee - PIPA - ITRDB FL011
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/36054
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-36054.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl011-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; fl011-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/fl011.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/fl011.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2022-02-28
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2022-02-28
+#--------------------
+# Title
+#   Study_Name: Harley - Kissimmee - PIPA - ITRDB FL011
+#--------------------
+# Investigators
+#   Investigators: Harley, G.L.(https://orcid.org/0000-0003-1557-8465)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Low outliers multiplied by 10- APAR7N, ap82e, ec12.3 NOAA Template Raw Measurements file added 2022-04-04.
+#--------------------
+# Publication
+#   Authors: Grant L. Harley, Justin T. Maxwell, Evan Larson, Henri D. Grissino-Mayer, Joseph Henderson, Jean Huffman
+#   Journal_Name: Journal of Hydrology
+#   Published_Title: Suwannee River flow variability 1550-2005 CE reconstructed from a multispecies tree-ring network
+#   Published_Date_or_Year: 2017
+#   Volume: 544
+#   Pages: 438-451
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1016/j.jhydrol.2016.11.020
+#   Full_Citation: None
+#   Abstract: Understanding the long-term natural flow regime of rivers enables resource managers to more accurately model water level variability. Models for managing water resources are important in Florida where population increase is escalating demand on water resources and infrastructure. The Suwannee River is the second largest river system in Florida and the least impacted by anthropogenic disturbance. We used new and existing tree-ring chronologies from multiple species to reconstruct mean March-October discharge for the Suwannee River during the period 1550-2005 CE and place the short period of instrumental flows (since 1927 CE) into historical context. We used a nested principal components regression method to maximize the use of chronologies with varying time coverage in the network. Modeled streamflow estimates indicated that instrumental period flow conditions do not adequately capture the full range of Suwannee River flow variability beyond the observational period. Although extreme dry and wet events occurred in the gage record, pluvials and droughts that eclipse the intensity and duration of instrumental events occurred during the 16-19th centuries. The most prolonged and severe dry conditions during the past 450 years occurred during the 1560s CE. In this prolonged drought period mean flow was estimated at 17% of the mean instrumental period flow. Significant peaks in spectral density at 2-7, 10, 45, and 85-year periodicities indicated the important influence of coupled oceanic-atmospheric processes on Suwannee River streamflow over the past four centuries, though the strength of these periodicities varied over time. Future water planning based on current flow expectations could prove devastating to natural and human systems if a prolonged and severe drought mirroring the 16th and 18th century events occurred. Future work in the region will focus on updating existing tree-ring chronologies and developing new collections from moisture-sensitive sites to improve understandings of past hydroclimate in the region.
+#--------------------
+#   Authors: Zuidema, P.A., F. Babst,, P. Groenendijk, V. Trouet, A. Abiyu, R. Acuña-Soto, E. Adenesky-Filho, R. Alfaro-Sánchez, J. Roberto Vieira Aragão, G. Assis-Pereira,, X. Bai, A.C. Barbosa, G. Battipaglia, H. Beeckman, P. C. Botosso, T. Bradley, A. Bräuning, R. Brienen, B. M. Buckley, J.J. Camarero, A. Carvalho, G. Ceccantini, L.R. Centeno-Erguera, J. Cerano-Paredes, Á.A. Chávez-Durán, B.B.L. Cintra, M.K. Cleaveland, C. Couralet, R. D'Arrigo, J.I. Del Valle, O. Dünisch, B.J. Enquist,, K. Esemann-Quadros,, Z. Eshetu, Z.-X. Fan, M.E. Ferrero,, E. Fichtler, C. Fontana, K.S. Francisco, A. Gebrekirstos, E. Gloor, D. Granato-Souza, K. Haneca, G.L. Harley, I. Heinrich, G. Helle, J.G. Inga, M. Islam,, Y.-M. Jiang, M. Kaib, Z.H. Khamisi, M. Koprowski,, B. Kruijt, E. Layme, R. Leemans, A.J. Leffler, C.S. Lisi, N.J. Loader, G.M. Locosselli,, L. Lopez, M.I. López-Hernández, J.L.P.C. Lousada, H.A. Mendivelso, M. Mokria,, V. Ribeiro Montóia,, E. Moors,, C. Nabais, J. Ngoma, F.d.C. Nogueira Júnior, J.M. Oliveira, G.M. Olmedo, M.A. Pagotto, S. Panthi, G. Pérez-De-Lis, D. Pucha-Cofrep, N. Pumijumnong, M. Rahman,, J.A. Ramirez, E.J. Requena-Rojas, A.d.S. Ribeiro, I. Robertson, F.A. Roig,, E.A. Rubio-Camacho, U. Sass-Klaassen, J. Schöngart, P.R. Sheppard, F. Slotta, J.H. Speer, M.D. Therrell, B. Toirambe, M. Tomazello-Filho, M.C.A. Torbenson,, R. Touchan, A. Venegas-González, R. Villalba, J. Villanueva-Diaz, R. Vinya, M. Vlam, T. Wils, Z.-K. Zhou.
+#   Journal_Name: Nature Geoscience
+#   Published_Title: Tropical tree growth driven by dry-season climate variability
+#   Published_Date_or_Year: 2022
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 10.1038/s41561-022-00911-8
+#   Full_Citation: None
+#   Abstract: Interannual variability in the global land carbon sink is strongly related to variations in tropical temperature and rainfall. This association suggests an important role for moisture-driven fluctuations in tropical vegetation productivity, but empirical evidence to quantify the responsible ecological processes is missing. Such evidence can be obtained from tree-ring# data that quantify variability in a major vegetation productivity component: woody biomass growth. Here we compile a pantropical tree-ring network to show that annual woody biomass growth increases primarily with dry-season precipitation and decreases with dry-season maximum temperature. The strength of these dry-season climate responses varies among sites, as reflected in four robust and distinct climate response groups of tropical tree growth derived from clustering. Using cluster and regression analyses, we find that dry-season climate responses are amplified in regions that are drier, hotter and more climatically variable. These amplification patterns suggest that projected global warming will probably aggravate drought-induced declines in annual tropical vegetation productivity. Our study reveals a previously underappreciated role of dry-season climate variability in driving the dynamics of tropical vegetation productivity and consequently in influencing the land carbon sink.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Kissimmee
+#   Location: Florida
+#   Northernmost_Latitude: 27.673693
+#   Southernmost_Latitude: 27.673693
+#   Easternmost_Longitude: -81.428631
+#   Westernmost_Longitude: -81.428631
+#   Elevation_m: 14
+#--------------------
+# Data_Collection
+#   Collection_Name: FL011
+#   First_Year: 1756
+#   Last_Year: 2005
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus palustris Mill.
+#   Common_Name: longleaf pine
+#   Tree_Species_Code: PIPA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## A174_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: A174; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## A164_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: A164; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## APAR7N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: APAR7N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP2C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP2C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP28L_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP28L; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP35M_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP35M; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP36S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP36S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP40J_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP40J; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP42D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP42D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP441I_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP441I; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP47N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP47N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP49A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP49A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP64N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP64N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP67P_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP67P; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP93K_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP93K; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP96G_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP96G; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP105K_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP105K; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP181H_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP181H; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP189U_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP189U; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP197W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP197W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP211U_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP211U; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP215S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP215S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP232H_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP232H; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP245S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP245S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP272J_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP272J; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP273AA_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP273AA; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EC011K_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EC011K; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EC053E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EC053E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## EC101H_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: EC101H; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ES2013U_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ES2013U; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ES3042N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ES3042N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ES2054M_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ES2054M; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ES3011M_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ES3011M; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ES3022C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ES3022C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NF092W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NF092W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 11A072G_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 11A072G; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP48f_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP48f; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP118O_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP118O; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP55CC_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP55CC; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## AP46O_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: AP46O; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## ap82e_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: ap82e; units are 

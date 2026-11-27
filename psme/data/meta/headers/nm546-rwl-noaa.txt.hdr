@@ -1,0 +1,126 @@
+# Grissino-Mayer - Oscura Peak White Sands Missile Range - PIED - ITRDB NM546
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/3434
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-3434.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm546-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nm546-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/mexico/nm546.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nm546.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2002-04-26
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2002-04-26
+#--------------------
+# Title
+#   Study_Name: Grissino-Mayer - Oscura Peak White Sands Missile Range - PIED - ITRDB NM546
+#--------------------
+# Investigators
+#   Investigators: Grissino-Mayer, H.D.; Swetnam, T.W.(https://orcid.org/0000-0001-7268-2184)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Oscura Peak White Sands Missile Range
+#   Location: New Mexico
+#   Northernmost_Latitude: 33.55
+#   Southernmost_Latitude: 33.55
+#   Easternmost_Longitude: -106.67
+#   Westernmost_Longitude: -106.67
+#   Elevation_m: 2688
+#--------------------
+# Data_Collection
+#   Collection_Name: NM546
+#   First_Year: 1644
+#   Last_Year: 1981
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus edulis Engelm.
+#   Common_Name: pinyon
+#   Tree_Species_Code: PIED
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## OSC011_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC011; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC012_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC012; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC021_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC021; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC022_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC022; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC031_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC031; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC032_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC032; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC041_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC041; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC042_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC042; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC051_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC051; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC052_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC052; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC061_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC061; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC062_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC062; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC071_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC071; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC072_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC072; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC082_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC082; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC091_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC091; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC092_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC092; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC101_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC101; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC102_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC102; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC111_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC111; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC112_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC112; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC121_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC121; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC122_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC122; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## OSC131_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: OSC131; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is 

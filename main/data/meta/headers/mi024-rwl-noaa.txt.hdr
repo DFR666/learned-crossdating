@@ -1,0 +1,125 @@
+# Dye - Huron Mountain Club-Rush Lake - TSCA - ITRDB MI024
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/30414
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-30414.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi024-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mi024-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mi024.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mi024.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2020-04-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2020-04-17
+#--------------------
+# Title
+#   Study_Name: Dye - Huron Mountain Club-Rush Lake - TSCA - ITRDB MI024
+#--------------------
+# Investigators
+#   Investigators: Dye, A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Peninsula TSCA NOAA Template Raw Measurements file added 2021-02-22.
+#--------------------
+# Publication
+#   Authors: Alex W. Dye and Kerry Woods
+#   Journal_Name: The Great Lakes Botanist
+#   Published_Title: Growth and Climate Response of Four New Tsuga canadensis (L.) Carriere (Eastern Hemlock) Tree-Ring Chronologies from Michigan's Upper Peninsula
+#   Published_Date_or_Year: 2019
+#   Volume: 58
+#   Pages: 193-204
+#   Issue: 3-4
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: None
+#   Abstract: None
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Huron Mountain Club-Rush Lake
+#   Location: Michigan
+#   Northernmost_Latitude: 46.88
+#   Southernmost_Latitude: 46.88
+#   Easternmost_Longitude: -87.91
+#   Westernmost_Longitude: -87.91
+#   Elevation_m: 250
+#--------------------
+# Data_Collection
+#   Collection_Name: MI024
+#   First_Year: 1747
+#   Last_Year: 2015
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Tsuga canadensis (L.) Carr.
+#   Common_Name: eastern hemlock
+#   Tree_Species_Code: TSCA
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## HMC2002N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2002N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2027N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2027N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2030N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2030N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2031S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2031S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2031B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2031B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2031N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2031N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2038S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2038S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2038W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2038W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2039E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2039E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2040N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2040N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2040S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2040S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2041N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2041N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2041S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2041S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2042N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2042N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2042S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2042S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2043S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2043S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2043N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2043N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2044S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2044S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2044N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2044N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2045S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2045S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2045N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2045N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2047E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2047E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## HMC2047S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: HMC2047S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker

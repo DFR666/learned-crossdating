@@ -1,0 +1,116 @@
+# Stahle - Devil's Gut - TADI - ITRDB NC025
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/19037
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-19037.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc025-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; nc025-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/nc025.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/nc025.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2015-07-21
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2015-07-21
+#--------------------
+# Title
+#   Study_Name: Stahle - Devil's Gut - TADI - ITRDB NC025
+#--------------------
+# Investigators
+#   Investigators: Stahle, D.W.; Sierzchula, S.; Stahle, D.K.; Therrell, M.D.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Daniel K. Stahle, Dorian J. Burnette, David W. Stahle
+#   Journal_Name: Estuaries and Coasts
+#   Published_Title: A Moisture Balance Reconstruction for the Drainage Basin of Albemarle Sound, North Carolina
+#   Published_Date_or_Year: 2013
+#   Volume: 36
+#   Pages: 1340-1353
+#   Issue: 6
+#   Report_Number: 
+#   DOI: 10.1007/s12237-013-9643-y
+#   Full_Citation: None
+#   Abstract: Freshwater discharge into Albemarle Sound and many other large estuaries can have a major impact on the physical and biological properties of the estuary. Earlywood (EW) and latewood (LW) width tree ring chronologies recently developed from ancient trees and sub-fossil logs found at Devil's Gut of the Roanoke River, North Carolina, were used with new EW and LW width data from Blackwater River, Virginia, to reconstruct the July Palmer Hydrological Drought Index (PHDI) over the drainage basin of Albemarle Sound from 934 to 2005. This reconstruction is based on a principal component regression using millennium-long chronologies of both EW and LW widths, calibrated and verified against instrumental July PHDI from 1895 to 1985. The reconstruction provides a lengthy representation of inter-annual to multi-decadal growing season moisture variability that directly affects water quality in the Albemarle Sound estuarine ecosystem. Single-year drought and wetness extremes were more common in the modern instrumental period (1895-2005), but prolonged droughts reconstructed during the Medieval and Early Colonial eras were more severe and sustained than the reconstructed or observed droughts during the twentieth century. Several abrupt transitions between decadal drought and wetness regimes are reconstructed, especially during the Medieval Era. Composite analysis of lower-magnitude sub-decadal regime shifts in the instrumental record during the twentieth century indicates that major changes in mid-latitude circulation over the Northern Hemisphere may have been involved in these longer decadal transitions between moisture regimes over Albemarle Sound in prehistory.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Devil's Gut
+#   Location: North Carolina
+#   Northernmost_Latitude: 35.8333
+#   Southernmost_Latitude: 35.8333
+#   Easternmost_Longitude: -76.9333
+#   Westernmost_Longitude: -76.9333
+#   Elevation_m: 1
+#--------------------
+# Data_Collection
+#   Collection_Name: NC025
+#   First_Year: 780
+#   Last_Year: 1993
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Taxodium distichum (L.) Rich.
+#   Common_Name: baldcypress
+#   Tree_Species_Code: TADI
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## GUT26A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT26A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT26C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT26C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT27A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT27A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT27B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT27B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT28A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT28A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT28B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT28B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT29A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT29A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT29B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT29B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT29D_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT29D; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT30A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT30A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT30B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT30B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT31A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT31A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT31B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT31B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## GUT32A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: GUT32A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-

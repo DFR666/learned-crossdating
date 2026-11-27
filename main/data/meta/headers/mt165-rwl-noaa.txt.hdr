@@ -1,0 +1,127 @@
+# Schook - Yellowstone River near Sidney - PPDE - ITRDB MT165
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/27547
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-27547.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt165-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; mt165-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/mt165.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/mt165.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-05-17
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-05-17
+#--------------------
+# Title
+#   Study_Name: Schook - Yellowstone River near Sidney - PPDE - ITRDB MT165
+#--------------------
+# Investigators
+#   Investigators: Schook, D.; Wolf, J.M.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Upper Missouri River Basin Streamflow project NOAA Template Raw Measurements file added 2020-01-15.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Yellowstone River near Sidney
+#   Location: Montana
+#   Northernmost_Latitude: 47.47
+#   Southernmost_Latitude: 47.47
+#   Easternmost_Longitude: -104.28
+#   Westernmost_Longitude: -104.28
+#   Elevation_m: 591
+#--------------------
+# Data_Collection
+#   Collection_Name: MT165
+#   First_Year: 1729
+#   Last_Year: 2012
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Populus deltoides Bartr. ex Marsh.
+#   Common_Name: eastern cottonwood
+#   Tree_Species_Code: PPDE
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## LY139A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY139A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY236A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY236A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY220C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY220C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY139B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY139B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY144B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY144B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY144A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY144A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY211B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY211B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY236B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY236B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY141A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY141A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY152A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY152A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY152C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY152C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY110B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY110B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY137B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY137B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY137A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY137A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY131B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY131B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY131C_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY131C; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY190B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY190B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY190A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY190A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY37A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY37A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY60E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY60E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY104B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY104B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY104A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY104A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY189B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY189B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY189A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY189A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## LY143B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: LY143

@@ -1,0 +1,133 @@
+# Bartholomay - Acadia National Park Stand 8 - PIST - ITRDB ME035
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/2690
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-2690.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me035-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; me035-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/me035.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/me035.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 1997-01-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 1997-01-06
+#--------------------
+# Title
+#   Study_Name: Bartholomay - Acadia National Park Stand 8 - PIST - ITRDB ME035
+#--------------------
+# Investigators
+#   Investigators: Bartholomay, G.A.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: 22-Jun-2026 Entire file divided by 10 (mean RW was 24.93467 ) NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: 
+#   Journal_Name: 
+#   Published_Title: 
+#   Published_Date_or_Year: 
+#   Volume: 
+#   Pages: 
+#   Issue: 
+#   Report_Number: 
+#   DOI: 
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Acadia National Park Stand 8
+#   Location: Maine
+#   Northernmost_Latitude: 44.33
+#   Southernmost_Latitude: 44.33
+#   Easternmost_Longitude: -68.3
+#   Westernmost_Longitude: -68.3
+#   Elevation_m: 67
+#--------------------
+# Data_Collection
+#   Collection_Name: ME035
+#   First_Year: 1886
+#   Last_Year: 1992
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Pinus strobus L.
+#   Common_Name: eastern white pine
+#   Tree_Species_Code: PIST
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## 724S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 724S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 719N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 719N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 721S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 721S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 721N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 721N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 722S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 722S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 722N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 722N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 725W_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 725W; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 725E_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 725E; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 727NW_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 727NW; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 727SE_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 727SE; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 728N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 728N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 729N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 729N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 729S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 729S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 731S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 731S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 732S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 732S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 732N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 732N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 733S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 733S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 733N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 733N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 734N_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 734N; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## 734S_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: 734S; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+#---------------------
+# Data:
+# Missing_Values: NA
+age_CE	724S_raw	719N_raw	721S_raw	721N_raw	722S_raw	722N_raw	725W_raw	725E_raw	727NW_raw	727SE_raw	728N_raw	729N_raw	729S_raw	731S_raw	732S_raw	732N_raw	733S_raw	733N_raw	734N_raw	734S_raw
+1886	NA	NA	0.92	0.3	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1887	NA	NA	0.69	0.43	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1888	NA	NA	0.78	1.58	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1889	NA	2.81	1.45	2.19	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1890	NA	3.44	1.82	2.06	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1891	NA	4.59	3.6	3.78	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1892	NA	3.76	2.68	2.86	NA	NA	NA	NA	NA	NA	2.16	NA	NA	NA	NA	NA	NA	NA	NA	NA
+1893	NA	4.46	4.26	4.76	NA	NA	NA	NA	NA	NA	2.53	NA	NA	NA

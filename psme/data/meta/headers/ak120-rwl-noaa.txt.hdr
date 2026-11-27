@@ -1,0 +1,125 @@
+# Barclay - Nellie Juan - TSME - ITRDB AK120
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/13713
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-13713.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak120-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ak120-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ak120.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ak120.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2012-07-18
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2012-07-18
+#--------------------
+# Title
+#   Study_Name: Barclay - Nellie Juan - TSME - ITRDB AK120
+#--------------------
+# Investigators
+#   Investigators: Barclay, D.; Milligan, J.M.; Wiles, G.(https://orcid.org/0000-0001-7977-5383)
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: NOAA Template Chronology file added 2018-12-20. NOAA Template Raw Measurements file added 2019-02-08.
+#--------------------
+# Publication
+#   Authors: Barclay, David J., Wiles, Gregory C. and Calkin, Parker E. 
+#   Journal_Name: Annals of Glaciology
+#   Published_Title: An 850 year record of climate and fluctuations of the iceberg-calving  Nellie Juan Glacier, south central Alaska, U.S.A.
+#   Published_Date_or_Year: 2003
+#   Volume: 36
+#   Pages: 51-56
+#   Issue: 
+#   Report_Number: 
+#   DOI:
+#   Full_Citation: 
+#   Abstract: 
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name: US National Science Foundation
+#   Grant: 9912124
+#--------------------
+# Site_Information
+#   Site_Name: Nellie Juan
+#   Location: Alaska
+#   Northernmost_Latitude: 60.4667
+#   Southernmost_Latitude: 60.4667
+#   Easternmost_Longitude: -148.35
+#   Westernmost_Longitude: -148.35
+#   Elevation_m: 30
+#--------------------
+# Data_Collection
+#   Collection_Name: AK120
+#   First_Year: 1034
+#   Last_Year: 1999
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: 
+#--------------------
+# Species
+#   Species_Name: Tsuga mertensiana (Bong.) Carrière
+#   Common_Name: mountain hemlock
+#   Tree_Species_Code: TSME
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## PW35F1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW35F1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW35F2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW35F2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW38A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW38A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW38A2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW38A2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW38B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW38B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW38B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW38B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW39B1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW39B1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## PW39B2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: PW39B2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01A1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01A1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01A3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01A3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01C1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01C1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01C2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01C2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01D1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01D1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01D2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01D2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01G1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01G1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01G2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01G2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01H1_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01H1; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01H2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01H2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01I2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01I2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01I3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01I3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01J3_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01J3; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01J6_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01J6; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## NJ01L2_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: NJ01L2; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker i

@@ -1,0 +1,114 @@
+# Touchan - Truckee Ranger Station - ABCO - ITRDB CA693
+#----------------------------------------------------
+#                World Data Service for Paleoclimatology, Boulder
+#                                  and
+#                     NOAA Paleoclimatology Program
+#             National Centers for Environmental Information (NCEI)
+#----------------------------------------------------
+# Template Version 4.0
+# Encoding: UTF-8
+# NOTE: Please cite original publication, NOAA Landing Page URL, dataset and publication DOIs (where available), and date accessed when using downloaded data. If there is no publication information, please cite investigator, study title, NOAA Landing Page URL, and date accessed.
+#
+# Description/Documentation lines begin with #
+# Data lines have no #
+#
+# NOAA_Landing_Page: https://www.ncei.noaa.gov/access/paleo-search/study/28532
+#   Landing_Page_Description: NOAA Landing Page of this file's parent study, which includes all study metadata.
+#
+# Study_Level_JSON_Metadata: https://www.ncei.noaa.gov/pub/data/metadata/published/paleo/json/noaa-tree-28532.json
+#   Study_Level_JSON_Description: JSON metadata of this data file's parent study, which includes all study metadata.
+#
+# Data_Type: Tree Ring
+#
+# Dataset_DOI:
+#
+# Science_Keywords: 
+#--------------------
+# Resource_Links
+#
+# Data_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca693-rwl-noaa.txt
+#   Data_Download_Description: Raw Measurements - NOAA Template File; ca693-rwl-noaa.txt
+#
+# Related_Online_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/northamerica/usa/ca693.rwl
+#   Related_Online_Description: RWL File; Raw Measurements - Tucson Decadal File
+#
+# Supplemental_Download_Resource: https://www.ncei.noaa.gov/pub/data/paleo/treering/measurements/correlation-stats/ca693.txt
+#   Supplemental_Description: Text File; Correlation Stats
+#
+#--------------------
+# Contribution_Date
+#   Date: 2019-12-06
+#--------------------
+# File_Last_Modified_Date
+#   Date: 2019-12-06
+#--------------------
+# Title
+#   Study_Name: Touchan - Truckee Ranger Station - ABCO - ITRDB CA693
+#--------------------
+# Investigators
+#   Investigators: Touchan, R.; Lepley, K.S.; Meko, D.M.(https://orcid.org/0000-0002-5171-2724); Campbell, R.; Shamir, E.
+#--------------------
+# Description_Notes_and_Keywords
+#   Description: Lots of needles, natural gap openings, regeneration, white fir 1 NOAA Template Raw Measurements file added 2020-03-09.
+#--------------------
+# Publication
+#   Authors: E. Shamir, D.M. Meko, R. Touchan, K.S. Lepley, R.Campbell, R.N. Kaliff, and K.P. Georgakakos.
+#   Journal_Name: Journal of Geophysical Research: Biogeosciences
+#   Published_Title: Snowpack and soil water content related hydrologic indices and their association with radial growth of conifers in the Sierra Nevada, California
+#   Published_Date_or_Year: 2019
+#   Volume: 125
+#   Pages: 
+#   Issue: 
+#   Report_Number: e2019JG005331
+#   DOI: 10.1029/2019JG005331
+#   Full_Citation: 
+#   Abstract: The utility of a high-resolution snow-hydrologic model to derive climatological indices that describe the variability in radial growth of four conifer species in two Sierra Nevada sites is presented herein. Nine annual indices associated with radial growth were developed to represent the winter dormancy, characteristics of the snowpack and soil water content, and the duration of the seasons. Site chronologies of earlywood (EW) and latewood (LW) ring widths were developed for mountain hemlock (Tsuga mertensiana), red fir (Abies magnifica), white fir (Abies concolor), and ponderosa pine (Pinus ponderosa) at two sites on leeward and windward slopes. The signal strength for annual climatological indices derived from model output was tested with correlation and regression, in combination with principal components analysis. Results show significant snow-related climate signal in the tree-ring data, with substantial differences between species and between EW and LW. Dependence on previous year's snow and soil moisture (a lagged response) were found for EW of hemlock and red fir. The primary EW-LW signal contrast for those species is a shift toward dependence on current-year moisture conditions for LW, especially for red fir. Lagged climate response was less evident for white fir and ponderosa pine. Regression of tree-ring series on principal components of climatological indices showed a stronger average signal in EW (R2 = 0.48) than in LW (R2 = 0.35). Differences in tree-ring hydrologic signal at the two sites are attributed to microclimate and contrasts in snow regime. Results attest to the hydrologic model usefulness for investigating temporal relationships between tree rings and local climate.
+#--------------------
+# Funding_Agency
+#   Funding_Agency_Name:
+#   Grant:
+#--------------------
+# Site_Information
+#   Site_Name: Truckee Ranger Station
+#   Location: California
+#   Northernmost_Latitude: 39.2988
+#   Southernmost_Latitude: 39.2988
+#   Easternmost_Longitude: -120.1915
+#   Westernmost_Longitude: -120.1915
+#   Elevation_m: 1975
+#--------------------
+# Data_Collection
+#   Collection_Name: CA693
+#   First_Year: 1896
+#   Last_Year: 2014
+#   Time_Unit: CE
+#   Core_Length_m:
+#   Parameter_Keywords:  ring width
+#   Notes: None
+#--------------------
+# Species
+#   Species_Name: Abies concolor (Gordon) Lindl. ex Hildebr.
+#   Common_Name: white fir
+#   Tree_Species_Code: ABCO
+#--------------------
+# Variables
+#
+# PaST_Thesaurus_Download_Resource: https://www.ncei.noaa.gov/access/paleo-search/skos/past-thesaurus.rdf
+#   PaST_Thesaurus_Download_Description: Paleoenvironmental Standard Terms (PaST) Thesaurus terms, definitions, and relationships in SKOS format.
+#
+# Data variables follow that are preceded by '##' in columns one and two.
+# Variables format: shortname-tab-var components: what, material, error, units, seasonality, data type, detail, method, C or N for Character or Numeric data)
+#
+## age_CE	age,,,year Common Era,,tree ring,,,N,
+## TRSA01A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA01A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA01B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA01B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA02A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA02A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA02B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA02B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA03A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA03A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA03B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA03B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA04A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA04A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA04B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA04B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA05A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA05A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA05B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA05B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA06A_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA06A; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-series marker is -9999
+## TRSA06B_raw	total ring width,,,millimeter,,tree ring,,,N,Tree ID: TRSA06B; units are 0.01 mm if end-of-series marker is 999 and 0.001 mm if end-of-
